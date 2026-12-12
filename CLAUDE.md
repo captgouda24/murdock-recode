@@ -37,6 +37,13 @@ decision, who, email, why, detail, done, doneAt, createdAt, addedBy, claudeMaySe
 - **At the start of a session**, read the list (db_list). For open email items, search the owner's
   sent Gmail for the recipient or topic; if the email went out, mark the item done (done: true,
   doneAt, note "Seen in sent mail <date>").
+- **Instructions from the owner:** each item has a thread `replies` (list of {by: "me" | "claude", text, at}).
+  At session start, find items whose last reply is by "me": treat that text as the owner's instruction on that
+  item, act on it, then append a reply by "claude" saying what you did (db_write update with the whole list and
+  ifVersion). "Yes, go ahead." on a decision item means approved.
+- **Email items need an address** whenever one exists: put it in `email`, taken from an official web page
+  (note the URL in `detail`) or from a full Gmail thread (get_thread). Leave it blank only if none can be found,
+  and say so in `detail`.
 - **Never delete** items; the owner deletes. Never mark an item done without evidence.
 - **Sending email:** the owner allows Claude to send formulaic emails only for items whose
   `claudeMaySend` is true. Otherwise draft (Gmail create_draft) and say so. Copy addresses only from
