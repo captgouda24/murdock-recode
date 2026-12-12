@@ -1,0 +1,14 @@
+# Large data files
+data/raw/*.zip
+data/raw/*.jsonl
+data/processed/*.csv
+data/*.csv
+data/*.dta
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
