@@ -14,6 +14,11 @@ The copyright column decides what can go into a public release later. Never leav
 | `data/sources/ea_sources.csv` | built by scripts/build_source_list.py from data/dplace/ea | 2026-12-12 | 476 KB | `20c944c02650913e…` | GitHub `murdock-recode` @ `main` | derived (CC-BY-NC-4.0) |
 | `data/sources/ea_society_sources.csv` | built by scripts/build_source_list.py from data/dplace/ea | 2026-12-12 | 290 KB | `5c23d2511f6b9c57…` | GitHub `murdock-recode` @ `main` | derived (CC-BY-NC-4.0) |
 | `data/sources/matches_hathi.csv` | scripts/match_hathi.py against HathiTrust hathi_full_20261201.txt.gz (1.24 GB, SHA-256 0a5f60e9a9d332cb…; not stored, re-downloadable) | 2026-12-12 | 5.7 MB | `92dd45095c7bee07…` | GitHub `murdock-recode` @ `main` | derived from HathiTrust catalog metadata (CC0) |
+| `data/sources/raw/ia_responses.jsonl` | scripts/match_ia.py: Internet Archive advancedsearch API responses (cache) | 2026-12-12 | 5.5 MB | `c4529918ed897732…` | GitHub `murdock-recode` @ `main` | IA metadata (no restriction stated) |
+| `data/sources/matches_ia.csv` | scripts/match_ia.py from the cache above | 2026-12-12 | 0.9 MB | `07ccee754f605e2a…` | GitHub `murdock-recode` @ `main` | derived metadata |
+| `data/sources/journal_abbrev.csv` | LLM-expanded journal abbreviations (575 strings; 533 high, 26 medium, 16 low confidence; not yet verified against catalogs) | 2026-12-12 | 0.1 MB | `dce2131383d12c6b…` | GitHub `murdock-recode` @ `main` | own work |
+| `data/sources/source_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.3 MB | `25d034743ae6fac2…` | GitHub `murdock-recode` @ `main` | derived metadata |
+| `data/sources/society_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.1 MB | `a352b11001550d69…` | GitHub `murdock-recode` @ `main` | derived metadata |
 
 HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
 
