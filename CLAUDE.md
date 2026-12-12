@@ -37,7 +37,7 @@ decision, who, email, detail, done, doneAt, createdAt, addedBy, claudeMaySend, o
   `claudeMaySend` is true. Otherwise draft (Gmail create_draft) and say so. Copy addresses only from
   full threads (get_thread), never from search previews.
 
-### The owner's email style (from his sent mail)
+### The owner's email style (from their sent mail)
 - Opening: "Dear Prof. X," / "Dear Mr. X," / "Dear <Organisation>," (acronym fine, e.g. "Dear KSHS,").
 - First line of a cold email: "My name is Nicholas Decker, and I am an economist who is researching ..."
   (variant: "an independent researcher in Boston").
