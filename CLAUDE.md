@@ -25,10 +25,15 @@ The short version:
 The owner keeps one to-do list across all sessions and projects: the claude.ai artifact **"To-do"**,
 slug `905544d3-c979-48e0-bbc1-4dfc8a85dde7` (https://claude.ai/artifact/Jpj7giEUipZdcvTYXRzH4J).
 It stores items in its database (collection `items`; fields: title, project, kind = task | email |
-decision, who, email, detail, done, doneAt, createdAt, addedBy, claudeMaySend, order).
+decision, who, email, why, detail, done, doneAt, createdAt, addedBy, claudeMaySend, order).
 
 - **Add** an item (db_write, addedBy "claude") whenever the owner needs to do, decide or email
   something. Never leave such asks only in chat.
+- **Every item needs a `why`** (owner's rule): two or three sentences on why it matters and what it
+  unblocks or risks, with concrete numbers where there are any (e.g. "opens 415 scans; raises
+  societies with half their data covered from 479 to 674"). `detail` holds the how.
+- The artifact is public (anyone with the link sees the page) but its database is readable only by
+  the owner. Every db_write must pass shared_live "public".
 - **At the start of a session**, read the list (db_list). For open email items, search the owner's
   sent Gmail for the recipient or topic; if the email went out, mark the item done (done: true,
   doneAt, note "Seen in sent mail <date>").
