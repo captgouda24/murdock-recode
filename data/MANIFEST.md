@@ -19,6 +19,7 @@ The copyright column decides what can go into a public release later. Never leav
 | `data/sources/journal_abbrev.csv` | LLM-expanded journal abbreviations (575 strings; 533 high, 26 medium, 16 low confidence; not yet verified against catalogs) | 2026-12-12 | 0.1 MB | `dce2131383d12c6b…` | GitHub `murdock-recode` @ `main` | own work |
 | `data/sources/source_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.3 MB | `25d034743ae6fac2…` | GitHub `murdock-recode` @ `main` | derived metadata |
 | `data/sources/society_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.1 MB | `a352b11001550d69…` | GitHub `murdock-recode` @ `main` | derived metadata |
+| `data/sources/renewals.csv` | scripts/check_renewals.py against NYPL cce-renewals @ ebb6156 (https://github.com/NYPL/cce-renewals, CC0; 445,386 renewal records 1950–1991; not stored, re-clonable) | 2026-12-12 | 185 KB | `561c2b9b634c99d8…` | GitHub `murdock-recode` @ `main` | derived (CC0 source) |
 
 HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
 
