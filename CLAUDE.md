@@ -11,7 +11,7 @@ The short version:
   Hugging Face **will be deleted** when the session goes idle.
 - Commit and push **right after** each download or processing step, not at the end.
 - Files over 100 MB: upload to a private Hugging Face dataset repo
-  (`captgouda24/<project>-data`; huggingface.co is already authenticated here).
+  (this project: `captgouda24/murdock-recode`, which is **public**: public-domain or openly licensed material only; huggingface.co is already authenticated here).
   GitHub rejects them.
 - Record every dataset in `data/MANIFEST.md` (source, date, size, checksum,
   location).

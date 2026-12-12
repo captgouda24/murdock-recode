@@ -13,5 +13,5 @@ See [`docs/PLAN.md`](docs/PLAN.md). Data rules: [`DATA_STORAGE.md`](DATA_STORAGE
 
 ## Storage
 - Code, codebooks, prompts, EA/SCCS codes, LLM outputs: this repo.
-- Source corpus (scans, OCR, passages): private HF dataset `captgouda24/murdock-recode-data`.
+- Source corpus (scans, OCR, passages): HF dataset `captgouda24/murdock-recode`. **It is public**, so it may hold only public-domain or openly licensed material. In-copyright sources need a separate private location (not yet chosen).
 - **Never** stored anywhere outside a licensed environment: eHRAF text and anything from a HathiTrust data capsule.

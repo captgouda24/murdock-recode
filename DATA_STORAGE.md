@@ -80,7 +80,7 @@ pip install -q huggingface_hub
 ```python
 from huggingface_hub import HfApi
 api = HfApi(token="dummy")   # the proxy replaces the token
-repo = "captgouda24/<project-name>-data"
+repo = "captgouda24/murdock-recode"
 api.create_repo(repo, repo_type="dataset", private=True, exist_ok=True)
 api.upload_folder(folder_path="data/raw", path_in_repo="raw",
                   repo_id=repo, repo_type="dataset")
@@ -90,7 +90,7 @@ To get it back in a later session:
 
 ```python
 from huggingface_hub import snapshot_download
-snapshot_download("captgouda24/<project-name>-data", repo_type="dataset",
+snapshot_download("captgouda24/murdock-recode", repo_type="dataset",
                   local_dir="data", token="dummy")
 ```
 

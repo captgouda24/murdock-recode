@@ -8,4 +8,4 @@ The copyright column decides what can go into a public release later. Never leav
 |---|---|---|---|---|---|---|
 | _(none yet)_ | | | | | | |
 
-HF dataset (private): https://huggingface.co/datasets/captgouda24/murdock-recode-data
+HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
