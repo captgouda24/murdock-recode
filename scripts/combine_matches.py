@@ -17,7 +17,7 @@ Status per reference, best first:
 
 Outputs: data/sources/source_availability.csv and data/sources/society_availability.csv
 """
-import collections, csv, json, pathlib
+import collections, csv, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 S = ROOT / "data" / "sources"
@@ -66,24 +66,82 @@ for r in csv.DictReader(open(S / "matches_ia.csv", encoding="utf-8")):
         st = "open"
     offer(r["key"], st, "internetarchive", ident, r["ia_title"], "lending" if st == "restricted" else "")
 
+# Verified container/reprint candidates (data/sources/candidates_verified.csv)
+VER = S / "candidates_verified.csv"
+how = {}
+if VER.exists():
+    for r in csv.DictReader(open(VER, encoding="utf-8")):
+        if r["verdict"] not in ("contains", "same_work", "same_work_other_edition") or r["confidence"] not in ("high", "medium"):
+            continue
+        if r["cand_source"] == "hathitrust":
+            st = "open" if r["cand_rights"] in OPEN_RIGHTS else "restricted"
+        else:
+            ident = r["cand_id"]
+            st = "restricted" if coll.get(ident, set()) & LEND else ("open_dli" if ident.startswith("in.ernet.dli") else "open")
+        before = best.get(r["key"])
+        offer(r["key"], st, r["cand_source"], r["cand_id"], r["cand_title"], r["cand_rights"])
+        if best.get(r["key"]) is not before:
+            how[r["key"]] = r["verdict"]
+
+# Journal articles: the HathiTrust journal volume for the article's year, preferring a volume-number hit
+srcmeta = {r["key"]: r for r in csv.DictReader(open(S / "ea_sources.csv", encoding="utf-8"))}
+art = {}
+for r in csv.DictReader(open(S / "matches_hathi.csv", encoding="utf-8")):
+    if r["entry_type"] != "article" or r["rank"] == "0":
+        continue
+    try:
+        ok = float(r["title_score"] or 0) >= 90 and r["year_diff"] != "" and int(r["year_diff"]) <= 1
+    except ValueError:
+        ok = False
+    if not ok:
+        continue
+    vol = srcmeta[r["key"]]["volume"].split("-")[0].strip()
+    volhit = bool(vol) and bool(re.search(r"\b(v|vol|t|bd|jahrg|no)\.?\s*0*" + re.escape(vol) + r"\b", r["description"], re.I))
+    st = "open" if r["access"] == "allow" and r["rights"] in OPEN_RIGHTS else "restricted"
+    cand = (volhit, st == "open")
+    if r["key"] not in art or cand > art[r["key"]][0]:
+        art[r["key"]] = (cand, (st, "hathitrust", r["htid"], r["ht_title"] + " " + r["description"], r["rights"]))
+for k, (cand, b) in art.items():
+    best[k] = b
+    how[k] = "journal_volume" + ("" if cand[0] else "_year_only")
+
+# Copyright: renewals (data/sources/renewals.csv) and US government works
+ren = {}
+if (S / "renewals.csv").exists():
+    ren = {r["key"]: r["pd_status"] for r in csv.DictReader(open(S / "renewals.csv", encoding="utf-8"))}
+USGOV = re.compile(r"bureau of american ethnology|bur\.? amer\.? ethn|smithsonian|u\.? ?s\.? national museum|"
+                   r"united states (department|government|national)|government printing office|washington: gpo", re.I)
+
+
+def public_ok(s):
+    if s["copyright_class"] == "pd_us":
+        return True
+    blob = " ".join(s[c] for c in ("journal", "publisher", "booktitle", "address"))
+    if s["copyright_class"] in ("maybe_pd", "in_copyright") and USGOV.search(blob):
+        return True
+    return ren.get(s["key"]) == "pd_unrenewed_us"
+
+
 src = list(csv.DictReader(open(S / "ea_sources.csv", encoding="utf-8")))
 status = {}
 with open(S / "source_availability.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
-    w.writerow(["key", "entry_type", "year", "copyright_class", "status", "usable", "where", "identifier", "matched_title", "rights", "n_societies", "n_datapoints"])
+    w.writerow(["key", "entry_type", "year", "copyright_class", "status", "usable", "public_domain_us", "scanned_but_marked_restricted_though_pd", "how", "where", "identifier", "matched_title", "rights", "n_societies", "n_datapoints"])
     for s in src:
         k = s["key"]
-        if s["entry_type"] == "article":
-            st, b = "article_pending", None
-        elif k in best:
+        if k in best:
             st, b = best[k][0], best[k]
+        elif s["entry_type"] == "article":
+            st, b = "not_found", None
         elif s["copyright_class"] == "unknown":
             st, b = "unpublished", None
         else:
             st, b = "not_found", None
-        usable = st == "open" or (st == "open_dli" and s["copyright_class"] == "pd_us")
+        pdok = public_ok(s)
+        usable = st == "open" or (st == "open_dli" and pdok)
+        legal_pd_scan = st == "restricted" and pdok
         status[k] = (st, usable)
-        w.writerow([k, s["entry_type"], s["year"], s["copyright_class"], st, int(usable)] + (list(b[1:]) if b else ["", "", "", ""]) + [s["n_societies"], s["n_datapoints"]])
+        w.writerow([k, s["entry_type"], s["year"], s["copyright_class"], st, int(usable), int(pdok), int(legal_pd_scan), how.get(k, "")] + (list(b[1:]) if b else ["", "", "", ""]) + [s["n_societies"], s["n_datapoints"]])
 
 per = collections.defaultdict(lambda: collections.Counter())
 meta = {}
@@ -93,7 +151,7 @@ for r in csv.DictReader(open(S / "ea_society_sources.csv", encoding="utf-8")):
     c = per[r["soc_id"]]
     c["refs"] += 1; c["pts"] += n
     c["usable_refs"] += usable; c["usable_pts"] += n * usable
-    c["article_refs"] += st == "article_pending"
+    c["article_refs"] += r["key"] in art
     meta[r["soc_id"]] = (r["society"], r["region"], r["main_focal_year"], r["hraf_id"])
 with open(S / "society_availability.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)

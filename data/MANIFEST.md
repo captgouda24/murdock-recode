@@ -17,9 +17,11 @@ The copyright column decides what can go into a public release later. Never leav
 | `data/sources/raw/ia_responses.jsonl` | scripts/match_ia.py: Internet Archive advancedsearch API responses (cache) | 2026-12-12 | 5.5 MB | `c4529918ed897732…` | GitHub `murdock-recode` @ `main` | IA metadata (no restriction stated) |
 | `data/sources/matches_ia.csv` | scripts/match_ia.py from the cache above | 2026-12-12 | 0.9 MB | `07ccee754f605e2a…` | GitHub `murdock-recode` @ `main` | derived metadata |
 | `data/sources/journal_abbrev.csv` | LLM-expanded journal abbreviations (575 strings; 533 high, 26 medium, 16 low confidence; not yet verified against catalogs) | 2026-12-12 | 0.1 MB | `dce2131383d12c6b…` | GitHub `murdock-recode` @ `main` | own work |
-| `data/sources/source_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.3 MB | `25d034743ae6fac2…` | GitHub `murdock-recode` @ `main` | derived metadata |
-| `data/sources/society_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.1 MB | `a352b11001550d69…` | GitHub `murdock-recode` @ `main` | derived metadata |
 | `data/sources/renewals.csv` | scripts/check_renewals.py against NYPL cce-renewals @ ebb6156 (https://github.com/NYPL/cce-renewals, CC0; 445,386 renewal records 1950–1991; not stored, re-clonable) | 2026-12-12 | 185 KB | `561c2b9b634c99d8…` | GitHub `murdock-recode` @ `main` | derived (CC0 source) |
+| `data/sources/candidates_to_verify.csv` | scripts (container/reprint candidates for not-found refs) | 2026-12-12 | 0.2 MB | `e2b5e378a9aa4ad8…` | GitHub `murdock-recode` @ `main` | derived metadata |
+| `data/sources/candidates_verified.csv` | LLM verdicts on candidates_to_verify.csv (697 rows; from model knowledge, not checked against outside sources) | 2026-12-12 | 0.3 MB | `84a65356737c0338…` | GitHub `murdock-recode` @ `main` | own work |
+| `data/sources/source_availability.csv` | scripts/combine_matches.py (now incl. verified candidates, journal volumes, renewals, US gov works) | 2026-12-12 | 0.5 MB | `6fd917abf0b8da82…` | GitHub `murdock-recode` @ `main` | derived metadata |
+| `data/sources/society_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.1 MB | `d4567185dd566ee5…` | GitHub `murdock-recode` @ `main` | derived metadata |
 
 HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
 

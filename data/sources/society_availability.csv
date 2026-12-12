@@ -1,176 +1,176 @@
 soc_id,society,region,main_focal_year,hraf_id,n_refs,n_usable_refs,n_article_refs,share_datapoints_usable
-Aa1,!Kung,Southern Africa,1950,FX10,36,1,11,0.028
-Aa2,Dorobo,East Tropical Africa,1920,FL20,6,0,5,0.0
-Aa3,Nama,Southern Africa,1840,FX13,6,2,3,0.333
-Aa4,Bergdama,Southern Africa,1920,,3,0,0,0.0
-Aa5,Mbuti,West-Central Tropical Africa,1930,FO04,8,1,3,0.125
+Aa1,!Kung,Southern Africa,1950,FX10,36,3,9,0.083
+Aa2,Dorobo,East Tropical Africa,1920,FL20,6,1,5,0.167
+Aa3,Nama,Southern Africa,1840,FX13,6,4,3,0.667
+Aa4,Bergdama,Southern Africa,1920,,3,1,0,0.333
+Aa5,Mbuti,West-Central Tropical Africa,1930,FO04,8,1,2,0.125
 Aa6,Sandawe,East Tropical Africa,1920,,3,1,1,0.333
-Aa7,Naron,Southern Africa,1910,,4,3,1,0.75
-Aa8,/Xam,Southern Africa,1850,,3,2,1,0.667
-Aa9,Hadza,East Tropical Africa,1910,,6,0,1,0.0
+Aa7,Naron,Southern Africa,1910,,4,4,1,1.0
+Aa8,/Xam,Southern Africa,1850,,3,3,1,1.0
+Aa9,Hadza,East Tropical Africa,1910,,6,0,0,0.0
 Ab1,Herero,Southern Africa,1900,,2,1,0,0.5
 Ab10,Pondo Xhosa,Southern Africa,1936,,1,1,0,1.0
 Ab11,Xhosa Ngqika,Southern Africa,1850,,3,0,0,0.0
-Ab12,Zulu,Southern Africa,1830,FX20,7,1,1,0.143
+Ab12,Zulu,Southern Africa,1830,FX20,7,2,1,0.286
 Ab13,Tswana,Southern Africa,1880,,9,2,0,0.222
 Ab14,Lovedu,Southern Africa,1930,FX14,1,0,0,0.0
-Ab15,Pedi,Southern Africa,1860,,7,1,4,0.143
+Ab15,Pedi,Southern Africa,1860,,7,3,4,0.429
 Ab16,Lenge,South Tropical Africa,1930,,1,0,0,0.0
-Ab17,Ndau,South Tropical Africa,1920,,3,0,2,0.0
+Ab17,Ndau,South Tropical Africa,1920,,3,2,2,0.667
 Ab18,Shona,South Tropical Africa,1920,FS05,5,1,1,0.2
-Ab19,Ambo,South Tropical Africa,1910,,4,1,2,0.25
+Ab19,Ambo,South Tropical Africa,1910,,4,2,2,0.5
 Ab2,Swazi,Southern Africa,1880,,3,0,0,0.0
-Ab20,Ngumbi,South Tropical Africa,1880,,1,0,1,0.0
-Ab21a,Kisama,South Tropical Africa,1930,,2,0,1,0.0
+Ab20,Ngumbi,South Tropical Africa,1880,,1,1,1,1.0
+Ab21a,Kisama,South Tropical Africa,1930,,2,1,1,0.5
 Ab21b,Bomvana,Southern Africa,1925,,1,0,0,0.0
 Ab22,Chopi,South Tropical Africa,1920,,1,0,0,0.0
 Ab3,Lozi,South Tropical Africa,1890,FQ09,8,2,0,0.25
 Ab4,Tsonga,South Tropical Africa,1920,FT06,1,1,0,1.0
 Ab5,Mbundu,South Tropical Africa,1930,FP13,5,0,1,0.0
-Ab6,Venda,Southern Africa,1900,,4,0,2,0.0
-Ab7,Nyaneka,South Tropical Africa,1920,,1,0,1,0.0
-Ab8,Sotho,Southern Africa,1860,,7,3,2,0.429
-Ab9,Ndebele,South Tropical Africa,1870,,3,1,1,0.333
+Ab6,Venda,Southern Africa,1900,,4,1,1,0.25
+Ab7,Nyaneka,South Tropical Africa,1920,,1,0,0,0.0
+Ab8,Sotho,Southern Africa,1860,,7,4,2,0.571
+Ab9,Ndebele,South Tropical Africa,1870,,3,2,1,0.667
 Ac1,Ila,South Tropical Africa,1920,FQ06,2,1,0,0.5
 Ac10,Chewa,South Tropical Africa,1920,,8,0,5,0.0
 Ac11,Luvale,South Tropical Africa,1930,,2,0,1,0.0
 Ac12,Chokwe,South Tropical Africa,1920,,4,2,0,0.5
 Ac13,Tonga,South Tropical Africa,1950,FR07,2,0,0,0.0
-Ac14,Bakongo,South Tropical Africa,1900,,8,1,5,0.125
-Ac15,Mbala,West-Central Tropical Africa,1900,,3,0,2,0.0
-Ac16,Mitsogho,West-Central Tropical Africa,1940,,2,0,2,0.0
-Ac17,Suku,West-Central Tropical Africa,1910,FO46,8,0,5,0.0
-Ac18,Sundi,West-Central Tropical Africa,1910,,4,0,3,0.0
-Ac19,Teke,West-Central Tropical Africa,1880,,4,0,4,0.0
+Ac14,Bakongo,South Tropical Africa,1900,,8,3,4,0.375
+Ac15,Mbala,West-Central Tropical Africa,1900,,3,2,2,0.667
+Ac16,Mitsogho,West-Central Tropical Africa,1940,,2,0,1,0.0
+Ac17,Suku,West-Central Tropical Africa,1910,FO46,8,1,5,0.125
+Ac18,Sundi,West-Central Tropical Africa,1910,,4,1,1,0.25
+Ac19,Teke,West-Central Tropical Africa,1880,,4,2,3,0.5
 Ac2,Pende,West-Central Tropical Africa,1920,,2,0,1,0.0
-Ac20,Yaka,West-Central Tropical Africa,1920,,3,0,2,0.0
-Ac21,Bunda,West-Central Tropical Africa,1910,,3,0,3,0.0
+Ac20,Yaka,West-Central Tropical Africa,1920,,3,1,1,0.333
+Ac21,Bunda,West-Central Tropical Africa,1910,,3,1,3,0.333
 Ac22,Dzing,West-Central Tropical Africa,1930,,1,0,1,0.0
-Ac23,Lele,West-Central Tropical Africa,1950,,5,0,2,0.0
-Ac24,Sakata,West-Central Tropical Africa,1910,,4,1,3,0.25
-Ac25,Songo,West-Central Tropical Africa,1930,,3,0,2,0.0
+Ac23,Lele,West-Central Tropical Africa,1950,,5,0,0,0.0
+Ac24,Sakata,West-Central Tropical Africa,1910,,4,3,3,0.75
+Ac25,Songo,West-Central Tropical Africa,1930,,3,0,1,0.0
 Ac26,Yanzi,West-Central Tropical Africa,1920,,2,1,0,0.5
 Ac27,Luchazi,South Tropical Africa,1930,,2,0,0,0.0
 Ac28,Luimbe,South Tropical Africa,1930,,2,0,0,0.0
 Ac29,Luwa,West-Central Tropical Africa,1930,,1,0,1,0.0
-Ac3,Bemba,South Tropical Africa,1900,FQ05,13,2,4,0.154
+Ac3,Bemba,South Tropical Africa,1900,FQ05,13,3,4,0.231
 Ac30,Plateau Tonga,South Tropical Africa,1940,FQ12,5,1,1,0.2
 Ac31,Buye,West-Central Tropical Africa,1910,,1,1,0,1.0
 Ac32,Kaonde,South Tropical Africa,1920,,2,0,1,0.0
 Ac33,Lala,South Tropical Africa,1940,,3,0,2,0.0
 Ac34,Luapula,South Tropical Africa,1940,,4,2,1,0.5
-Ac35,Shila,West-Central Tropical Africa,1900,,2,0,2,0.0
-Ac36,Tumbuka,South Tropical Africa,1920,,3,0,1,0.0
+Ac35,Shila,West-Central Tropical Africa,1900,,2,1,2,0.5
+Ac36,Tumbuka,South Tropical Africa,1920,,3,1,1,0.333
 Ac37,Kunda,South Tropical Africa,1950,,1,0,1,0.0
-Ac38,Nyanja,South Tropical Africa,1910,,4,1,1,0.25
+Ac38,Nyanja,South Tropical Africa,1910,,4,2,1,0.5
 Ac39,Nyasa,South Tropical Africa,1920,,2,1,0,0.5
 Ac4,Kuba,West-Central Tropical Africa,1910,,3,1,0,0.333
-Ac40,Sena,South Tropical Africa,1900,,3,0,2,0.0
-Ac41,Makonde,South Tropical Africa,1900,,2,0,2,0.0
-Ac42,Makua,South Tropical Africa,1900,,2,0,1,0.0
+Ac40,Sena,South Tropical Africa,1900,,3,1,1,0.333
+Ac41,Makonde,South Tropical Africa,1900,,2,1,1,0.5
+Ac42,Makua,South Tropical Africa,1900,,2,1,1,0.5
 Ac43,Mambwe,Northeast Tropical Africa,1910,,2,0,0,0.0
 Ac5,Lamba,South Tropical Africa,1920,,2,0,1,0.0
 Ac6,Ndembu,West-Central Tropical Africa,1930,,5,0,1,0.0
-Ac7,Yao,South Tropical Africa,1920,FT07,5,0,3,0.0
-Ac8,Yombe,West-Central Tropical Africa,1930,,5,1,4,0.2
+Ac7,Yao,South Tropical Africa,1920,FT07,5,2,3,0.4
+Ac8,Yombe,West-Central Tropical Africa,1930,,5,2,4,0.4
 Ac9,Ngoni,South Tropical Africa,1940,FR05,4,0,0,0.0
 Ad1,Bajuni,East Tropical Africa,1950,,1,0,0,0.0
-Ad10,Shambaa,East Tropical Africa,1910,,5,0,3,0.0
+Ad10,Shambaa,East Tropical Africa,1910,,5,4,3,0.8
 Ad11,Bena,East Tropical Africa,1930,FN31,1,1,0,1.0
-Ad12,Gusii,East Tropical Africa,1940,FL08,5,1,4,0.2
+Ad12,Gusii,East Tropical Africa,1940,FL08,5,1,3,0.2
 Ad13,Kiga,West-Central Tropical Africa,1930,,3,1,0,0.333
-Ad14,Luguru,East Tropical Africa,1930,,7,0,4,0.0
-Ad15,Iwa,South Tropical Africa,1900,,4,0,2,0.0
-Ad16,Ngonde,South Tropical Africa,1920,FN17,3,1,1,0.333
+Ad14,Luguru,East Tropical Africa,1930,,7,0,3,0.0
+Ad15,Iwa,South Tropical Africa,1900,,4,2,2,0.5
+Ad16,Ngonde,South Tropical Africa,1920,FN17,3,2,1,0.667
 Ad17,Safwa,East Tropical Africa,1920,,1,0,0,0.0
-Ad18,Bende,East Tropical Africa,1910,,2,0,2,0.0
-Ad19,Fipa,East Tropical Africa,1910,,3,0,2,0.0
+Ad18,Bende,East Tropical Africa,1910,,2,2,2,1.0
+Ad19,Fipa,East Tropical Africa,1910,,3,1,2,0.333
 Ad2,Nyoro,East Tropical Africa,1950,FK11,5,1,0,0.2
-Ad20,Nyamwezi,East Tropical Africa,1920,,3,0,1,0.0
+Ad20,Nyamwezi,East Tropical Africa,1920,,3,1,1,0.333
 Ad21,Pimbwe,East Tropical Africa,1930,,1,0,1,0.0
 Ad22,Sukuma,East Tropical Africa,1950,,3,0,0,0.0
-Ad23,Sangu,East Tropical Africa,1910,,2,0,2,0.0
-Ad24,Gogo,East Tropical Africa,1910,,4,0,4,0.0
-Ad25,Rangi,East Tropical Africa,1900,,3,0,3,0.0
-Ad26,Turu,East Tropical Africa,1910,,1,0,1,0.0
-Ad27,Kwere,East Tropical Africa,1880,,2,0,1,0.0
-Ad28,Zigula,East Tropical Africa,1880,,3,1,1,0.333
+Ad23,Sangu,East Tropical Africa,1910,,2,1,2,0.5
+Ad24,Gogo,East Tropical Africa,1910,,4,2,4,0.5
+Ad25,Rangi,East Tropical Africa,1900,,3,0,1,0.0
+Ad26,Turu,East Tropical Africa,1910,,1,1,1,1.0
+Ad27,Kwere,East Tropical Africa,1880,,2,1,1,0.5
+Ad28,Zigula,East Tropical Africa,1880,,3,2,1,0.667
 Ad29,Hadimu,East Tropical Africa,1930,,2,0,0,0.0
-Ad3,Chagga,East Tropical Africa,1910,FN04,6,1,1,0.167
-Ad30,Digo,East Tropical Africa,1890,,3,1,1,0.333
-Ad31,Duruma,East Tropical Africa,1910,,2,0,1,0.0
-Ad32,Giriama,East Tropical Africa,1900,,3,0,2,0.0
-Ad33,Pokomo,East Tropical Africa,1900,,4,0,2,0.0
-Ad34,Kamba,East Tropical Africa,1910,,5,1,2,0.2
+Ad3,Chagga,East Tropical Africa,1910,FN04,6,2,1,0.333
+Ad30,Digo,East Tropical Africa,1890,,3,2,1,0.667
+Ad31,Duruma,East Tropical Africa,1910,,2,1,1,0.5
+Ad32,Giriama,East Tropical Africa,1900,,3,2,2,0.667
+Ad33,Pokomo,East Tropical Africa,1900,,4,3,2,0.75
+Ad34,Kamba,East Tropical Africa,1910,,5,3,2,0.6
 Ad35,Meru,East Tropical Africa,1940,,3,0,1,0.0
-Ad36,Pare,East Tropical Africa,1890,,2,1,1,0.5
+Ad36,Pare,East Tropical Africa,1890,,2,2,1,1.0
 Ad37,Teita,East Tropical Africa,1940,,3,0,1,0.0
-Ad38,Kara,East Tropical Africa,1910,,3,0,3,0.0
+Ad38,Kara,East Tropical Africa,1910,,3,1,3,0.333
 Ad39,Sonjo,East Tropical Africa,1950,,1,0,0,0.0
 Ad4,Kikuyu,East Tropical Africa,1930,FL10,12,2,1,0.167
 Ad40,Tiriki,East Tropical Africa,1950,,1,0,0,0.0
-Ad41,Vugusu,East Tropical Africa,1930,,3,0,0,0.0
-Ad42,Haya,East Tropical Africa,1900,,6,1,2,0.167
-Ad43,Kerewe,East Tropical Africa,1900,,1,0,1,0.0
+Ad41,Vugusu,East Tropical Africa,1930,,3,1,0,0.333
+Ad42,Haya,East Tropical Africa,1900,,6,2,2,0.333
+Ad43,Kerewe,East Tropical Africa,1900,,1,1,1,1.0
 Ad44,Konjo,East Tropical Africa,1920,,2,0,0,0.0
-Ad45,Nyankole,East Tropical Africa,1920,,4,1,1,0.25
+Ad45,Nyankole,East Tropical Africa,1920,,4,2,1,0.5
 Ad46,Soga,East Tropical Africa,1950,,3,1,0,0.333
-Ad47,Sumbwa,East Tropical Africa,1900,,3,0,0,0.0
+Ad47,Sumbwa,East Tropical Africa,1900,,3,1,0,0.333
 Ad48,Toro,East Tropical Africa,1950,,1,0,0,0.0
 Ad49,Zinza,East Tropical Africa,1950,,1,0,0,0.0
 Ad5,Mbugwe,East Tropical Africa,1940,,1,0,0,0.0
 Ad50,Kaguru,East Tropical Africa,1900,,1,0,0,0.0
-Ad51,Ngulu,East Tropical Africa,1930,,2,0,1,0.0
-Ad6,Nyakyusa,East Tropical Africa,1930,FN17,10,2,5,0.2
-Ad7,Ganda,East Tropical Africa,1880,FK07,15,1,4,0.067
-Ad8,Hehe,East Tropical Africa,1910,,3,0,1,0.0
+Ad51,Ngulu,East Tropical Africa,1930,,2,0,0,0.0
+Ad6,Nyakyusa,East Tropical Africa,1930,FN17,10,2,3,0.2
+Ad7,Ganda,East Tropical Africa,1880,FK07,15,1,3,0.067
+Ad8,Hehe,East Tropical Africa,1910,,3,1,1,0.333
 Ad9,Gisu,East Tropical Africa,1900,FK13,2,1,0,0.5
 Ae1,Amba,West-Central Tropical Africa,1950,,2,0,0,0.0
-Ae10,Banyaruanda,West-Central Tropical Africa,1910,FO57,7,0,3,0.0
-Ae11,Songola,West-Central Tropical Africa,1900,,1,0,1,0.0
+Ae10,Banyaruanda,West-Central Tropical Africa,1910,FO57,7,0,2,0.0
+Ae11,Songola,West-Central Tropical Africa,1900,,1,1,1,1.0
 Ae12,Duala,West-Central Tropical Africa,1940,,3,1,1,0.333
-Ae13,Bashi,West-Central Tropical Africa,1920,,4,0,4,0.0
+Ae13,Bashi,West-Central Tropical Africa,1920,,4,4,4,1.0
 Ae14,Ha,East Tropical Africa,1950,,1,0,0,0.0
 Ae15,Hunde,West-Central Tropical Africa,1940,,3,0,3,0.0
-Ae16,Lulua,West-Central Tropical Africa,1910,,3,1,2,0.333
-Ae17,Rega,West-Central Tropical Africa,1900,,2,0,2,0.0
+Ae16,Lulua,West-Central Tropical Africa,1910,,3,3,2,1.0
+Ae17,Rega,West-Central Tropical Africa,1900,,2,1,1,0.5
 Ae18,Songye,West-Central Tropical Africa,1900,,2,2,0,1.0
 Ae19,Garanganze,West-Central Tropical Africa,1930,,1,0,1,0.0
-Ae2,Kpe,West-Central Tropical Africa,1950,,2,0,0,0.0
-Ae20,Ekonda,West-Central Tropical Africa,1940,,5,0,5,0.0
-Ae21,Kela,West-Central Tropical Africa,1920,,2,1,1,0.5
+Ae2,Kpe,West-Central Tropical Africa,1950,,2,1,0,0.5
+Ae20,Ekonda,West-Central Tropical Africa,1940,,5,1,5,0.2
+Ae21,Kela,West-Central Tropical Africa,1920,,2,2,1,1.0
 Ae22,Kutsu,West-Central Tropical Africa,1900,,2,2,0,1.0
 Ae23,Lalia,West-Central Tropical Africa,1930,,3,0,3,0.0
-Ae24,Mongo,West-Central Tropical Africa,1920,,3,0,2,0.0
+Ae24,Mongo,West-Central Tropical Africa,1920,,3,1,2,0.333
 Ae25,Tetela,West-Central Tropical Africa,1920,,3,1,2,0.333
-Ae26,Topoke,West-Central Tropical Africa,1910,,2,1,1,0.5
-Ae27,Lokele,West-Central Tropical Africa,1910,,2,1,1,0.5
-Ae28,Ngala,West-Central Tropical Africa,1900,,4,2,1,0.5
-Ae29,Poto,West-Central Tropical Africa,1900,,2,0,2,0.0
+Ae26,Topoke,West-Central Tropical Africa,1910,,2,2,1,1.0
+Ae27,Lokele,West-Central Tropical Africa,1910,,2,2,1,1.0
+Ae28,Ngala,West-Central Tropical Africa,1900,,4,3,1,0.75
+Ae29,Poto,West-Central Tropical Africa,1900,,2,2,2,1.0
 Ae3,Fang,West-Central Tropical Africa,1910,FH09,3,1,1,0.333
 Ae30,Bira,West-Central Tropical Africa,1920,,2,0,1,0.0
 Ae31,Budu,West-Central Tropical Africa,1920,,2,0,0,0.0
 Ae32,Kumu,West-Central Tropical Africa,1920,,1,0,1,0.0
-Ae33,Ndaka Babali,West-Central Tropical Africa,1920,,4,0,1,0.0
+Ae33,Ndaka Babali,West-Central Tropical Africa,1920,,4,0,0,0.0
 Ae34,Plains Bira,West-Central Tropical Africa,1920,,3,0,1,0.0
-Ae35,Rumbi,West-Central Tropical Africa,1900,,2,0,2,0.0
-Ae36,Bombesa,West-Central Tropical Africa,1920,,1,0,1,0.0
+Ae35,Rumbi,West-Central Tropical Africa,1900,,2,1,2,0.5
+Ae36,Bombesa,West-Central Tropical Africa,1920,,1,1,1,1.0
 Ae37,Budja,West-Central Tropical Africa,1930,,2,0,1,0.0
-Ae38,Ndoko,West-Central Tropical Africa,1920,,1,0,1,0.0
+Ae38,Ndoko,West-Central Tropical Africa,1920,,1,1,1,1.0
 Ae39,Ngombe,West-Central Tropical Africa,1920,,3,1,0,0.333
-Ae4,Nkundo,West-Central Tropical Africa,1930,FO32,7,0,5,0.0
-Ae40,Dzem,West-Central Tropical Africa,1910,,2,0,2,0.0
+Ae4,Nkundo,West-Central Tropical Africa,1930,FO32,7,2,5,0.286
+Ae40,Dzem,West-Central Tropical Africa,1910,,2,1,1,0.5
 Ae41,Kota,West-Central Tropical Africa,1940,,1,0,0,0.0
-Ae42,Ngumba,West-Central Tropical Africa,1900,,2,0,2,0.0
-Ae43,Sanga,West-Central Tropical Africa,1900,,2,0,2,0.0
+Ae42,Ngumba,West-Central Tropical Africa,1900,,2,1,2,0.5
+Ae43,Sanga,West-Central Tropical Africa,1900,,2,2,2,1.0
 Ae44,Bubi,West-Central Tropical Africa,1920,,3,1,0,0.333
-Ae45,Kundu,West Tropical Africa,1900,,2,0,2,0.0
-Ae46,Mpongwe,West-Central Tropical Africa,1870,,3,1,1,0.333
+Ae45,Kundu,West Tropical Africa,1900,,2,2,2,1.0
+Ae46,Mpongwe,West-Central Tropical Africa,1870,,3,2,1,0.667
 Ae47,Puku,West-Central Tropical Africa,1900,,2,1,0,0.5
 Ae48,Bafia,West-Central Tropical Africa,1930,,2,0,0,0.0
-Ae49,Bali Nyonga,West-Central Tropical Africa,1900,,4,1,2,0.25
+Ae49,Bali Nyonga,West-Central Tropical Africa,1900,,4,3,2,0.75
 Ae5,Bamileke,West-Central Tropical Africa,1910,,2,0,0,0.0
-Ae50,Bamum,West-Central Tropical Africa,1920,,4,1,2,0.25
+Ae50,Bamum,West-Central Tropical Africa,1920,,4,2,2,0.5
 Ae51,Banen,West-Central Tropical Africa,1940,,5,0,1,0.0
 Ae52,Fungom,West Tropical Africa,1950,,2,0,0,0.0
 Ae53,Koko,West-Central Tropical Africa,1920,,1,1,0,1.0
@@ -178,139 +178,139 @@ Ae54,Kom,West-Central Tropical Africa,1950,,3,0,1,0.0
 Ae55,Ndob,West-Central Tropical Africa,1950,,2,0,0,0.0
 Ae56,Nsaw,West-Central Tropical Africa,1950,,2,0,0,0.0
 Ae57,Nsungli,West-Central Tropical Africa,1930,,3,0,1,0.0
-Ae58,Tikar,West-Central Tropical Africa,1910,,2,0,2,0.0
+Ae58,Tikar,West-Central Tropical Africa,1910,,2,2,2,1.0
 Ae59,Widikum,West-Central Tropical Africa,1950,,1,0,0,0.0
 Ae6,Luba,West-Central Tropical Africa,1930,,1,0,0,0.0
-Ae7,Baboa,West-Central Tropical Africa,1910,,4,2,1,0.5
-Ae8,Rundi,West-Central Tropical Africa,1910,FO58,6,2,3,0.333
+Ae7,Baboa,West-Central Tropical Africa,1910,,4,3,1,0.75
+Ae8,Rundi,West-Central Tropical Africa,1910,FO58,6,2,2,0.333
 Ae9,Fut,West-Central Tropical Africa,1950,,2,0,0,0.0
-Af1,Fon,West Tropical Africa,1890,FA18,12,1,4,0.083
+Af1,Fon,West Tropical Africa,1890,FA18,12,1,2,0.083
 Af10,Igbo,West Tropical Africa,1930,FF26,9,0,5,0.0
-Af11,Toma,West Tropical Africa,1920,,3,0,2,0.0
+Af11,Toma,West Tropical Africa,1920,,3,1,2,0.333
 Af12,Akyem,West Tropical Africa,1930,FE12,2,0,1,0.0
 Af13,Ebira,West Tropical Africa,1920,,2,1,0,0.5
 Af14,Sherbro,West Tropical Africa,1930,,3,2,0,0.667
-Af15,Kpelle,West Tropical Africa,1920,FD06,4,1,2,0.25
-Af16,Banyang,West Tropical Africa,1910,,3,0,2,0.0
+Af15,Kpelle,West Tropical Africa,1920,FD06,4,1,1,0.25
+Af16,Banyang,West Tropical Africa,1910,,3,2,2,0.667
 Af17,Boki,West Tropical Africa,1900,,2,2,0,1.0
 Af18,Ekoi,West Tropical Africa,1900,,2,1,1,0.5
-Af19,Efik,West Tropical Africa,1950,,3,0,1,0.0
-Af2,Kissi,West Tropical Africa,1950,,2,0,1,0.0
+Af19,Efik,West Tropical Africa,1950,,3,0,0,0.0
+Af2,Kissi,West Tropical Africa,1950,,2,1,1,0.5
 Af20,Ibibio,West Tropical Africa,1910,,3,2,0,0.667
-Af21,Ijaw,West Tropical Africa,1920,,2,0,1,0.0
+Af21,Ijaw,West Tropical Africa,1920,,2,1,1,0.5
 Af22,Itsekiri,West Tropical Africa,1940,,2,0,0,0.0
 Af23,Afikpo,West Tropical Africa,1950,FF26,3,0,0,0.0
 Af24,Edo,West Tropical Africa,1900,,3,1,0,0.333
-Af25,Isoko,West Tropical Africa,1930,,2,0,1,0.0
+Af25,Isoko,West Tropical Africa,1930,,2,0,0,0.0
 Af26,Kukuruku,West Tropical Africa,1900,,2,0,0,0.0
 Af27,Eloyi,West Tropical Africa,1950,,2,0,1,0.0
 Af28,Gbagyi,West Tropical Africa,1910,,1,0,0,0.0
 Af29,Idoma,West Tropical Africa,1950,,3,1,1,0.333
 Af3,Ashanti,West Tropical Africa,1900,FE12,15,3,2,0.2
-Af30,Igala,West Tropical Africa,1920,,4,1,2,0.25
+Af30,Igala,West Tropical Africa,1920,,4,2,2,0.5
 Af31,Koro,West Tropical Africa,1960,,1,0,0,0.0
 Af32,Egba,West Tropical Africa,1920,FF62,2,0,0,0.0
 Af33,Ekiti,West Tropical Africa,1950,FF62,4,0,2,0.0
 Af34,Ife,West Tropical Africa,1930,FF62,3,0,2,0.0
-Af35,Adangme,West Tropical Africa,1940,,3,0,3,0.0
-Af36,Ewe,West Tropical Africa,1900,,6,3,1,0.5
-Af37,Buem,West Tropical Africa,1900,,3,0,2,0.0
+Af35,Adangme,West Tropical Africa,1940,,3,1,3,0.333
+Af36,Ewe,West Tropical Africa,1900,,6,4,1,0.667
+Af37,Buem,West Tropical Africa,1900,,3,1,2,0.333
 Af38,Abron,West Tropical Africa,1900,,3,2,1,0.667
 Af39,Anyi,West Tropical Africa,1900,,4,2,1,0.5
 Af4,Yako,West Tropical Africa,1930,,5,1,3,0.2
-Af40,Assini,West Tropical Africa,1890,,3,0,1,0.0
-Af41,Attie,West Tropical Africa,1890,,3,0,2,0.0
-Af42,Fante,West Tropical Africa,1900,FE12,6,2,3,0.333
-Af43,Ga,West Tropical Africa,1930,,4,0,1,0.0
+Af40,Assini,West Tropical Africa,1890,,3,1,1,0.333
+Af41,Attie,West Tropical Africa,1890,,3,2,2,0.667
+Af42,Fante,West Tropical Africa,1900,FE12,6,5,3,0.833
+Af43,Ga,West Tropical Africa,1930,,4,1,1,0.25
 Af44,Alagya,West Tropical Africa,1900,,1,1,0,1.0
 Af45,Avikam,West Tropical Africa,1900,,2,1,1,0.5
-Af46,Bakwe,West Tropical Africa,1900,,2,1,1,0.5
+Af46,Bakwe,West Tropical Africa,1900,,2,2,1,1.0
 Af47,Krahn,West Tropical Africa,1940,,2,0,1,0.0
 Af48,Kru,West Tropical Africa,1850,,1,1,0,1.0
 Af49,Sapo,West Tropical Africa,1940,,1,0,1,0.0
-Af5,Mende,West Tropical Africa,1930,FC07,9,0,4,0.0
-Af50,Dan,West Tropical Africa,1920,,3,0,2,0.0
+Af5,Mende,West Tropical Africa,1930,FC07,9,0,3,0.0
+Af50,Dan,West Tropical Africa,1920,,3,2,2,0.667
 Af51,Gagu,West Tropical Africa,1920,,1,0,0,0.0
 Af52,Guro,West Tropical Africa,1920,,1,0,0,0.0
 Af53,Tura,West Tropical Africa,1950,,1,0,0,0.0
 Af54,Gbande,West Tropical Africa,1930,,2,0,1,0.0
-Af55,Gola,West Tropical Africa,1950,,1,0,1,0.0
+Af55,Gola,West Tropical Africa,1950,,1,0,0,0.0
 Af56,Ngere,West Tropical Africa,1930,,2,0,1,0.0
-Af57,Temne,West Tropical Africa,1910,,3,1,1,0.333
-Af58,Vai,West Tropical Africa,1900,,5,2,2,0.4
+Af57,Temne,West Tropical Africa,1910,,3,1,0,0.333
+Af58,Vai,West Tropical Africa,1900,,5,3,2,0.6
 Af6,Oyo Yoruba,West Tropical Africa,1950,FF62,3,0,2,0.0
 Af7,Bete,West Tropical Africa,1950,,4,0,3,0.0
-Af8,Nupe,West Tropical Africa,1930,FF52,5,1,1,0.2
-Af9,Baule,West Tropical Africa,1900,,3,1,1,0.333
+Af8,Nupe,West Tropical Africa,1930,FF52,5,2,0,0.4
+Af9,Baule,West Tropical Africa,1900,,3,2,1,0.667
 Ag1,Bambara,West Tropical Africa,1920,FA08,6,2,0,0.333
 Ag10,Konkomba,West Tropical Africa,1940,,6,0,3,0.0
-Ag11,Lobi,West Tropical Africa,1910,,3,1,2,0.333
+Ag11,Lobi,West Tropical Africa,1910,,3,3,2,1.0
 Ag12,Nankanse,West Tropical Africa,1910,,3,1,0,0.333
 Ag13,Kasena,West Tropical Africa,1910,,4,1,1,0.25
-Ag14,Baga,West Tropical Africa,1950,,6,0,3,0.0
+Ag14,Baga,West Tropical Africa,1950,,6,1,3,0.167
 Ag15,Balanta,West Tropical Africa,1930,,1,0,0,0.0
 Ag16,Banyun,West Tropical Africa,1930,,2,0,1,0.0
 Ag17,Biafada,West Tropical Africa,1940,,1,0,1,0.0
-Ag18,Bijogo,West Tropical Africa,1930,,3,0,1,0.0
+Ag18,Bijogo,West Tropical Africa,1930,,3,0,0,0.0
 Ag19,Diola,West Tropical Africa,1930,,2,0,1,0.0
-Ag2,Mossi (Yatenga),West Tropical Africa,1950,FA28,6,1,1,0.167
+Ag2,Mossi (Yatenga),West Tropical Africa,1950,FA28,6,2,1,0.333
 Ag20,Papel,West Tropical Africa,1930,,1,0,0,0.0
 Ag21,Bassari,West Tropical Africa,1910,,1,0,0,0.0
 Ag22,Serer,West Tropical Africa,1920,,4,0,4,0.0
 Ag23,Kasonke,West Tropical Africa,1910,,1,1,0,1.0
-Ag24,Koranko,West Tropical Africa,1910,,3,1,2,0.333
-Ag25,Soninke,West Tropical Africa,1900,,5,0,3,0.0
+Ag24,Koranko,West Tropical Africa,1910,,3,3,2,1.0
+Ag25,Soninke,West Tropical Africa,1900,,5,3,3,0.6
 Ag26,Susu,West Tropical Africa,1930,,3,1,2,0.333
 Ag27,Diula,West Tropical Africa,1910,,2,2,0,1.0
 Ag28,Nononke,West Tropical Africa,1930,,1,0,0,0.0
 Ag29,Samo,West Tropical Africa,1910,,1,1,0,1.0
-Ag3,Dogon,West Tropical Africa,1930,FA16,4,0,2,0.0
-Ag30,Bobo,West Tropical Africa,1910,,3,1,1,0.333
-Ag31,Minianka,West Tropical Africa,1910,,2,0,1,0.0
-Ag32,Senufo,West Tropical Africa,1900,,3,0,2,0.0
-Ag33,Dyan,West Tropical Africa,1920,,1,0,1,0.0
-Ag34,Dorosie,West Tropical Africa,1930,,2,0,2,0.0
+Ag3,Dogon,West Tropical Africa,1930,FA16,4,1,2,0.25
+Ag30,Bobo,West Tropical Africa,1910,,3,2,1,0.667
+Ag31,Minianka,West Tropical Africa,1910,,2,1,1,0.5
+Ag32,Senufo,West Tropical Africa,1900,,3,1,2,0.333
+Ag33,Dyan,West Tropical Africa,1920,,1,1,1,1.0
+Ag34,Dorosie,West Tropical Africa,1930,,2,1,2,0.5
 Ag35,Kulango,West Tropical Africa,1910,,1,1,0,1.0
 Ag36,Lowiili,West Tropical Africa,1950,,2,0,2,0.0
 Ag37,Awuna,West Tropical Africa,1910,,2,1,0,0.5
 Ag38,Builsa,West Tropical Africa,1910,,2,1,0,0.5
-Ag39,Dagara,West Tropical Africa,1910,,3,1,1,0.333
-Ag4,Tallensi,West Tropical Africa,1930,FE11,9,1,5,0.111
+Ag39,Dagara,West Tropical Africa,1910,,3,2,1,0.667
+Ag4,Tallensi,West Tropical Africa,1930,FE11,9,2,4,0.222
 Ag40,Isala,West Tropical Africa,1910,,2,1,0,0.5
 Ag41,Kusasi,West Tropical Africa,1920,,2,0,0,0.0
 Ag42,Nunuma,West Tropical Africa,1910,,2,2,0,1.0
 Ag43,Vagala,West Tropical Africa,1920,,1,0,0,0.0
-Ag44,Dagomba,West Tropical Africa,1910,,3,0,1,0.0
+Ag44,Dagomba,West Tropical Africa,1910,,3,1,1,0.333
 Ag45,Gurma,West Tropical Africa,1930,,3,0,3,0.0
 Ag46,Manprusi,West Tropical Africa,1920,,2,0,0,0.0
 Ag47,Mossi (Ouagadougou),West Tropical Africa,1900,FA28,6,2,2,0.333
-Ag48,Basari,West Tropical Africa,1890,,4,1,2,0.25
+Ag48,Basari,West Tropical Africa,1890,,4,2,1,0.5
 Ag49,Kabre,West Tropical Africa,1930,,3,0,1,0.0
-Ag5,Birifor,West Tropical Africa,1930,,3,0,2,0.0
-Ag50,Moba,West Tropical Africa,1910,,2,0,1,0.0
-Ag51,Somba,West Tropical Africa,1940,,2,0,2,0.0
+Ag5,Birifor,West Tropical Africa,1930,,3,1,2,0.333
+Ag50,Moba,West Tropical Africa,1910,,2,1,1,0.5
+Ag51,Somba,West Tropical Africa,1940,,2,0,1,0.0
 Ag52,Tem,West Tropical Africa,1950,,1,0,0,0.0
 Ag53,Bisa,West Tropical Africa,1960,,1,0,0,0.0
 Ag54,Yalunka,West Tropical Africa,1910,,4,1,0,0.25
-Ag6,Futajalonke,West Tropical Africa,1890,,3,0,3,0.0
+Ag6,Futajalonke,West Tropical Africa,1890,,3,1,2,0.333
 Ag7,Bozo,West Tropical Africa,1930,,2,0,2,0.0
-Ag8,Coniagui,West Tropical Africa,1910,,3,0,2,0.0
+Ag8,Coniagui,West Tropical Africa,1910,,3,1,2,0.333
 Ag9,Malinke,West Tropical Africa,1930,,2,0,2,0.0
-Ah1,Katab,West Tropical Africa,1930,FF38,4,0,2,0.0
+Ah1,Katab,West Tropical Africa,1930,FF38,4,1,2,0.25
 Ah10,Chawai,West Tropical Africa,1920,,2,0,0,0.0
 Ah11,Basa,West Tropical Africa,1950,,1,0,0,0.0
-Ah12,Basakomo,West Tropical Africa,1920,,3,0,2,0.0
+Ah12,Basakomo,West Tropical Africa,1920,,3,1,2,0.333
 Ah13,Dakakari,West Tropical Africa,1930,,1,0,1,0.0
 Ah14,Kamuku,West Tropical Africa,1920,,1,0,0,0.0
-Ah15,Reshe,West Tropical Africa,1920,,2,0,1,0.0
-Ah16,Angas,West Tropical Africa,1900,,2,0,2,0.0
+Ah15,Reshe,West Tropical Africa,1920,,2,1,1,0.5
+Ah16,Angas,West Tropical Africa,1900,,2,1,2,0.5
 Ah17,Birom,West Tropical Africa,1930,,1,0,0,0.0
 Ah18,Burmawa,West Tropical Africa,1930,,1,0,0,0.0
 Ah19,Adara,West Tropical Africa,1930,,3,0,0,0.0
 Ah2,Jukun,West Tropical Africa,1920,,1,0,0,0.0
-Ah20,Kagoro,West Tropical Africa,1920,FF38,5,0,1,0.0
+Ah20,Kagoro,West Tropical Africa,1920,FF38,5,1,1,0.2
 Ah21,Kurama,West Tropical Africa,1920,,2,0,0,0.0
-Ah22,Yergum,West Tropical Africa,1900,,5,1,1,0.2
+Ah22,Yergum,West Tropical Africa,1900,,5,2,1,0.4
 Ah23,Jibu,West Tropical Africa,1920,,2,0,0,0.0
 Ah24,Kentu,West Tropical Africa,1920,,1,0,0,0.0
 Ah25,Tigon,West Tropical Africa,1920,,2,0,0,0.0
@@ -318,7 +318,7 @@ Ah26,Ndoro,West Tropical Africa,1920,,1,0,0,0.0
 Ah27,Zuande,West Tropical Africa,1920,,1,0,0,0.0
 Ah28,Chamba,West Tropical Africa,1920,,1,0,0,0.0
 Ah29,Daka,West Tropical Africa,1920,,1,0,0,0.0
-Ah3,Tiv,West Tropical Africa,1920,FF57,15,0,6,0.0
+Ah3,Tiv,West Tropical Africa,1920,FF57,15,1,5,0.067
 Ah30,Longuda,West Tropical Africa,1920,,1,0,0,0.0
 Ah31,Mumuye,West Tropical Africa,1910,,2,0,0,0.0
 Ah32,Vere,West-Central Tropical Africa,1920,,1,0,0,0.0
@@ -329,92 +329,92 @@ Ah36,Gude,West Tropical Africa,1920,,2,0,0,0.0
 Ah37,Hwana,West Tropical Africa,1920,,1,0,0,0.0
 Ah38,Kapsiki,West-Central Tropical Africa,1930,,3,0,0,0.0
 Ah39,Podokwo,West-Central Tropical Africa,1950,,2,0,0,0.0
-Ah4,Mambila,West-Central Tropical Africa,1920,,3,0,1,0.0
+Ah4,Mambila,West-Central Tropical Africa,1920,,3,0,0,0.0
 Ah5,Margi,West Tropical Africa,1930,,2,0,0,0.0
 Ah6,Gure,West Tropical Africa,1920,,2,0,0,0.0
 Ah7,Mafa,West-Central Tropical Africa,1940,,3,0,1,0.0
-Ah8,Bafute,West-Central Tropical Africa,1910,,3,1,1,0.333
+Ah8,Bafute,West-Central Tropical Africa,1910,,3,2,1,0.667
 Ah9,Anaguta,West Tropical Africa,1920,,2,0,0,0.0
-Ai1,Banda,West-Central Tropical Africa,1920,,2,0,2,0.0
+Ai1,Banda,West-Central Tropical Africa,1920,,2,0,1,0.0
 Ai10,Otoro,Northeast Tropical Africa,1940,,1,0,0,0.0
 Ai11,Mangbetu,West-Central Tropical Africa,1900,,3,2,0,0.667
 Ai12,Fali,West-Central Tropical Africa,1950,,3,0,2,0.0
-Ai13,Laka,Northeast Tropical Africa,1920,,1,0,1,0.0
-Ai14,Mbum,West-Central Tropical Africa,1920,,2,0,1,0.0
-Ai15,Mundang,West-Central Tropical Africa,1900,,3,0,2,0.0
-Ai16,Namshi,West-Central Tropical Africa,1910,,2,0,1,0.0
+Ai13,Laka,Northeast Tropical Africa,1920,,1,1,1,1.0
+Ai14,Mbum,West-Central Tropical Africa,1920,,2,1,1,0.5
+Ai15,Mundang,West-Central Tropical Africa,1900,,3,1,1,0.333
+Ai16,Namshi,West-Central Tropical Africa,1910,,2,0,0,0.0
 Ai17,Gisiga,West-Central Tropical Africa,1930,,2,0,1,0.0
 Ai18,Kotoko,West-Central Tropical Africa,1880,,1,0,0,0.0
-Ai19,Musgu,West-Central Tropical Africa,1910,,2,0,1,0.0
+Ai19,Musgu,West-Central Tropical Africa,1910,,2,1,1,0.5
 Ai2,Nyaro,Northeast Tropical Africa,1940,,1,0,0,0.0
-Ai20,Tupuri,West-Central Tropical Africa,1910,,2,0,1,0.0
-Ai21,Bagirmi,Northeast Tropical Africa,1880,,4,1,1,0.25
+Ai20,Tupuri,West-Central Tropical Africa,1910,,2,1,1,0.5
+Ai21,Bagirmi,Northeast Tropical Africa,1880,,4,2,1,0.5
 Ai22,Sara,Northeast Tropical Africa,1890,,1,1,0,1.0
-Ai23,Bwaka,West-Central Tropical Africa,1920,,4,0,3,0.0
+Ai23,Bwaka,West-Central Tropical Africa,1920,,4,2,3,0.5
 Ai24,Mandja,West-Central Tropical Africa,1900,,2,0,0,0.0
 Ai25,Mbandja,West-Central Tropical Africa,1950,,1,0,0,0.0
 Ai26,Ngbandi,West-Central Tropical Africa,1920,,3,1,0,0.333
-Ai27,Abarambo,West-Central Tropical Africa,1890,,2,0,0,0.0
-Ai28,Popoi,West-Central Tropical Africa,1910,,1,0,1,0.0
-Ai29,Lendu,West-Central Tropical Africa,1920,,5,1,2,0.2
-Ai3,Azande,West-Central Tropical Africa,1920,FO07,14,2,4,0.143
+Ai27,Abarambo,West-Central Tropical Africa,1890,,2,1,0,0.5
+Ai28,Popoi,West-Central Tropical Africa,1910,,1,1,1,1.0
+Ai29,Lendu,West-Central Tropical Africa,1920,,5,2,2,0.4
+Ai3,Azande,West-Central Tropical Africa,1920,FO07,14,3,3,0.214
 Ai30,Lese,West-Central Tropical Africa,1920,,2,0,0,0.0
 Ai31,Logo,West-Central Tropical Africa,1920,,2,0,0,0.0
-Ai32,Lugbara,East Tropical Africa,1920,,5,0,1,0.0
+Ai32,Lugbara,East Tropical Africa,1920,,5,1,1,0.2
 Ai33,Madi,Northeast Tropical Africa,1940,,3,0,1,0.0
-Ai34,Moru,Northeast Tropical Africa,1880,,4,1,1,0.25
-Ai35,Bongo,Northeast Tropical Africa,1870,,3,0,1,0.0
-Ai36,Jur,Northeast Tropical Africa,1920,,6,1,3,0.167
+Ai34,Moru,Northeast Tropical Africa,1880,,4,2,1,0.5
+Ai35,Bongo,Northeast Tropical Africa,1870,,3,1,1,0.333
+Ai36,Jur,Northeast Tropical Africa,1920,,6,2,3,0.333
 Ai37,Koalib,Northeast Tropical Africa,1940,,1,0,0,0.0
 Ai38,Korongo,Northeast Tropical Africa,1930,,2,1,0,0.5
 Ai39,Mesakin,Northeast Tropical Africa,1940,,1,0,0,0.0
-Ai4,Ingassana,Northeast Tropical Africa,1920,,2,1,1,0.5
+Ai4,Ingassana,Northeast Tropical Africa,1920,,2,2,1,1.0
 Ai40,Moro,Northeast Tropical Africa,1940,,1,0,0,0.0
 Ai41,Tira,Northeast Tropical Africa,1930,,2,1,0,0.5
 Ai42,Tullishi,Northeast Tropical Africa,1940,,2,0,0,0.0
 Ai43,Nyimang,Northeast Tropical Africa,1930,,2,0,1,0.0
-Ai44,Anuak,Northeast Tropical Africa,1920,,4,0,4,0.0
+Ai44,Anuak,Northeast Tropical Africa,1920,,4,1,4,0.25
 Ai45,Meban,Northeast Tropical Africa,1930,,2,1,1,0.5
 Ai46,Koma,Northeast Tropical Africa,1930,,2,0,2,0.0
 Ai47,Mao,Northeast Tropical Africa,1939,,3,0,0,0.0
 Ai5,Mamvu,West-Central Tropical Africa,1920,,2,0,0,0.0
-Ai6,Shilluk,Northeast Tropical Africa,1900,FJ23,10,2,3,0.2
-Ai7,Gbaya,West-Central Tropical Africa,1910,,4,0,2,0.0
+Ai6,Shilluk,Northeast Tropical Africa,1900,FJ23,10,3,3,0.3
+Ai7,Gbaya,West-Central Tropical Africa,1910,,4,2,2,0.5
 Ai8,Dilling,Northeast Tropical Africa,1930,,2,0,1,0.0
-Ai9,Masa,Northeast Tropical Africa,1910,,3,0,1,0.0
+Ai9,Masa,Northeast Tropical Africa,1910,,3,1,1,0.333
 Aj1,Teso,East Tropical Africa,1950,,1,0,0,0.0
-Aj10,Acholi,East Tropical Africa,1920,,4,1,2,0.25
-Aj11,Dinka,Northeast Tropical Africa,1900,,8,2,4,0.25
-Aj12,Lotuko,Northeast Tropical Africa,1920,,4,1,2,0.25
+Aj10,Acholi,East Tropical Africa,1920,,4,2,2,0.5
+Aj11,Dinka,Northeast Tropical Africa,1900,,8,4,4,0.5
+Aj12,Lotuko,Northeast Tropical Africa,1920,,4,2,2,0.5
 Aj13,Pojulu,Northeast Tropical Africa,1930,,3,1,0,0.333
 Aj14,Kakwa,Northeast Tropical Africa,1931,,2,0,0,0.0
-Aj15,Kuku,Northeast Tropical Africa,1900,,4,1,1,0.25
+Aj15,Kuku,Northeast Tropical Africa,1900,,4,2,1,0.5
 Aj16,Mondari,Northeast Tropical Africa,1930,,3,0,0,0.0
-Aj17,Alur,West-Central Tropical Africa,1890,,4,1,2,0.25
+Aj17,Alur,West-Central Tropical Africa,1890,,4,3,2,0.75
 Aj18,Bodi,Northeast Tropical Africa,1950,,1,0,0,0.0
-Aj19,Didinga,East Tropical Africa,1920,,3,0,2,0.0
+Aj19,Didinga,East Tropical Africa,1920,,3,2,2,0.667
 Aj2,Maasi,East Tropical Africa,1900,FL12,5,3,1,0.6
 Aj20,Suri,Northeast Tropical Africa,1940,,3,0,2,0.0
 Aj21,Jie,East Tropical Africa,1930,,5,0,2,0.0
 Aj22,Labwor,East Tropical Africa,1930,,2,0,1,0.0
-Aj23,Plains Suk,East Tropical Africa,1950,,5,1,2,0.2
+Aj23,Plains Suk,East Tropical Africa,1950,,5,1,1,0.2
 Aj24,Toposa,Northeast Tropical Africa,1930,,2,0,0,0.0
 Aj25,Keyu,East Tropical Africa,1920,,2,1,0,0.5
-Aj26,Hill Suk,East Tropical Africa,1910,,5,1,2,0.2
+Aj26,Hill Suk,East Tropical Africa,1910,,5,2,2,0.4
 Aj27,Sapei,East Tropical Africa,1920,,1,1,0,1.0
 Aj28,Tatoga,East Tropical Africa,1940,,4,1,2,0.25
 Aj29,Samburu,East Tropical Africa,1950,,1,0,0,0.0
-Aj3,Nuer,Northeast Tropical Africa,1930,FJ22,7,2,3,0.286
+Aj3,Nuer,Northeast Tropical Africa,1930,FJ22,7,3,3,0.429
 Aj30,Karamojong,East Tropical Africa,1950,,2,0,1,0.0
-Aj31,Pari,Northeast Tropical Africa,1920,,3,0,3,0.0
+Aj31,Pari,Northeast Tropical Africa,1920,,3,2,3,0.667
 Aj4,Lango,East Tropical Africa,1920,,2,1,0,0.5
-Aj5,Turkana,East Tropical Africa,1920,FL17,5,0,3,0.0
-Aj6,Luo,East Tropical Africa,1940,FL11,8,0,7,0.0
+Aj5,Turkana,East Tropical Africa,1920,FL17,5,3,3,0.6
+Aj6,Luo,East Tropical Africa,1940,FL11,8,2,5,0.25
 Aj7,Nandi,East Tropical Africa,1910,,5,1,1,0.2
-Aj8,Bari,Northeast Tropical Africa,1920,,5,2,2,0.4
-Aj9,Kipsigis,East Tropical Africa,1920,,3,0,1,0.0
+Aj8,Bari,Northeast Tropical Africa,1920,,5,3,2,0.6
+Aj9,Kipsigis,East Tropical Africa,1920,,3,1,1,0.333
 Ca1,Konso,Northeast Tropical Africa,1930,MP17,4,0,0,0.0
-Ca10,Somali (Esa),Northeast Tropical Africa,1880,MO04,3,0,1,0.0
+Ca10,Somali (Esa),Northeast Tropical Africa,1880,MO04,3,1,1,0.333
 Ca11,Arusi,Northeast Tropical Africa,1890,,2,1,0,0.5
 Ca12,Gibe,Northeast Tropical Africa,1880,,4,1,0,0.25
 Ca13,Macha,Northeast Tropical Africa,1950,,3,0,1,0.0
@@ -425,7 +425,7 @@ Ca17,Tsamai,Northeast Tropical Africa,1950,,2,0,0,0.0
 Ca18,Arbore,Northeast Tropical Africa,1940,,3,0,1,0.0
 Ca19,Banna,Northeast Tropical Africa,1950,,2,0,0,0.0
 Ca2,Somali (Dolbahanta),Northeast Tropical Africa,1950,MO04,8,0,0,0.0
-Ca20,Galab,Northeast Tropical Africa,1890,,3,0,1,0.0
+Ca20,Galab,Northeast Tropical Africa,1890,,3,1,1,0.333
 Ca21,Hamar,Northeast Tropical Africa,1950,,3,0,1,0.0
 Ca22,Male,Northeast Tropical Africa,1950,,1,0,0,0.0
 Ca23,Bako,Northeast Tropical Africa,1950,,1,0,0,0.0
@@ -435,12 +435,12 @@ Ca26,Ubamer,Northeast Tropical Africa,1950,,1,0,0,0.0
 Ca27,Anfillo,Northeast Tropical Africa,1930,,2,0,0,0.0
 Ca28,Basketo,Northeast Tropical Africa,1950,,2,0,0,0.0
 Ca29,Yem,Northeast Tropical Africa,1920,,2,0,0,0.0
-Ca3,Tigrinya,Northeast Tropical Africa,1950,,3,1,1,0.333
+Ca3,Tigrinya,Northeast Tropical Africa,1950,,3,1,0,0.333
 Ca30,Kafa,Northeast Tropical Africa,1890,MP14,3,0,0,0.0
-Ca31,Beta Israel,Northeast Tropical Africa,1860,,4,1,2,0.25
-Ca32,Nara,Northeast Tropical Africa,1860,,4,2,1,0.5
-Ca33,Kunama,Northeast Tropical Africa,1860,,4,2,1,0.5
-Ca34,Ababda,Northern Africa,1920,,3,1,1,0.333
+Ca31,Beta Israel,Northeast Tropical Africa,1860,,4,1,1,0.25
+Ca32,Nara,Northeast Tropical Africa,1860,,4,2,0,0.5
+Ca33,Kunama,Northeast Tropical Africa,1860,,4,2,0,0.5
+Ca34,Ababda,Northern Africa,1920,,3,2,1,0.667
 Ca35,Amarar,Northeast Tropical Africa,1930,,2,0,2,0.0
 Ca36,Beni-Amer,Northeast Tropical Africa,1860,,3,1,2,0.333
 Ca37,Blin,Northeast Tropical Africa,1850,,1,1,0,1.0
@@ -452,66 +452,66 @@ Ca41,Dorse,Northeast Tropical Africa,1950,,2,0,1,0.0
 Ca42,Shako,Northeast Tropical Africa,1950,,1,0,0,0.0
 Ca43,Hadendowa,Northeast Tropical Africa,1930,,2,0,1,0.0
 Ca5,Bisharin,Northeast Tropical Africa,1930,,3,0,2,0.0
-Ca6,Afar,Northeast Tropical Africa,1880,,4,1,2,0.25
+Ca6,Afar,Northeast Tropical Africa,1880,,4,2,2,0.5
 Ca7,Amhara,Northeast Tropical Africa,1950,MP05,2,0,0,0.0
 Ca8,Gurage,Northeast Tropical Africa,1940,,2,0,2,0.0
 Ca9,Goroa,East Tropical Africa,1890,,3,2,0,0.667
-Cb1,Maguzawa,West Tropical Africa,1940,MS12,2,0,2,0.0
+Cb1,Maguzawa,West Tropical Africa,1940,MS12,2,0,1,0.0
 Cb10,Karekare,West Tropical Africa,1920,,1,0,0,0.0
-Cb11,Midobi,Northeast Tropical Africa,1900,,4,0,3,0.0
-Cb12,Gimma,Northeast Tropical Africa,1920,,1,0,1,0.0
-Cb13,Habbaniya,Northeast Tropical Africa,1930,,1,0,1,0.0
-Cb14,Hemat,Northeast Tropical Africa,1910,,2,0,2,0.0
+Cb11,Midobi,Northeast Tropical Africa,1900,,4,3,3,0.75
+Cb12,Gimma,Northeast Tropical Africa,1920,,1,1,1,1.0
+Cb13,Habbaniya,Northeast Tropical Africa,1930,,1,1,1,1.0
+Cb14,Hemat,Northeast Tropical Africa,1910,,2,2,2,1.0
 Cb15,Messiria Humr,Northeast Tropical Africa,1940,,2,0,2,0.0
-Cb16,Shuwa,Northeast Tropical Africa,1920,,2,0,1,0.0
-Cb17,Fur,Northeast Tropical Africa,1880,,5,1,2,0.2
+Cb16,Shuwa,Northeast Tropical Africa,1920,,2,1,1,0.5
+Cb17,Fur,Northeast Tropical Africa,1880,,5,2,2,0.4
 Cb18,Kanembu,Northeast Tropical Africa,1930,,3,0,0,0.0
-Cb19,Kanuri,West Tropical Africa,1870,MS14,6,3,1,0.5
+Cb19,Kanuri,West Tropical Africa,1870,MS14,6,4,1,0.667
 Cb2,Wolof,West Tropical Africa,1950,MS30,10,0,0,0.0
 Cb20,Zerma,West Tropical Africa,1920,,2,0,2,0.0
 Cb21,Djafun,West-Central Tropical Africa,1930,,1,0,1,0.0
-Cb22,Liptako,West Tropical Africa,1920,,2,0,2,0.0
+Cb22,Liptako,West Tropical Africa,1920,,2,1,2,0.5
 Cb23,Tukulor,West Tropical Africa,1930,,2,0,2,0.0
 Cb24,Wodaabe Fulani,West Tropical Africa,1950,,10,1,1,0.1
 Cb25,Tazarawa Hausa,West Tropical Africa,1930,,1,0,1,0.0
-Cb26,Zazzagawa Hausa,West Tropical Africa,1950,MS12,12,0,4,0.0
-Cb27,Bachama,West Tropical Africa,1920,,2,0,1,0.0
+Cb26,Zazzagawa Hausa,West Tropical Africa,1950,MS12,12,0,3,0.0
+Cb27,Bachama,West Tropical Africa,1920,,2,1,1,0.5
 Cb28,Dera,West Tropical Africa,1920,,1,0,0,0.0
 Cb29,Ngizim,West Tropical Africa,1920,,1,0,0,0.0
 Cb3,Songhai,West Tropical Africa,1940,MS20,7,0,3,0.0
-Cb4,Hasania,Northeast Tropical Africa,1920,,1,0,1,0.0
-Cb5,Buduma,Northeast Tropical Africa,1910,,3,0,1,0.0
+Cb4,Hasania,Northeast Tropical Africa,1920,,1,1,1,1.0
+Cb5,Buduma,Northeast Tropical Africa,1910,,3,1,1,0.333
 Cb6,Tera,West Tropical Africa,1920,,1,0,0,0.0
 Cb7,Bolewa,West Tropical Africa,1920,,1,0,0,0.0
-Cb8,Bororo Fulani,West Tropical Africa,1920,,5,0,2,0.0
+Cb8,Bororo Fulani,West Tropical Africa,1920,,5,1,1,0.2
 Cb9,Hausa Kanawa,West Tropical Africa,1940,MS12,2,0,0,0.0
-Cc1,Regeibat,West Tropical Africa,1950,,3,0,2,0.0
-Cc10,Asben,West Tropical Africa,1900,,5,2,2,0.4
+Cc1,Regeibat,West Tropical Africa,1950,,3,1,2,0.333
+Cc10,Asben,West Tropical Africa,1900,,5,2,1,0.4
 Cc11,Azjer,Northern Africa,1860,,1,1,0,1.0
 Cc12,Ifora,West Tropical Africa,1944,,1,0,0,0.0
-Cc13,Udalan Tuareg,West Tropical Africa,1920,,2,0,2,0.0
+Cc13,Udalan Tuareg,West Tropical Africa,1920,,2,1,2,0.5
 Cc14,Daza,Northeast Tropical Africa,1880,,7,0,0,0.0
-Cc15,Drawa,Northern Africa,1920,,3,0,2,0.0
-Cc16,Chaambra,Northern Africa,1930,,2,0,1,0.0
+Cc15,Drawa,Northern Africa,1920,,3,1,2,0.333
+Cc16,Chaambra,Northern Africa,1930,,2,1,1,0.5
 Cc17,Delim,Northern Africa,1930,,2,0,1,0.0
 Cc18,Kunta,West Tropical Africa,1910,,2,1,1,0.5
 Cc19,Trarza,West Tropical Africa,1950,,2,1,1,0.5
-Cc2,Teda,Northeast Tropical Africa,1950,MS22,6,1,3,0.167
+Cc2,Teda,Northeast Tropical Africa,1950,MS22,6,2,3,0.333
 Cc20,Zenaga,West Tropical Africa,1910,,2,1,1,0.5
-Cc3,Siwans,Northern Africa,1920,MR14,3,1,2,0.333
+Cc3,Siwans,Northern Africa,1920,MR14,3,2,2,0.667
 Cc4,Mzab,Northern Africa,1920,,2,2,0,1.0
-Cc5,Kel Antessar,West Tropical Africa,1910,,4,1,2,0.25
-Cc6,Kababish,Northeast Tropical Africa,1910,,2,0,2,0.0
+Cc5,Kel Antessar,West Tropical Africa,1910,,4,3,2,0.75
+Cc6,Kababish,Northeast Tropical Africa,1910,,2,1,2,0.5
 Cc7,Barabish,West Tropical Africa,1950,,1,0,0,0.0
 Cc8,Aulliminden,West Tropical Africa,1890,,1,1,0,1.0
-Cc9,Tuareg Ahaggar,Northern Africa,1920,MS25,5,1,2,0.2
-Cd1,Barabra,Northern Africa,1920,,5,0,1,0.0
+Cc9,Tuareg Ahaggar,Northern Africa,1920,MS25,5,2,2,0.4
+Cd1,Barabra,Northern Africa,1920,,5,1,1,0.2
 Cd10,Zekara,Northern Africa,1900,,2,2,0,1.0
-Cd11,Guanche,Macaronesia,1500,,3,1,1,0.333
-Cd12,Algerians,Northern Africa,1870,,4,2,1,0.5
+Cd11,Guanche,Macaronesia,1500,,3,2,1,0.667
+Cd12,Algerians,Northern Africa,1870,,4,4,1,1.0
 Cd13,Hamama,Northern Africa,1930,,3,1,0,0.333
-Cd14,Hamyan,Northern Africa,1870,,2,1,0,0.5
-Cd15,Jebala,Northern Africa,1910,,2,0,1,0.0
+Cd14,Hamyan,Northern Africa,1870,,2,2,0,1.0
+Cd15,Jebala,Northern Africa,1910,,2,1,1,0.5
 Cd16,Moroccans,Northern Africa,1930,,1,0,0,0.0
 Cd17,Nail,Northern Africa,1920,,1,1,0,1.0
 Cd18,Saadi,Northern Africa,1920,MT09,2,0,0,0.0
@@ -521,14 +521,14 @@ Cd20,Sanusi,Northern Africa,1940,MT09,1,0,0,0.0
 Cd21,Tunisians,Northern Africa,1930,,2,1,0,0.5
 Cd3,Riffians,Northern Africa,1920,MX03,4,0,2,0.0
 Cd4,Kabyle,Northern Africa,1890,,3,2,0,0.667
-Cd5,Shluh,Northern Africa,1920,MW11,3,2,1,0.667
+Cd5,Shluh,Northern Africa,1920,MW11,3,3,1,1.0
 Cd6,Ancient Egyptians,Northern Africa,-1400,,4,2,0,0.5
-Cd7,Beraber,Northern Africa,1910,,6,1,4,0.167
+Cd7,Beraber,Northern Africa,1910,,6,5,4,0.833
 Cd8,Shawiya,Northern Africa,1910,,3,2,0,0.667
-Cd9,Tekna,Northern Africa,1900,,1,0,1,0.0
-Ce1,Gheg,Southeastern Europe,1900,EG01,6,4,2,0.667
+Cd9,Tekna,Northern Africa,1900,,1,0,0,0.0
+Ce1,Gheg,Southeastern Europe,1900,EG01,6,5,2,0.833
 Ce2,Portuguese,Southwestern Europe,1950,,3,0,0,0.0
-Ce3,Ancient Romans,Southeastern Europe,100,EI09,14,5,0,0.357
+Ce3,Ancient Romans,Southeastern Europe,100,EI09,14,6,0,0.429
 Ce4,French Basques,Southwestern Europe,1930,EX08,5,0,0,0.0
 Ce5,Neapolitans,Southeastern Europe,1960,,1,0,0,0.0
 Ce6,Spaniards,Southwestern Europe,1950,,1,1,0,1.0
@@ -539,33 +539,33 @@ Cf2,Boers,South Tropical Africa,1850,,4,3,0,0.75
 Cf3,Tristan da Cunha,Subantarctic Islands,1930,,1,0,0,0.0
 Cf4,Brazilians,Brazil,1940,,1,0,1,0.0
 Cf5,French Canadians,Eastern Canada,1930,,1,1,0,1.0
-Cg1,Dutch,Middle Europe,1950,,2,1,1,0.5
+Cg1,Dutch,Middle Europe,1950,,2,1,0,0.5
 Cg2,Icelanders,Northern Europe,1100,EQ02,3,2,1,0.667
 Cg3,Irish,Northern Europe,1930,ER06,6,0,0,0.0
-Cg4,Sami,Northern Europe,1950,EP04,10,0,5,0.0
+Cg4,Sami,Northern Europe,1950,EP04,10,1,3,0.1
 Cg5,Walloons,Middle Europe,1950,,1,0,0,0.0
 Ch1,Serbs,Southeastern Europe,1950,EF06,3,0,0,0.0
-Ch10,Romanians,Southeastern Europe,1910,,1,0,1,0.0
+Ch10,Romanians,Southeastern Europe,1910,,1,1,1,1.0
 Ch11,Russians,Eastern Europe,1955,,11,1,1,0.091
 Ch2,Hutsuls,Eastern Europe,1890,,3,1,0,0.333
 Ch3,Czechs,Middle Europe,1940,,2,1,0,0.5
-Ch4,Mari,Eastern Europe,1900,,2,0,0,0.0
-Ch5,Bulgarians,Southeastern Europe,1940,EE01,2,1,1,0.5
+Ch4,Mari,Eastern Europe,1900,,2,1,0,0.5
+Ch5,Bulgarians,Southeastern Europe,1940,EE01,2,2,1,1.0
 Ch6,Byelorussians,Eastern Europe,1910,,1,0,0,0.0
 Ch7,Ukrainians,Eastern Europe,1930,RD01,1,0,0,0.0
 Ch8,Magyar,Middle Europe,1940,EC01,1,1,0,1.0
 Ch9,Lithuanians,Eastern Europe,1930,,1,1,0,1.0
 Ci1,Kalmyk,Eastern Europe,1920,,2,0,0,0.0
-Ci10,Armenians,Caucasus,1900,,4,0,3,0.0
-Ci11,Kurd,Western Asia,1940,MA11,5,0,2,0.0
-Ci12,Abkhaz,Caucasus,1880,RI03,4,0,1,0.0
+Ci10,Armenians,Caucasus,1900,,4,3,3,0.75
+Ci11,Kurd,Western Asia,1940,MA11,5,0,0,0.0
+Ci12,Abkhaz,Caucasus,1880,RI03,4,2,1,0.5
 Ci2,Khevsur,Caucasus,1930,,1,0,0,0.0
 Ci3,Kumyk,Caucasus,1900,,1,0,0,0.0
-Ci4,Cherkess,Caucasus,1920,,2,0,2,0.0
+Ci4,Cherkess,Caucasus,1920,,2,2,2,1.0
 Ci5,Turks,Western Asia,1950,MB01,8,0,1,0.0
-Ci6,Ossetians,Caucasus,1880,,3,2,1,0.667
-Ci7,Chechen,Caucasus,1900,,2,0,1,0.0
-Ci8,Georgians,Caucasus,1850,RI01,3,0,1,0.0
+Ci6,Ossetians,Caucasus,1880,,3,3,1,1.0
+Ci7,Chechen,Caucasus,1900,,2,1,1,0.5
+Ci8,Georgians,Caucasus,1850,RI01,3,0,0,0.0
 Ci9,Svan,Caucasus,1910,,1,0,0,0.0
 Cj1,Syrians,Western Asia,1950,MD01,1,0,1,0.0
 Cj10,Madan,Western Asia,1950,,2,0,1,0.0
@@ -574,12 +574,12 @@ Cj3,Hebrews,Western Asia,-800,,8,0,0,0.0
 Cj4,Babylonians,Western Asia,-2000,,7,3,0,0.429
 Cj5,Mutair,Arabian Peninsula,1930,,1,0,0,0.0
 Cj6,Jordanians,Western Asia,1950,MG01,2,1,1,0.5
-Cj7,Lebanese,Western Asia,1950,ME01,8,0,4,0.0
+Cj7,Lebanese,Western Asia,1950,ME01,8,0,3,0.0
 Cj8,Druze,Western Asia,1930,,2,0,0,0.0
 Cj9,Yemeni,Arabian Peninsula,1950,ML01,1,1,0,1.0
 Ea1,Sindhi,Indian Subcontinent,1950,,2,0,0,0.0
 Ea10,Marri,Indian Subcontinent,1950,,1,0,0,0.0
-Ea11,Ghilzai,Western Asia,1950,,2,1,1,0.5
+Ea11,Ghilzai,Western Asia,1950,,2,1,0,0.5
 Ea12,Qashqui,Western Asia,1940,,2,0,2,0.0
 Ea13,Punjabi,Indian Subcontinent,1950,,10,0,0,0.0
 Ea2,Yusufzai,Indian Subcontinent,1950,AU04,3,1,2,0.333
@@ -588,70 +588,70 @@ Ea4,Kohistani,Indian Subcontinent,1950,,1,1,0,1.0
 Ea5,Nuristani,Western Asia,1890,,2,2,0,1.0
 Ea6,Basseri,Western Asia,1958,MA10,2,0,0,0.0
 Ea7,Moghol,Western Asia,1950,,1,0,0,0.0
-Ea8,Bakhtiari,Western Asia,1920,,2,0,1,0.0
+Ea8,Bakhtiari,Western Asia,1920,,2,1,1,0.5
 Ea9,Iranians,Western Asia,1950,,1,0,0,0.0
-Eb1,Kazakh,Middle Asia,1910,RQ02,6,0,3,0.0
+Eb1,Kazakh,Middle Asia,1910,RQ02,6,1,2,0.167
 Eb2,Tu,China,1920,AE09,2,0,1,0.0
-Eb3,Khalka,Mongolia,1940,AH01,5,1,0,0.2
+Eb3,Khalka,Mongolia,1940,AH01,5,2,0,0.4
 Eb4,Dagur,China,1940,,1,1,0,1.0
 Eb5,Turkmen,Middle Asia,1910,,2,1,0,0.5
 Eb6,Buryat,Siberia,1900,,4,0,1,0.0
 Eb7,Chahar,China,1930,,2,1,0,0.5
-Eb8,Uzbek,Middle Asia,1800,,1,0,1,0.0
-Ec1,Nivkh,Russian Far East,1920,RX02,6,1,2,0.167
-Ec10,Ob Ostyak,Siberia,1880,,4,0,4,0.0
+Eb8,Uzbek,Middle Asia,1800,,1,0,0,0.0
+Ec1,Nivkh,Russian Far East,1920,RX02,6,2,2,0.333
+Ec10,Ob Ostyak,Siberia,1880,,4,2,4,0.5
 Ec11,Selkup,Siberia,1900,,2,0,0,0.0
-Ec2,Yakut,Siberia,1900,RV02,4,0,2,0.0
-Ec3,Chukchi,Russian Far East,1900,RY02,5,0,3,0.0
-Ec4,Yurak-Samoyeds,Siberia,1900,RU04,9,4,2,0.444
+Ec2,Yakut,Siberia,1900,RV02,4,1,2,0.25
+Ec3,Chukchi,Russian Far East,1900,RY02,5,3,2,0.6
+Ec4,Yurak-Samoyeds,Siberia,1900,RU04,9,5,2,0.556
 Ec5,Koryak,Russian Far East,1900,RY04,3,3,0,1.0
-Ec6,Yukaghir,Siberia,1850,,1,0,0,0.0
-Ec7,Ainu,Eastern Asia,1900,AB06,9,1,4,0.111
+Ec6,Yukaghir,Siberia,1850,,1,1,0,1.0
+Ec7,Ainu,Eastern Asia,1900,AB06,9,3,4,0.333
 Ec8,Ket,Siberia,1900,,1,0,1,0.0
 Ec9,Nanai,China,1920,,1,0,1,0.0
-Ed1,Koreans,Eastern Asia,1950,AA01,6,1,1,0.167
+Ed1,Koreans,Eastern Asia,1950,AA01,6,2,1,0.333
 Ed10,Shantung,China,1930,,1,0,0,0.0
 Ed13,Ishigakians,Eastern Asia,1940,,1,0,0,0.0
 Ed14,Man,Indo-China,,,2,2,0,1.0
 Ed15a,Miyakans,Eastern Asia,1950,,1,0,0,0.0
-Ed15b,Kiangsu,China,1936,,6,2,0,0.333
+Ed15b,Kiangsu,China,1936,,6,3,0,0.5
 Ed16,Cantonese,China,1940,,1,0,0,0.0
-Ed2,Lolo,China,1940,AE04,6,2,1,0.333
+Ed2,Lolo,China,1940,AE04,6,3,1,0.5
 Ed3,Manchu,China,1920,AG01,1,1,0,1.0
 Ed4,Miao,China,1940,AE05,2,0,2,0.0
-Ed5,Japanese,Eastern Asia,1950,AB43,7,1,0,0.143
+Ed5,Japanese,Eastern Asia,1950,AB43,7,2,0,0.286
 Ed6,Min Chinese,China,1920,,1,1,0,1.0
 Ed7,Okinawans,Eastern Asia,1950,AC07,4,0,0,0.0
 Ed8,Minchia,China,1930,,1,0,0,0.0
 Ed9,Li,China,1930,,3,0,0,0.0
-Ee1,Adi,Indian Subcontinent,1940,,2,1,1,0.5
-Ee2,Burusho,China,1930,AV07,6,3,2,0.5
+Ee1,Adi,Indian Subcontinent,1940,,2,1,0,0.5
+Ee2,Burusho,China,1930,AV07,6,4,2,0.667
 Ee3,Lepcha,China,1930,AK05,3,2,0,0.667
-Ee4,Central Tibetans,China,1920,AJ01,15,6,3,0.4
-Ee5,Shina,Indian Subcontinent,1870,,2,1,0,0.5
+Ee4,Central Tibetans,China,1920,AJ01,15,7,3,0.467
+Ee5,Shina,Indian Subcontinent,1870,,2,2,0,1.0
 Ee6,Sherpa,China,1950,AK06,1,0,0,0.0
 Ee7,Kachari,Indian Subcontinent,1840,,2,2,0,1.0
 Ee8,Magar,Indian Subcontinent,1950,,1,0,0,0.0
-Ef1,Santal,Indian Subcontinent,1940,AW42,4,0,2,0.0
-Ef10,Bihari,Indian Subcontinent,1880,AW02,3,2,1,0.667
+Ef1,Santal,Indian Subcontinent,1940,AW42,4,1,1,0.25
+Ef10,Bihari,Indian Subcontinent,1880,AW02,3,2,0,0.667
 Ef11,Uttar Pradesh,Indian Subcontinent,1945,AW19,10,0,5,0.0
 Ef2,Bengali,Indian Subcontinent,1940,AW69,5,1,2,0.2
 Ef3,Indo-Iranian,Indian Subcontinent,-800,,1,1,0,1.0
-Ef4,Ho,Indian Subcontinent,1920,,2,1,1,0.5
-Ef5,Bhil,Indian Subcontinent,1900,AW25,4,2,2,0.5
-Ef6,Kurukh,Indian Subcontinent,1940,,2,1,0,0.5
-Ef7,Pahari,Indian Subcontinent,1950,,3,1,2,0.333
+Ef4,Ho,Indian Subcontinent,1920,,2,1,0,0.5
+Ef5,Bhil,Indian Subcontinent,1900,AW25,4,3,2,0.75
+Ef6,Kurukh,Indian Subcontinent,1940,,2,2,0,1.0
+Ef7,Pahari,Indian Subcontinent,1950,,3,1,1,0.333
 Ef8,Kashmiri,Indian Subcontinent,1950,AV04,3,1,0,0.333
-Ef9,Gujarati,Indian Subcontinent,1920,AW07,2,1,1,0.5
+Ef9,Gujarati,Indian Subcontinent,1920,AW07,2,2,1,1.0
 Eg1,Chenchu,Indian Subcontinent,1940,,1,1,0,1.0
 Eg10,Telugu,Indian Subcontinent,1950,AW17,3,1,0,0.333
 Eg11,Koya,Indian Subcontinent,1960,,1,0,1,0.0
 Eg12,Khond,Indian Subcontinent,1940,,2,0,1,0.0
-Eg13,Muria Gond,Indian Subcontinent,1941,AW32,1,0,0,0.0
+Eg13,Muria Gond,Indian Subcontinent,1941,AW32,1,1,0,1.0
 Eg14,Reddi,Indian Subcontinent,1940,,1,1,0,1.0
-Eg2,Tamil,Indian Subcontinent,1880,AW16,2,0,1,0.0
+Eg2,Tamil,Indian Subcontinent,1880,AW16,2,0,0,0.0
 Eg3,Madia,Indian Subcontinent,1938,AW32,1,1,0,1.0
-Eg4,Toda,Indian Subcontinent,1900,AW60,6,2,2,0.333
+Eg4,Toda,Indian Subcontinent,1900,AW60,6,3,2,0.5
 Eg5,Kodavas,Indian Subcontinent,1930,AW05,2,0,1,0.0
 Eg6,Kerala,Indian Subcontinent,1799,AW11,2,0,0,0.0
 Eg7,Hill Bhuiya,Indian Subcontinent,1930,,1,1,0,1.0
@@ -661,15 +661,15 @@ Eh1,Andamanese,Indo-China,1870,AZ02,2,2,0,1.0
 Eh10,Betsileo,Western Indian Ocean,,,1,0,1,0.0
 Eh2,Merina,Western Indian Ocean,1900,,2,2,0,1.0
 Eh3,Tanala,Western Indian Ocean,1930,FY08,4,0,1,0.0
-Eh4,Vedda,Indian Subcontinent,1900,AX05,4,1,2,0.25
-Eh5,Nicobarese,Indo-China,1890,AZ07,4,1,2,0.25
-Eh6,Sinhalese,Indian Subcontinent,1950,AX04,16,3,8,0.188
-Eh7,Antandroy,Western Indian Ocean,1900,,3,0,1,0.0
-Eh8,Sakalava,Western Indian Ocean,1900,,3,0,1,0.0
+Eh4,Vedda,Indian Subcontinent,1900,AX05,4,2,2,0.5
+Eh5,Nicobarese,Indo-China,1890,AZ07,4,3,2,0.75
+Eh6,Sinhalese,Indian Subcontinent,1950,AX04,16,4,7,0.25
+Eh7,Antandroy,Western Indian Ocean,1900,,3,1,1,0.333
+Eh8,Sakalava,Western Indian Ocean,1900,,3,1,1,0.333
 Eh9,Antaisaka,Western Indian Ocean,1930,,1,1,0,1.0
 Ei1,Garo,Indian Subcontinent,1900,AR05,2,2,0,1.0
 Ei10,Chakma,Indian Subcontinent,1870,,3,1,1,0.333
-Ei11,Aimol,Indian Subcontinent,1910,,3,1,2,0.333
+Ei11,Aimol,Indian Subcontinent,1910,,3,1,1,0.333
 Ei12,Thado,Indian Subcontinent,1910,,2,1,0,0.5
 Ei13,Angami,Indian Subcontinent,1910,,1,1,0,1.0
 Ei14,Ao,Indian Subcontinent,1920,,2,2,0,1.0
@@ -680,12 +680,12 @@ Ei18,Palaung,Indo-China,1920,,2,2,0,1.0
 Ei19,Chin,Indo-China,1940,,4,2,1,0.5
 Ei2,Lhota,Indian Subcontinent,1920,,1,1,0,1.0
 Ei20,Kuki,Indian Subcontinent,1940,,2,1,1,0.5
-Ei3,Burmese,Indo-China,1950,AP04,7,1,2,0.143
+Ei3,Burmese,Indo-China,1950,AP04,7,1,1,0.143
 Ei4,Maras,Indo-China,1930,,1,1,0,1.0
 Ei5,Kachin,Indo-China,1940,AP06,3,0,1,0.0
 Ei6,Purum,Indian Subcontinent,1930,,2,1,1,0.5
 Ei7,Karen,Indo-China,1910,AP07,2,2,0,1.0
-Ei8,Khasi,Indian Subcontinent,1900,AR07,7,1,3,0.143
+Ei8,Khasi,Indian Subcontinent,1900,AR07,7,3,2,0.429
 Ei9,Mogh,Indo-China,1880,,2,0,1,0.0
 Ej1,Lamet,Indo-China,1940,,1,0,0,0.0
 Ej10,Rade,Indo-China,1950,,4,0,0,0.0
@@ -697,65 +697,65 @@ Ej15,Ancient Khmer,Indo-China,1292,,3,0,1,0.0
 Ej16,Negri Sembilan,Malesia,1958,,5,1,2,0.2
 Ej2,Mnong Gar,Indo-China,1940,,2,0,1,0.0
 Ej3,Semang,Malesia,1920,AN07,5,1,0,0.2
-Ej4,Annamese,Indo-China,1950,AM11,11,1,1,0.091
-Ej5,Khmer,Indo-China,1950,AM04,10,3,2,0.3
+Ej4,Annamese,Indo-China,1950,AM11,11,2,1,0.182
+Ej5,Khmer,Indo-China,1950,AM04,10,4,2,0.4
 Ej6,Moken,Indo-China,1920,,2,2,0,1.0
 Ej7,Akha,Indo-China,1950,,1,0,0,0.0
-Ej8,Malays,Malesia,1940,AN05,8,1,1,0.125
+Ej8,Malays,Malesia,1940,AN05,8,2,1,0.25
 Ej9,Thai,Indo-China,1940,,11,3,0,0.273
-Ia1,Atayal,Eastern Asia,1930,,5,0,2,0.0
-Ia10,Bunun,Eastern Asia,1930,,3,0,3,0.0
+Ia1,Atayal,Eastern Asia,1930,,5,1,2,0.2
+Ia10,Bunun,Eastern Asia,1930,,3,0,2,0.0
 Ia11,Puyuma,Eastern Asia,1930,,1,0,1,0.0
 Ia12,Sugbuanon,Malesia,1950,OA14,4,0,1,0.0
-Ia13,Badjau Tawi-Tawi,Malesia,1960,,5,0,3,0.0
-Ia14,Tao,Eastern Asia,1930,,3,0,2,0.0
-Ia15,Manobo,Malesia,1920,,1,0,1,0.0
+Ia13,Badjau Tawi-Tawi,Malesia,1960,,5,1,3,0.2
+Ia14,Tao,Eastern Asia,1930,,3,0,1,0.0
+Ia15,Manobo,Malesia,1920,,1,1,1,1.0
 Ia16,Kalinga,Malesia,1910,,3,0,0,0.0
-Ia17,Bilaan,Malesia,1910,,3,0,1,0.0
+Ia17,Bilaan,Malesia,1910,,3,1,1,0.333
 Ia18,Bisayan,Malesia,1950,,2,0,0,0.0
 Ia2,Sagada,Malesia,1950,,2,0,1,0.0
-Ia3,Ifugao,Malesia,1920,OA19,5,1,3,0.2
+Ia3,Ifugao,Malesia,1920,OA19,5,3,3,0.6
 Ia4,Subanun,Malesia,1950,,3,1,1,0.333
 Ia5,Hanunoo,Malesia,1950,,3,0,2,0.0
-Ia6,Paiwan,Eastern Asia,1930,,3,0,3,0.0
+Ia6,Paiwan,Eastern Asia,1930,,3,0,1,0.0
 Ia7,Tagbanua,Malesia,1950,,1,0,0,0.0
 Ia8,Bontok,Malesia,1900,,2,1,1,0.5
-Ia9,Ami,Eastern Asia,1930,,2,0,2,0.0
-Ib1,Iban,Malesia,1950,OC06,10,1,6,0.1
+Ia9,Ami,Eastern Asia,1930,,2,0,1,0.0
+Ib1,Iban,Malesia,1950,OC06,10,2,5,0.2
 Ib2,Javanese,Malesia,1950,OE05,12,2,0,0.167
 Ib3,Balinese,Malesia,1950,OF07,12,1,2,0.083
-Ib4,Toba Batak,Malesia,1930,,4,0,4,0.0
+Ib4,Toba Batak,Malesia,1930,,4,2,4,0.5
 Ib5,Kadazan-Dusun,Malesia,1920,,4,2,0,0.5
 Ib6,Minangkabau,Malesia,1920,,4,0,1,0.0
-Ib7,Mentaweians,Malesia,1920,OD09,3,0,3,0.0
+Ib7,Mentaweians,Malesia,1920,OD09,3,2,3,0.667
 Ib8,Anak Dalam,Malesia,1900,,2,2,0,1.0
 Ib9,Punan,Malesia,1950,,1,0,1,0.0
 Ic1,Macassarese,Malesia,1940,OG06,1,0,0,0.0
-Ic10,Tobelorese,Malesia,1910,,2,0,2,0.0
-Ic11,Ambonese,Malesia,1950,,2,0,2,0.0
+Ic10,Tobelorese,Malesia,1910,,2,2,2,1.0
+Ic11,Ambonese,Malesia,1950,,2,1,2,0.5
 Ic12,Sumbawanese,Malesia,1951,,1,0,0,0.0
 Ic13,Kodi,Malesia,1950,,1,0,1,0.0
 Ic2,Alorese,Malesia,1940,OF05,4,1,1,0.25
 Ic3,Belu,Malesia,1950,,1,0,0,0.0
-Ic4,Rotinese,Malesia,1920,,2,0,2,0.0
+Ic4,Rotinese,Malesia,1920,,2,2,2,1.0
 Ic5,Toradja,Malesia,1910,OG11,3,1,1,0.333
 Ic6,Tanimbarese,Malesia,1930,,1,0,1,0.0
 Ic7,Ili-Mandiri,Malesia,1920,,1,0,0,0.0
 Ic8,Kei,Malesia,1890,,1,0,0,0.0
-Ic9,Sumbanese,Malesia,1930,,1,0,1,0.0
+Ic9,Sumbanese,Malesia,1930,,1,0,0,0.0
 Id1,Northern Aranda,Australia,1900,OI08,3,1,0,0.333
 Id10,Walbiri,Australia,1930,,1,0,0,0.0
 Id11,Gidjingali,Australia,1950,,1,1,0,1.0
 Id12,Yir Yoront,Australia,1930,,1,0,1,0.0
 Id13,Anindilyagwa,Australia,1930,,1,0,0,0.0
 Id2,"Yolngu, Dhuwal",Australia,1930,OI17,3,0,2,0.0
-Id3,Tiwi,Australia,1920,OI20,8,0,3,0.0
-Id4,Diyari,Australia,1900,,5,1,3,0.2
-Id5,Kariyarra,Australia,1910,,3,1,2,0.333
+Id3,Tiwi,Australia,1920,OI20,8,1,3,0.125
+Id4,Diyari,Australia,1900,,5,2,3,0.4
+Id5,Kariyarra,Australia,1910,,3,2,2,0.667
 Id6,Wikmunkan,Australia,1920,,6,0,6,0.0
 Id7,Murriny Patha,Australia,1940,,1,0,0,0.0
 Id8,Tasmanians (northwestern),Australia,1830,OI19,1,1,0,1.0
-Id9,Ngiyambaa,Australia,1910,,2,1,1,0.5
+Id9,Ngiyambaa,Australia,1910,,2,2,1,1.0
 Ie1,Mee,Papuasia,1950,OJ29,4,0,3,0.0
 Ie10,Motu,Papuasia,1950,,3,0,1,0.0
 Ie11,Kakoli,Papuasia,1950,,1,0,0,0.0
@@ -769,16 +769,16 @@ Ie18,Kimam,Papuasia,1940,,1,0,0,0.0
 Ie19,Marind-Amin,Papuasia,1910,,1,0,0,0.0
 Ie2,Wantoat,Papuasia,1920,,1,0,1,0.0
 Ie20,Koita,Papuasia,1900,,1,1,0,1.0
-Ie21,Mailu,Papuasia,1900,,1,0,1,0.0
-Ie22,Mekeo,Papuasia,1900,,3,1,2,0.333
+Ie21,Mailu,Papuasia,1900,,1,1,1,1.0
+Ie22,Mekeo,Papuasia,1900,,3,2,2,0.667
 Ie23,Muju,Papuasia,1950,,1,0,0,0.0
-Ie24,Koiari,Papuasia,1870,,2,0,2,0.0
+Ie24,Koiari,Papuasia,1870,,2,2,2,1.0
 Ie25,Mafulu,Papuasia,1920,,1,1,0,1.0
-Ie26,Ngarawapum,Papuasia,1940,,2,0,2,0.0
-Ie27,Banaro,Papuasia,1910,,1,0,1,0.0
-Ie28,Busama,Papuasia,1940,,2,0,2,0.0
-Ie29,Manam,Papuasia,1930,,2,0,1,0.0
-Ie3,Arapesh,Papuasia,1930,,5,1,1,0.2
+Ie26,Ngarawapum,Papuasia,1940,,2,2,2,1.0
+Ie27,Banaro,Papuasia,1910,,1,1,1,1.0
+Ie28,Busama,Papuasia,1940,,2,2,2,1.0
+Ie29,Manam,Papuasia,1930,,2,1,1,0.5
+Ie3,Arapesh,Papuasia,1930,,5,1,0,0.2
 Ie30,Mimika,Papuasia,1950,,1,0,0,0.0
 Ie31,Fore,Papuasia,1950,,1,1,0,1.0
 Ie32,Sio,Papuasia,1964,,2,0,1,0.0
@@ -792,23 +792,23 @@ Ie39,Elema,Papuasia,1920,,1,1,0,1.0
 Ie4,Wogeo,Papuasia,1930,OJ27,6,0,6,0.0
 Ie5,Keraki,Papuasia,1930,,1,0,0,0.0
 Ie6,Waropen,Papuasia,1930,,1,0,0,0.0
-Ie7,Enga,Papuasia,1950,,8,0,5,0.0
-Ie8,Purari,Papuasia,1910,,4,2,1,0.5
+Ie7,Enga,Papuasia,1950,,8,1,5,0.125
+Ie8,Purari,Papuasia,1910,,4,3,1,0.75
 Ie9,Orokaiva,Papuasia,1920,OJ23,4,1,1,0.25
-If1,Palauans,Northwestern Pacific,1940,OR15,9,4,2,0.444
+If1,Palauans,Northwestern Pacific,1940,OR15,9,7,2,0.778
 If10,Nomoians,Northwestern Pacific,1940,,1,0,0,0.0
 If11,Kosraeans,Northwestern Pacific,1860,,1,1,0,1.0
 If12,Bikinians,Northwestern Pacific,1940,OR11,1,0,0,0.0
 If13,Nauruans,Southwestern Pacific,1900,,3,1,1,0.333
-If14,Makin,Southwestern Pacific,1890,,8,1,2,0.125
+If14,Makin,Southwestern Pacific,1890,,8,3,2,0.375
 If15,Carolinians,Northwestern Pacific,1930,,2,0,1,0.0
 If16,Lamotrek,Northwestern Pacific,1960,,1,0,1,0.0
 If17,Marshallese - Jaluit atoll,Northwestern Pacific,1900,OR11,2,1,1,0.5
-If2,Trukese,Northwestern Pacific,1940,OR19,7,2,2,0.286
+If2,Trukese,Northwestern Pacific,1940,OR19,7,3,2,0.429
 If3,Majuro,Northwestern Pacific,1940,OR11,1,0,1,0.0
 If4,Ifaluk,Northwestern Pacific,1940,OR21,4,1,0,0.25
-If5,Ponapeans,Northwestern Pacific,1910,,3,0,1,0.0
-If6,Yapese,Northwestern Pacific,1910,OR22,11,1,5,0.091
+If5,Ponapeans,Northwestern Pacific,1910,,3,0,0,0.0
+If6,Yapese,Northwestern Pacific,1910,OR22,11,4,5,0.364
 If7,Gilbert Onotoa,Southwestern Pacific,1940,,4,0,1,0.0
 If8,Chamorro,Northwestern Pacific,1950,,2,0,1,0.0
 If9,Ulithians,Northwestern Pacific,1900,,2,0,0,0.0
@@ -816,14 +816,14 @@ Ig1,Siuai,Papuasia,1940,ON19,2,0,1,0.0
 Ig10,Usiai,Papuasia,1950,,1,0,0,0.0
 Ig11,Rossel Islanders,Papuasia,1920,,1,1,0,1.0
 Ig12,Choiseulese,Papuasia,1900,,1,0,0,0.0
-Ig13,Aua,Papuasia,1900,,2,0,2,0.0
-Ig14,Dahuni,Papuasia,1900,,2,1,1,0.5
+Ig13,Aua,Papuasia,1900,,2,2,2,1.0
+Ig14,Dahuni,Papuasia,1900,,2,1,0,0.5
 Ig15,Bakovi,Papuasia,1950,,1,0,0,0.0
 Ig16,Bwaidoga,Papuasia,1950,,1,0,0,0.0
 Ig17,Kombe,Papuasia,1950,,1,0,0,0.0
-Ig18,Kwaio,Papuasia,1960,,4,1,3,0.25
+Ig18,Kwaio,Papuasia,1960,,4,3,3,0.75
 Ig19,Molima,Papuasia,1950,,2,0,2,0.0
-Ig2,Trobriands,Papuasia,1910,OL06,10,5,2,0.5
+Ig2,Trobriands,Papuasia,1910,OL06,10,6,2,0.6
 Ig20,Kaoka,Papuasia,1920,,1,0,0,0.0
 Ig21,Tangu,Papuasia,1930,,2,0,2,0.0
 Ig3,Kurtatchi,Papuasia,1930,ON06,1,0,0,0.0
@@ -831,462 +831,462 @@ Ig4,Lesu,Papuasia,1930,OM24,4,0,3,0.0
 Ig5,Dobuans,Papuasia,1920,,1,0,0,0.0
 Ig6,Ulawans,Papuasia,1900,,1,1,0,1.0
 Ig7,Lakalai,Papuasia,1950,,2,0,1,0.0
-Ig8,Simboese,Papuasia,1910,,4,2,2,0.5
-Ig9,Manus,Papuasia,1920,OM06,7,1,4,0.143
+Ig8,Simboese,Papuasia,1910,,4,3,2,0.75
+Ig9,Manus,Papuasia,1920,OM06,7,2,4,0.286
 Ih1,Mota,Southwestern Pacific,1890,,2,2,0,1.0
 Ih10,Tannese,Southwestern Pacific,1920,,1,1,0,1.0
-Ih11,Epi,Southwestern Pacific,1920,,1,0,1,0.0
+Ih11,Epi,Southwestern Pacific,1920,,1,1,1,1.0
 Ih12,Eromangans,Southwestern Pacific,1920,,1,1,0,1.0
-Ih13,Ranon,Southwestern Pacific,1920,,4,0,4,0.0
-Ih14,Mbau Fijians,Southwestern Pacific,1840,,9,4,4,0.444
+Ih13,Ranon,Southwestern Pacific,1920,,4,1,4,0.25
+Ih14,Mbau Fijians,Southwestern Pacific,1840,,9,6,3,0.667
 Ih2,Seniang,Southwestern Pacific,1930,,1,0,0,0.0
 Ih3,Bunlap,Southwestern Pacific,1950,,3,0,1,0.0
 Ih4,Lau,Southwestern Pacific,1920,OQ06,5,3,1,0.6
 Ih5,Ajie,Southwestern Pacific,1860,,5,1,1,0.2
-Ih6,Rotumans,Southwestern Pacific,1890,,3,0,3,0.0
-Ih7,Lifu,Southwestern Pacific,1910,,2,1,1,0.5
+Ih6,Rotumans,Southwestern Pacific,1890,,3,1,3,0.333
+Ih7,Lifu,Southwestern Pacific,1910,,2,2,1,1.0
 Ih8,Vanua Levu,Southwestern Pacific,1940,,1,0,0,0.0
 Ih9,Santa Cruz Islanders,Southwestern Pacific,1930,ON13,1,0,0,0.0
-Ii1,American Samoans,Southwestern Pacific,1920,,14,5,5,0.357
-Ii10,Rennell Islanders,Papuasia,1950,,1,0,1,0.0
-Ii12,Tongans,Southwestern Pacific,1920,OU09,2,0,2,0.0
+Ii1,American Samoans,Southwestern Pacific,1920,,14,7,5,0.5
+Ii10,Rennell Islanders,Papuasia,1950,,1,1,1,1.0
+Ii12,Tongans,Southwestern Pacific,1920,OU09,2,1,2,0.5
 Ii13,Uveans,Southwestern Pacific,1830,,1,0,1,0.0
-Ii14,Upolu Samoans,Southwestern Pacific,1829,OU08,11,4,4,0.364
+Ii14,Upolu Samoans,Southwestern Pacific,1829,OU08,11,5,3,0.455
 Ii2,Tikopia,Southwestern Pacific,1930,OT11,6,2,2,0.333
-Ii3,Pukapukans,Southwestern Pacific,1930,OZ11,2,0,2,0.0
+Ii3,Pukapukans,Southwestern Pacific,1930,OZ11,2,1,2,0.5
 Ii4,Ellice,Southwestern Pacific,1890,,2,0,0,0.0
 Ii5,Ontong Java,Papuasia,1920,,4,0,3,0.0
 Ii6,Tokelau,Southwestern Pacific,1900,,1,0,1,0.0
 Ii7,Kapingamarangi,Northwestern Pacific,1910,,3,1,1,0.333
 Ii8,Futunans,Southwestern Pacific,1840,,1,0,1,0.0
-Ii9,Niueans,Southwestern Pacific,1840,,1,0,1,0.0
+Ii9,Niueans,Southwestern Pacific,1840,,1,1,1,1.0
 Ij1,Mangaians,South-Central Pacific,1820,,1,0,1,0.0
 Ij10,Tongarevans,Southwestern Pacific,1900,,1,0,1,0.0
 Ij2,Māori,New Zealand,1820,OZ04,14,5,1,0.357
-Ij3,Marquesans,South-Central Pacific,1900,OX06,15,4,4,0.267
+Ij3,Marquesans,South-Central Pacific,1900,OX06,15,8,4,0.533
 Ij4,Manihikians,Southwestern Pacific,1850,,1,0,1,0.0
 Ij5,Raroians,South-Central Pacific,1900,,2,0,1,0.0
-Ij6,Hawaiians,North-Central Pacific,1800,OV05,4,0,1,0.0
+Ij6,Hawaiians,North-Central Pacific,1800,OV05,4,1,1,0.25
 Ij7,Mangarevans,South-Central Pacific,1900,,2,0,1,0.0
-Ij8,Tahitians,South-Central Pacific,1900,,3,1,2,0.333
+Ij8,Tahitians,South-Central Pacific,1900,,3,3,2,1.0
 Ij9,Easter Islanders,South-Central Pacific,1860,OY02,1,0,1,0.0
 Na1,Nabesna,Subarctic America,1930,,1,1,0,1.0
 Na10,Chugach,Subarctic America,1930,NA10,1,0,0,0.0
-Na11,Sivokakmeit,Subarctic America,1920,,3,0,2,0.0
+Na11,Sivokakmeit,Subarctic America,1920,,3,1,2,0.333
 Na12,Nunamiut,Subarctic America,1950,,3,1,1,0.333
-Na13,Nunatsiarmiut,Subarctic America,1880,,2,0,1,0.0
-Na14,Inughuit (Northern Greenland),Subarctic America,1880,,6,2,2,0.333
+Na13,Nunatsiarmiut,Subarctic America,1880,,2,1,1,0.5
+Na14,Inughuit (Northern Greenland),Subarctic America,1880,,6,4,2,0.667
 Na15,Tlicho,Subarctic America,1860,,1,0,0,0.0
 Na16,Délįne,Subarctic America,1860,,1,0,1,0.0
 Na17,DeneTha,Subarctic America,1860,,5,0,3,0.0
-Na19,Dakelh,Western Canada,1880,,3,0,2,0.0
-Na2,Tareumiut,Subarctic America,1880,,3,1,1,0.333
+Na19,Dakelh,Western Canada,1880,,3,1,1,0.333
+Na2,Tareumiut,Subarctic America,1880,,3,2,1,0.667
 Na20,Kutchin,Subarctic America,1880,,2,0,1,0.0
 Na21,Caribou Inuit,Subarctic America,1900,,2,0,0,0.0
-Na22,Iglulik Inuit,Subarctic America,1920,,4,2,1,0.5
-Na23,Labrador Inuit,Eastern Canada,1890,,2,0,1,0.0
-Na24,Tasiilaq,Subarctic America,1880,,5,0,4,0.0
-Na25,Kalaallit (West Greenland),Subarctic America,1910,,8,5,2,0.625
+Na22,Iglulik Inuit,Subarctic America,1920,,4,3,1,0.75
+Na23,Labrador Inuit,Eastern Canada,1890,,2,1,1,0.5
+Na24,Tasiilaq,Subarctic America,1880,,5,3,4,0.6
+Na25,Kalaallit (West Greenland),Subarctic America,1910,,8,6,2,0.75
 Na26,Dena'ina,Subarctic America,1870,,2,0,1,0.0
-Na27,Tahltan,Western Canada,1870,,4,1,2,0.25
+Na27,Tahltan,Western Canada,1870,,4,2,2,0.5
 Na28,Sekani,Western Canada,1880,,1,0,0,0.0
-Na29,Beaver,Western Canada,1850,,1,0,1,0.0
-Na3,Copper Inuit,Subarctic America,1920,ND08,5,2,2,0.4
-Na30,Dene,Subarctic America,1880,ND07,3,0,2,0.0
-Na31,Eastern Cree,Eastern Canada,1850,,1,0,1,0.0
-Na32,Montagnais,Eastern Canada,1880,NH06,7,0,5,0.0
-Na33,Northern Saulteaux,Western Canada,1870,NG06,10,1,7,0.1
+Na29,Beaver,Western Canada,1850,,1,1,1,1.0
+Na3,Copper Inuit,Subarctic America,1920,ND08,5,4,2,0.8
+Na30,Dene,Subarctic America,1880,ND07,3,1,2,0.333
+Na31,Eastern Cree,Eastern Canada,1850,,1,1,1,1.0
+Na32,Montagnais,Eastern Canada,1880,NH06,7,1,5,0.143
+Na33,Northern Saulteaux,Western Canada,1870,NG06,10,2,6,0.2
 Na34,Pekangekum,Eastern Canada,1940,NG06,2,0,1,0.0
-Na35,Nipigon,Eastern Canada,1800,NG06,2,0,0,0.0
-Na36,Minnesota Ojibwa,Western Canada,1860,NG06,7,3,3,0.429
+Na35,Nipigon,Eastern Canada,1800,NG06,2,1,0,0.5
+Na36,Minnesota Ojibwa,Western Canada,1860,NG06,7,6,3,0.857
 Na37,Rainy River Ojibwe,Eastern Canada,1880,NG06,3,0,2,0.0
 Na38,Katikitegon,North-Central U.S.A.,1800,,2,1,0,0.5
 Na39,Eastern Ojibwa,Northeastern U.S.A.,1870,NG06,1,0,0,0.0
 Na4,Kaska,Western Canada,1920,ND12,4,0,2,0.0
-Na40,Ottawa,Eastern Canada,1650,,2,0,2,0.0
-Na41,Mi'kmaq,Eastern Canada,1700,NJ05,6,1,4,0.167
-Na42,Potawatomi,Northeastern U.S.A.,1760,,4,0,3,0.0
+Na40,Ottawa,Eastern Canada,1650,,2,1,2,0.5
+Na41,Mi'kmaq,Eastern Canada,1700,NJ05,6,3,4,0.5
+Na42,Potawatomi,Northeastern U.S.A.,1760,,4,1,3,0.25
 Na43,Netsilik,Subarctic America,1920,,3,0,2,0.0
 Na44,Nunavimmiut,Eastern Canada,1910,,1,0,0,0.0
-Na45,Mistissini Cree,Eastern Canada,1900,,4,0,4,0.0
-Na5,Naskapi,Eastern Canada,1890,NH06,4,0,3,0.0
+Na45,Mistissini Cree,Eastern Canada,1900,,4,4,4,1.0
+Na5,Naskapi,Eastern Canada,1890,NH06,4,2,3,0.5
 Na6,Nunivak,Subarctic America,1930,,1,0,1,0.0
 Na7,Attawapiskat Cree,Eastern Canada,1900,,2,0,2,0.0
 Na8,Deg Xit'an,Subarctic America,1880,NA08,3,2,0,0.667
 Na9,Aleut,Subarctic America,1830,NA06,11,8,1,0.727
-Nb1,Haida,Western Canada,1890,,5,0,3,0.0
+Nb1,Haida,Western Canada,1890,,5,1,3,0.2
 Nb10,Alkatcho,Western Canada,1865,,2,0,1,0.0
 Nb11,Nuu chah nulth,Western Canada,1880,NE11,2,2,0,1.0
-Nb12,Klahoose,Western Canada,1880,,3,1,2,0.333
-Nb13,Squamish,Western Canada,1880,,4,1,3,0.25
-Nb14,Comox,Western Canada,1880,,3,1,2,0.333
+Nb12,Klahoose,Western Canada,1880,,3,1,1,0.333
+Nb13,Squamish,Western Canada,1880,,4,2,2,0.5
+Nb14,Comox,Western Canada,1880,,3,1,1,0.333
 Nb15,Lummi,Western Canada,1880,,3,0,1,0.0
-Nb16,Klallam,Northwestern U.S.A.,1860,,2,0,2,0.0
-Nb17,Puyallup,Northwestern U.S.A.,1870,,3,0,3,0.0
-Nb18,Quileute,Northwestern U.S.A.,1880,,1,0,1,0.0
-Nb19,Lower Chinook,Northwestern U.S.A.,1850,NR06,2,0,1,0.0
-Nb2,Twana,Northwestern U.S.A.,1850,,2,0,1,0.0
-Nb20,Tillamook,Northwestern U.S.A.,1870,,2,0,2,0.0
+Nb16,Klallam,Northwestern U.S.A.,1860,,2,2,2,1.0
+Nb17,Puyallup,Northwestern U.S.A.,1870,,3,1,3,0.333
+Nb18,Quileute,Northwestern U.S.A.,1880,,1,0,0,0.0
+Nb19,Lower Chinook,Northwestern U.S.A.,1850,NR06,2,0,0,0.0
+Nb2,Twana,Northwestern U.S.A.,1850,,2,1,1,0.5
+Nb20,Tillamook,Northwestern U.S.A.,1870,,2,1,2,0.5
 Nb21,Coos,Northwestern U.S.A.,1860,,2,0,2,0.0
-Nb22,Tlingit,Subarctic America,1880,NA12,5,1,3,0.2
-Nb23,Heiltsuk,Western Canada,1880,,3,0,3,0.0
+Nb22,Tlingit,Subarctic America,1880,NA12,5,2,2,0.4
+Nb23,Heiltsuk,Western Canada,1880,,3,0,2,0.0
 Nb24,Makah,Northwestern U.S.A.,1860,NE11,2,1,0,0.5
-Nb25,Quinault,Northwestern U.S.A.,1860,NR17,2,1,1,0.5
-Nb26,Cowichan,Western Canada,1880,,4,1,2,0.25
-Nb27,Stó:lō,Western Canada,1880,,3,0,2,0.0
-Nb28,Alsea,Northwestern U.S.A.,1860,,2,0,2,0.0
-Nb29,Siuslaw,Northwestern U.S.A.,1860,,2,0,2,0.0
-Nb3,Kwakwaka'wakw,Western Canada,1890,,8,0,4,0.0
-Nb30,Takelma,Northwestern U.S.A.,1860,,1,0,1,0.0
-Nb31,Tututni,Northwestern U.S.A.,1870,,3,0,2,0.0
-Nb32,Shasta,Southwestern U.S.A.,1860,,4,1,3,0.25
-Nb33,Chimariko,Southwestern U.S.A.,1860,,2,0,2,0.0
-Nb34,Karuk,Northwestern U.S.A.,1860,,3,0,1,0.0
-Nb35,Hupa,Southwestern U.S.A.,1860,,5,0,5,0.0
-Nb36,Wiyot,Southwestern U.S.A.,1860,,3,1,1,0.333
-Nb37,Lassik,Southwestern U.S.A.,1860,,2,0,2,0.0
-Nb38,Mattole-Bear River,Southwestern U.S.A.,1860,,2,0,2,0.0
-Nb39,Sinkyone,Southwestern U.S.A.,1860,,2,0,2,0.0
-Nb4,Yurok,Southwestern U.S.A.,1850,NS31,6,1,4,0.167
+Nb25,Quinault,Northwestern U.S.A.,1860,NR17,2,2,1,1.0
+Nb26,Cowichan,Western Canada,1880,,4,1,1,0.25
+Nb27,Stó:lō,Western Canada,1880,,3,2,2,0.667
+Nb28,Alsea,Northwestern U.S.A.,1860,,2,1,2,0.5
+Nb29,Siuslaw,Northwestern U.S.A.,1860,,2,1,2,0.5
+Nb3,Kwakwaka'wakw,Western Canada,1890,,8,3,3,0.375
+Nb30,Takelma,Northwestern U.S.A.,1860,,1,1,1,1.0
+Nb31,Tututni,Northwestern U.S.A.,1870,,3,1,2,0.333
+Nb32,Shasta,Southwestern U.S.A.,1860,,4,2,1,0.5
+Nb33,Chimariko,Southwestern U.S.A.,1860,,2,1,1,0.5
+Nb34,Karuk,Northwestern U.S.A.,1860,,3,0,0,0.0
+Nb35,Hupa,Southwestern U.S.A.,1860,,5,2,4,0.4
+Nb36,Wiyot,Southwestern U.S.A.,1860,,3,1,0,0.333
+Nb37,Lassik,Southwestern U.S.A.,1860,,2,1,1,0.5
+Nb38,Mattole-Bear River,Southwestern U.S.A.,1860,,2,0,1,0.0
+Nb39,Sinkyone,Southwestern U.S.A.,1860,,2,1,1,0.5
+Nb4,Yurok,Southwestern U.S.A.,1850,NS31,6,4,4,0.667
 Nb5,Eyak,Subarctic America,1890,,1,0,0,0.0
-Nb6,Tolowa,Northwestern U.S.A.,1870,,3,0,3,0.0
-Nb7,Tsimshian,Western Canada,1880,,2,0,2,0.0
-Nb8,Haisla,Western Canada,1880,,2,0,2,0.0
-Nb9,Nuxalk,Western Canada,1880,NE06,4,0,3,0.0
-Nc1,Nomlaki,Southwestern U.S.A.,1850,,1,0,1,0.0
+Nb6,Tolowa,Northwestern U.S.A.,1870,,3,1,2,0.333
+Nb7,Tsimshian,Western Canada,1880,,2,1,2,0.5
+Nb8,Haisla,Western Canada,1880,,2,0,1,0.0
+Nb9,Nuxalk,Western Canada,1880,NE06,4,2,2,0.5
+Nc1,Nomlaki,Southwestern U.S.A.,1850,,1,1,1,1.0
 Nc10,Achumawi,Southwestern U.S.A.,1860,,2,0,1,0.0
-Nc11,Yana,Southwestern U.S.A.,1860,,4,0,4,0.0
-Nc12,Maidu,Southwestern U.S.A.,1850,,3,0,2,0.0
-Nc13,Nisenan,Southwestern U.S.A.,1850,,3,0,2,0.0
-Nc14,Wintu,Southwestern U.S.A.,1860,,5,0,4,0.0
-Nc15,Coast Yuki,Southwestern U.S.A.,1860,NS30,2,0,2,0.0
-Nc16,Huchnom,Southwestern U.S.A.,1860,,2,0,1,0.0
-Nc17,Northern Pomo,Southwestern U.S.A.,1860,NS18,3,0,2,0.0
-Nc18,Eastern Pomo,Southwestern U.S.A.,1860,NS18,10,1,6,0.1
-Nc19,Southern Pomo,Southwestern U.S.A.,1860,NS18,3,0,2,0.0
-Nc2,Tübalulabal,Southwestern U.S.A.,1850,NS22,2,0,1,0.0
-Nc20,Wappo,Southwestern U.S.A.,1860,,3,0,2,0.0
-Nc21,Lake Miwok,Southwestern U.S.A.,1860,,2,0,1,0.0
-Nc22,Patwin,Southwestern U.S.A.,1850,,4,0,3,0.0
-Nc23,Western Mono,Southwestern U.S.A.,1870,,6,0,5,0.0
-Nc24,Southern Valley Yokuts,Southwestern U.S.A.,1860,NS29,7,0,3,0.0
-Nc25,Wukchumni,Southwestern U.S.A.,1860,NS29,7,0,3,0.0
-Nc26,Salinan,Southwestern U.S.A.,1770,,2,0,2,0.0
-Nc27,Kawaiisu,Southwestern U.S.A.,1860,,2,0,2,0.0
-Nc28,Chumash,Southwestern U.S.A.,1800,,2,0,1,0.0
-Nc29,Tongva,Southwestern U.S.A.,1770,,4,1,2,0.25
-Nc3,Northern Foothill Yokuts,Southwestern U.S.A.,1850,NS29,4,0,2,0.0
-Nc30,Serrano,Southwestern U.S.A.,1870,,5,0,2,0.0
-Nc31,Cahuilla (Desert),Southwestern U.S.A.,1870,,5,0,2,0.0
-Nc32,Cupeño,Southwestern U.S.A.,1870,,5,0,2,0.0
-Nc33,Luiseño,Southwestern U.S.A.,1860,,9,1,5,0.111
+Nc11,Yana,Southwestern U.S.A.,1860,,4,3,3,0.75
+Nc12,Maidu,Southwestern U.S.A.,1850,,3,1,1,0.333
+Nc13,Nisenan,Southwestern U.S.A.,1850,,3,2,1,0.667
+Nc14,Wintu,Southwestern U.S.A.,1860,,5,2,2,0.4
+Nc15,Coast Yuki,Southwestern U.S.A.,1860,NS30,2,0,1,0.0
+Nc16,Huchnom,Southwestern U.S.A.,1860,,2,0,0,0.0
+Nc17,Northern Pomo,Southwestern U.S.A.,1860,NS18,3,1,1,0.333
+Nc18,Eastern Pomo,Southwestern U.S.A.,1860,NS18,10,7,6,0.7
+Nc19,Southern Pomo,Southwestern U.S.A.,1860,NS18,3,1,2,0.333
+Nc2,Tübalulabal,Southwestern U.S.A.,1850,NS22,2,1,1,0.5
+Nc20,Wappo,Southwestern U.S.A.,1860,,3,2,2,0.667
+Nc21,Lake Miwok,Southwestern U.S.A.,1860,,2,1,1,0.5
+Nc22,Patwin,Southwestern U.S.A.,1850,,4,3,3,0.75
+Nc23,Western Mono,Southwestern U.S.A.,1870,,6,2,4,0.333
+Nc24,Southern Valley Yokuts,Southwestern U.S.A.,1860,NS29,7,1,3,0.143
+Nc25,Wukchumni,Southwestern U.S.A.,1860,NS29,7,1,3,0.143
+Nc26,Salinan,Southwestern U.S.A.,1770,,2,1,1,0.5
+Nc27,Kawaiisu,Southwestern U.S.A.,1860,,2,1,2,0.5
+Nc28,Chumash,Southwestern U.S.A.,1800,,2,0,0,0.0
+Nc29,Tongva,Southwestern U.S.A.,1770,,4,2,1,0.5
+Nc3,Northern Foothill Yokuts,Southwestern U.S.A.,1850,NS29,4,1,2,0.25
+Nc30,Serrano,Southwestern U.S.A.,1870,,5,1,2,0.2
+Nc31,Cahuilla (Desert),Southwestern U.S.A.,1870,,5,1,2,0.2
+Nc32,Cupeño,Southwestern U.S.A.,1870,,5,1,2,0.2
+Nc33,Luiseño,Southwestern U.S.A.,1860,,9,4,5,0.444
 Nc34,Kiliwa,Mexico,1880,,1,1,0,1.0
-Nc4,Atsugewi,Southwestern U.S.A.,1860,,3,0,3,0.0
-Nc5,Central Sierra Miwok,Southwestern U.S.A.,1850,,5,0,5,0.0
-Nc6,Kumeyaay,Mexico,1850,,4,0,3,0.0
-Nc7,Yuki,Southwestern U.S.A.,1850,NS30,3,0,2,0.0
-Nc8,Klamath,Northwestern U.S.A.,1860,NR10,5,2,2,0.4
-Nc9,Modoc,Northwestern U.S.A.,1860,,2,0,1,0.0
-Nd1,Tenino,Northwestern U.S.A.,1850,,2,0,2,0.0
-Nd10,Nlaka'pamux,Western Canada,1860,,2,0,1,0.0
-Nd11,Shuswap,Western Canada,1850,,2,0,2,0.0
-Nd12,Bitterroot Salish,Northwestern U.S.A.,1860,NR19,3,1,1,0.333
-Nd13,Kalispel,Western Canada,1860,NR19,2,0,1,0.0
-Nd14,Coeur d’Alene,Northwestern U.S.A.,1860,NR19,2,0,1,0.0
+Nc4,Atsugewi,Southwestern U.S.A.,1860,,3,0,2,0.0
+Nc5,Central Sierra Miwok,Southwestern U.S.A.,1850,,5,2,4,0.4
+Nc6,Kumeyaay,Mexico,1850,,4,1,3,0.25
+Nc7,Yuki,Southwestern U.S.A.,1850,NS30,3,0,0,0.0
+Nc8,Klamath,Northwestern U.S.A.,1860,NR10,5,2,0,0.4
+Nc9,Modoc,Northwestern U.S.A.,1860,,2,0,0,0.0
+Nd1,Tenino,Northwestern U.S.A.,1850,,2,0,1,0.0
+Nd10,Nlaka'pamux,Western Canada,1860,,2,0,0,0.0
+Nd11,Shuswap,Western Canada,1850,,2,1,1,0.5
+Nd12,Bitterroot Salish,Northwestern U.S.A.,1860,NR19,3,1,0,0.333
+Nd13,Kalispel,Western Canada,1860,NR19,2,0,0,0.0
+Nd14,Coeur d’Alene,Northwestern U.S.A.,1860,NR19,2,0,0,0.0
 Nd15,Sinkaitk,Western Canada,1880,NR19,1,0,0,0.0
-Nd16,Wenatchi,Northwestern U.S.A.,1870,,2,0,2,0.0
-Nd17,Klikitat,Northwestern U.S.A.,1870,,2,0,2,0.0
+Nd16,Wenatchi,Northwestern U.S.A.,1870,,2,1,1,0.5
+Nd17,Klikitat,Northwestern U.S.A.,1870,,2,0,1,0.0
 Nd18,Wishram,Northwestern U.S.A.,1860,,1,0,0,0.0
-Nd19,Umatilla,Northwestern U.S.A.,1860,,3,0,2,0.0
-Nd2,Southern Ute,Northwestern U.S.A.,1860,NT19,5,0,3,0.0
-Nd20,Nez Perce,Northwestern U.S.A.,1850,,4,0,1,0.0
-Nd21,Tagotoka,Northwestern U.S.A.,1870,,1,0,1,0.0
-Nd22,Wadadokado,Northwestern U.S.A.,1870,NR13,3,0,2,0.0
-Nd23,Atsakudokwa,Northwestern U.S.A.,1870,,1,0,1,0.0
-Nd24,Kidutokado,Northwestern U.S.A.,1870,NR13,4,0,4,0.0
-Nd25,Sawakudokwa,Southwestern U.S.A.,1870,,2,0,2,0.0
+Nd19,Umatilla,Northwestern U.S.A.,1860,,3,0,0,0.0
+Nd2,Southern Ute,Northwestern U.S.A.,1860,NT19,5,0,1,0.0
+Nd20,Nez Perce,Northwestern U.S.A.,1850,,4,1,1,0.25
+Nd21,Tagotoka,Northwestern U.S.A.,1870,,1,0,0,0.0
+Nd22,Wadadokado,Northwestern U.S.A.,1870,NR13,3,0,1,0.0
+Nd23,Atsakudokwa,Northwestern U.S.A.,1870,,1,0,0,0.0
+Nd24,Kidutokado,Northwestern U.S.A.,1870,NR13,4,3,3,0.75
+Nd25,Sawakudokwa,Southwestern U.S.A.,1870,,2,0,0,0.0
 Nd26,Wadatkuht,Southwestern U.S.A.,1870,NR13,1,1,0,1.0
-Nd27,Kuyuidokado,Southwestern U.S.A.,1860,NR13,4,0,4,0.0
-Nd28,Toedokado,Southwestern U.S.A.,1870,,1,0,1,0.0
-Nd29,Tunava (Deep Springs and Fish Lake),Southwestern U.S.A.,1870,,2,1,1,0.5
-Nd3,Havasupai,Southwestern U.S.A.,1870,NT14,6,1,4,0.167
+Nd27,Kuyuidokado,Southwestern U.S.A.,1860,NR13,4,0,3,0.0
+Nd28,Toedokado,Southwestern U.S.A.,1870,,1,0,0,0.0
+Nd29,Tunava (Deep Springs and Fish Lake),Southwestern U.S.A.,1870,,2,1,0,0.5
+Nd3,Havasupai,Southwestern U.S.A.,1870,NT14,6,4,4,0.667
 Nd30,Eastern Mono,Southwestern U.S.A.,1870,,2,0,1,0.0
 Nd31,Koso,Southwestern U.S.A.,1850,NT22,2,1,1,0.5
 Nd32,Tümpisa Shoshone (Saline and Panamint),Southwestern U.S.A.,1850,NT22,2,1,1,0.5
-Nd33,Beatty,Southwestern U.S.A.,1870,,2,1,1,0.5
-Nd34,Lida Shoshoni,Southwestern U.S.A.,1870,NT22,2,1,1,0.5
-Nd35,Mahaguaduka,Southwestern U.S.A.,1870,NT22,2,1,1,0.5
-Nd36,Wiyambituka,Southwestern U.S.A.,1870,NT22,2,1,1,0.5
-Nd37,Railroad Valley Shoshoni,Southwestern U.S.A.,1870,NT22,2,1,1,0.5
-Nd38,Ely Shoshoni,Southwestern U.S.A.,1870,NT22,2,1,1,0.5
-Nd39,Spring Valley Shoshoni,Southwestern U.S.A.,1870,,2,1,1,0.5
-Nd4,Sanpoil,Northwestern U.S.A.,1870,NR19,2,0,1,0.0
-Nd40,Tubaduka,Southwestern U.S.A.,1870,,2,1,1,0.5
-Nd41,Wadaduka,Southwestern U.S.A.,1870,,2,1,1,0.5
-Nd42,Elko Shoshoni,Southwestern U.S.A.,1870,,2,1,1,0.5
-Nd43,White Knife Shoshoni,Southwestern U.S.A.,1860,,2,0,1,0.0
-Nd44,Yahanduka,Northwestern U.S.A.,1850,,2,1,1,0.5
-Nd45,Bohogue,Northwestern U.S.A.,1860,,3,1,2,0.333
-Nd46,Agaiduka,Northwestern U.S.A.,1860,,3,1,2,0.333
-Nd47,Tukudika,Northwestern U.S.A.,1850,,3,1,2,0.333
-Nd48,Gosiute,Southwestern U.S.A.,1860,NT22,4,1,3,0.25
-Nd49,Antarianunts,Southwestern U.S.A.,1860,,2,0,1,0.0
-Nd5,Hukundika,Northwestern U.S.A.,1870,,2,0,2,0.0
+Nd33,Beatty,Southwestern U.S.A.,1870,,2,1,0,0.5
+Nd34,Lida Shoshoni,Southwestern U.S.A.,1870,NT22,2,1,0,0.5
+Nd35,Mahaguaduka,Southwestern U.S.A.,1870,NT22,2,1,0,0.5
+Nd36,Wiyambituka,Southwestern U.S.A.,1870,NT22,2,1,0,0.5
+Nd37,Railroad Valley Shoshoni,Southwestern U.S.A.,1870,NT22,2,1,0,0.5
+Nd38,Ely Shoshoni,Southwestern U.S.A.,1870,NT22,2,1,0,0.5
+Nd39,Spring Valley Shoshoni,Southwestern U.S.A.,1870,,2,1,0,0.5
+Nd4,Sanpoil,Northwestern U.S.A.,1870,NR19,2,0,0,0.0
+Nd40,Tubaduka,Southwestern U.S.A.,1870,,2,1,0,0.5
+Nd41,Wadaduka,Southwestern U.S.A.,1870,,2,1,0,0.5
+Nd42,Elko Shoshoni,Southwestern U.S.A.,1870,,2,1,0,0.5
+Nd43,White Knife Shoshoni,Southwestern U.S.A.,1860,,2,0,0,0.0
+Nd44,Yahanduka,Northwestern U.S.A.,1850,,2,1,0,0.5
+Nd45,Bohogue,Northwestern U.S.A.,1860,,3,1,0,0.333
+Nd46,Agaiduka,Northwestern U.S.A.,1860,,3,2,1,0.667
+Nd47,Tukudika,Northwestern U.S.A.,1850,,3,2,2,0.667
+Nd48,Gosiute,Southwestern U.S.A.,1860,NT22,4,1,1,0.25
+Nd49,Antarianunts,Southwestern U.S.A.,1860,,2,0,0,0.0
+Nd5,Hukundika,Northwestern U.S.A.,1870,,2,0,1,0.0
 Nd50,Panguitch,Southwestern U.S.A.,1860,,1,0,0,0.0
 Nd51,Moapa,Southwestern U.S.A.,1860,,2,0,1,0.0
-Nd52,Shivwits,Southwestern U.S.A.,1860,,3,0,2,0.0
-Nd53,Southern Paiute (Kaibab),Southwestern U.S.A.,1860,,4,0,3,0.0
+Nd52,Shivwits,Southwestern U.S.A.,1860,,3,0,0,0.0
+Nd53,Southern Paiute (Kaibab),Southwestern U.S.A.,1860,,4,1,2,0.25
 Nd54,Chemehuevi,Southwestern U.S.A.,1860,NT16,2,0,1,0.0
-Nd55,Southern Paiute (Las Vegas),Southwestern U.S.A.,1860,,3,1,2,0.333
-Nd56,San Juan,Southwestern U.S.A.,1860,,2,0,1,0.0
-Nd57,Pahvant,Southwestern U.S.A.,1860,,2,1,1,0.5
-Nd58,Uintah Ute,Southwestern U.S.A.,1860,,3,0,2,0.0
-Nd59,Moanunts,Southwestern U.S.A.,1860,,1,0,1,0.0
-Nd6,Washo,Southwestern U.S.A.,1850,NT20,5,0,4,0.0
-Nd60,Moache,Northwestern U.S.A.,1860,,1,0,1,0.0
-Nd61,Taviwatsiu,Northwestern U.S.A.,1860,,1,0,1,0.0
-Nd62,Uncompahgre Ute,Northwestern U.S.A.,1860,,2,0,1,0.0
-Nd63,Bannock,Northwestern U.S.A.,1860,,3,0,3,0.0
-Nd64,Wind River Eastern Shoshone,Northwestern U.S.A.,1860,,5,0,4,0.0
-Nd65,Hualapai,Southwestern U.S.A.,1870,,2,0,1,0.0
-Nd66,Yavapai,Southwestern U.S.A.,1870,,2,0,2,0.0
-Nd67,Tolkepaya,Southwestern U.S.A.,1870,,1,0,1,0.0
-Nd7,Kutenai,Western Canada,1880,,4,0,3,0.0
-Nd8,Chilcotin,Western Canada,1880,,4,0,3,0.0
-Nd9,Lillooet,Western Canada,1860,,3,1,2,0.333
-Ne1,Gros Ventre,Northwestern U.S.A.,1880,NQ13,3,1,2,0.333
-Ne10,Arikara,North-Central U.S.A.,1860,,5,1,3,0.2
-Ne11,Assiniboine,Northwestern U.S.A.,1870,NF04,3,1,1,0.333
-Ne12,Blackfoot,Western Canada,1850,NF06,4,0,3,0.0
-Ne13,Kainai,Western Canada,1850,NF06,4,1,3,0.25
-Ne14,Bungi,Western Canada,1850,NG06,4,0,4,0.0
-Ne15,Hidatsa,North-Central U.S.A.,1860,,5,0,3,0.0
-Ne16,Karankawa,South-Central U.S.A.,1800,,2,0,2,0.0
-Ne17,Kiowa,North-Central U.S.A.,1860,,3,0,3,0.0
-Ne18,Piegan,Western Canada,1850,NF06,4,1,2,0.25
-Ne19,Plains Cree,North-Central U.S.A.,1850,,2,0,2,0.0
-Ne2,Kiowa Apache,North-Central U.S.A.,1870,,1,0,0,0.0
-Ne20,Santee,North-Central U.S.A.,1850,,4,2,2,0.5
+Nd55,Southern Paiute (Las Vegas),Southwestern U.S.A.,1860,,3,1,1,0.333
+Nd56,San Juan,Southwestern U.S.A.,1860,,2,0,0,0.0
+Nd57,Pahvant,Southwestern U.S.A.,1860,,2,1,0,0.5
+Nd58,Uintah Ute,Southwestern U.S.A.,1860,,3,1,1,0.333
+Nd59,Moanunts,Southwestern U.S.A.,1860,,1,0,0,0.0
+Nd6,Washo,Southwestern U.S.A.,1850,NT20,5,2,2,0.4
+Nd60,Moache,Northwestern U.S.A.,1860,,1,0,0,0.0
+Nd61,Taviwatsiu,Northwestern U.S.A.,1860,,1,0,0,0.0
+Nd62,Uncompahgre Ute,Northwestern U.S.A.,1860,,2,0,0,0.0
+Nd63,Bannock,Northwestern U.S.A.,1860,,3,1,1,0.333
+Nd64,Wind River Eastern Shoshone,Northwestern U.S.A.,1860,,5,0,1,0.0
+Nd65,Hualapai,Southwestern U.S.A.,1870,,2,0,0,0.0
+Nd66,Yavapai,Southwestern U.S.A.,1870,,2,1,1,0.5
+Nd67,Tolkepaya,Southwestern U.S.A.,1870,,1,1,1,1.0
+Nd7,Kutenai,Western Canada,1880,,4,2,2,0.5
+Nd8,Chilcotin,Western Canada,1880,,4,2,2,0.5
+Nd9,Lillooet,Western Canada,1860,,3,2,1,0.667
+Ne1,Gros Ventre,Northwestern U.S.A.,1880,NQ13,3,2,2,0.667
+Ne10,Arikara,North-Central U.S.A.,1860,,5,3,3,0.6
+Ne11,Assiniboine,Northwestern U.S.A.,1870,NF04,3,2,1,0.667
+Ne12,Blackfoot,Western Canada,1850,NF06,4,2,2,0.5
+Ne13,Kainai,Western Canada,1850,NF06,4,3,2,0.75
+Ne14,Bungi,Western Canada,1850,NG06,4,2,3,0.5
+Ne15,Hidatsa,North-Central U.S.A.,1860,,5,2,3,0.4
+Ne16,Karankawa,South-Central U.S.A.,1800,,2,1,2,0.5
+Ne17,Kiowa,North-Central U.S.A.,1860,,3,2,2,0.667
+Ne18,Piegan,Western Canada,1850,NF06,4,4,2,1.0
+Ne19,Plains Cree,North-Central U.S.A.,1850,,2,1,1,0.5
+Ne2,Kiowa Apache,North-Central U.S.A.,1870,,1,1,0,1.0
+Ne20,Santee,North-Central U.S.A.,1850,,4,3,2,0.75
 Ne21,Coahuilteco,South-Central U.S.A.,1760,,3,1,1,0.333
-Ne3,Comanche,South-Central U.S.A.,1870,NO06,5,2,2,0.4
-Ne4,Crow,Northwestern U.S.A.,1870,NQ10,7,1,4,0.143
-Ne5,Cheyenne,Northwestern U.S.A.,1860,,7,3,2,0.429
-Ne6,Mandan,North-Central U.S.A.,1830,NQ17,3,0,2,0.0
+Ne3,Comanche,South-Central U.S.A.,1870,NO06,5,3,2,0.6
+Ne4,Crow,Northwestern U.S.A.,1870,NQ10,7,5,4,0.714
+Ne5,Cheyenne,Northwestern U.S.A.,1860,,7,4,2,0.571
+Ne6,Mandan,North-Central U.S.A.,1830,NQ17,3,2,2,0.667
 Ne7,Sarcee,Western Canada,1880,,2,1,1,0.5
-Ne8,Teton,North-Central U.S.A.,1870,,14,4,6,0.286
-Ne9,Arapaho,Northwestern U.S.A.,1860,NQ06,5,2,2,0.4
-Nf10,Iowa,North-Central U.S.A.,1870,,2,0,2,0.0
+Ne8,Teton,North-Central U.S.A.,1870,,14,5,6,0.357
+Ne9,Arapaho,Northwestern U.S.A.,1860,NQ06,5,3,2,0.6
+Nf10,Iowa,North-Central U.S.A.,1870,,2,2,2,1.0
 Nf11,Otoe,North-Central U.S.A.,1870,,1,0,1,0.0
-Nf12,Ponca,North-Central U.S.A.,1850,NQ12,2,0,2,0.0
+Nf12,Ponca,North-Central U.S.A.,1850,NQ12,2,1,2,0.5
 Nf13,Shawnee,Southeastern U.S.A.,1820,,1,1,0,1.0
-Nf14,Caddo,Southeastern U.S.A.,,,2,0,2,0.0
-Nf15,Kickapoo,North-Central U.S.A.,1870,,3,0,2,0.0
-Nf2,Ho Chunk,North-Central U.S.A.,1850,NP12,3,0,3,0.0
-Nf3,Omaha,North-Central U.S.A.,1850,NQ21,4,0,4,0.0
-Nf4,Myaamia,Northeastern U.S.A.,1720,,2,0,2,0.0
+Nf14,Caddo,Southeastern U.S.A.,,,2,1,2,0.5
+Nf15,Kickapoo,North-Central U.S.A.,1870,,3,2,2,0.667
+Nf2,Ho Chunk,North-Central U.S.A.,1850,NP12,3,1,3,0.333
+Nf3,Omaha,North-Central U.S.A.,1850,NQ21,4,2,4,0.5
+Nf4,Myaamia,Northeastern U.S.A.,1720,,2,1,2,0.5
 Nf5,Wichita,North-Central U.S.A.,1860,,4,1,1,0.25
-Nf6,Pawnee,North-Central U.S.A.,1867,NQ18,4,0,3,0.0
-Nf7,Fox,North-Central U.S.A.,1830,NP05,4,0,1,0.0
-Nf8,Hasinai,South-Central U.S.A.,1770,,4,0,4,0.0
-Nf9,Menominee,Northeastern U.S.A.,1870,,4,0,4,0.0
+Nf6,Pawnee,North-Central U.S.A.,1867,NQ18,4,2,3,0.5
+Nf7,Fox,North-Central U.S.A.,1830,NP05,4,1,1,0.25
+Nf8,Hasinai,South-Central U.S.A.,1770,,4,2,3,0.5
+Nf9,Menominee,Northeastern U.S.A.,1870,,4,2,3,0.5
 Ng1,Huron,Eastern Canada,1640,,3,0,2,0.0
-Ng10,Seneca,Northeastern U.S.A.,1750,NM09,8,3,2,0.375
-Ng11,Yuchi,Southeastern U.S.A.,1750,,3,0,3,0.0
+Ng10,Seneca,Northeastern U.S.A.,1750,NM09,8,5,2,0.625
+Ng11,Yuchi,Southeastern U.S.A.,1750,,3,1,3,0.333
 Ng12,Choctaw,Southeastern U.S.A.,1760,,3,0,3,0.0
-Ng13,Abenaki,Northeastern U.S.A.,,,3,1,2,0.333
-Ng14,Chickasaw,Southeastern U.S.A.,,,2,0,2,0.0
-Ng15,Chitimacha,Southeastern U.S.A.,1750,,2,0,2,0.0
-Ng2,Seminole,Southeastern U.S.A.,1940,NN16,3,0,3,0.0
-Ng3,Muscogee,Southeastern U.S.A.,1750,NN11,6,0,5,0.0
-Ng4,Penobscot,Northeastern U.S.A.,1900,,2,0,1,0.0
-Ng5,Cherokee,Southeastern U.S.A.,1750,NN08,4,0,3,0.0
-Ng6,Delaware,Northeastern U.S.A.,1700,NM07,4,0,4,0.0
-Ng7,Natchez,Southeastern U.S.A.,1700,,3,0,3,0.0
+Ng13,Abenaki,Northeastern U.S.A.,,,3,2,1,0.667
+Ng14,Chickasaw,Southeastern U.S.A.,,,2,1,2,0.5
+Ng15,Chitimacha,Southeastern U.S.A.,1750,,2,1,2,0.5
+Ng2,Seminole,Southeastern U.S.A.,1940,NN16,3,0,1,0.0
+Ng3,Muscogee,Southeastern U.S.A.,1750,NN11,6,3,5,0.5
+Ng4,Penobscot,Northeastern U.S.A.,1900,,2,1,1,0.5
+Ng5,Cherokee,Southeastern U.S.A.,1750,NN08,4,0,2,0.0
+Ng6,Delaware,Northeastern U.S.A.,1700,NM07,4,1,3,0.25
+Ng7,Natchez,Southeastern U.S.A.,1700,,3,2,3,0.667
 Ng8,Timucua,Southeastern U.S.A.,1560,,4,2,2,0.5
 Ng9,Catawba,Southeastern U.S.A.,1920,,3,0,2,0.0
-Nh1,Chiricahua,Mexico,1880,NT08,6,1,3,0.167
+Nh1,Chiricahua,Mexico,1880,NT08,6,2,2,0.333
 Nh10,Isleta,South-Central U.S.A.,1920,,2,0,2,0.0
-Nh11,San Ildefonso,South-Central U.S.A.,1900,NT18,5,1,2,0.2
-Nh12,Santa Ana,South-Central U.S.A.,1920,,2,0,2,0.0
+Nh11,San Ildefonso,South-Central U.S.A.,1900,NT18,5,2,2,0.4
+Nh12,Santa Ana,South-Central U.S.A.,1920,,2,1,1,0.5
 Nh13,Acoma,South-Central U.S.A.,1920,,5,0,4,0.0
-Nh14,Laguna,South-Central U.S.A.,1920,,2,0,1,0.0
-Nh15,Mescalero,South-Central U.S.A.,1870,,4,0,4,0.0
-Nh16,Jicarilla,South-Central U.S.A.,1870,NT26,4,0,3,0.0
-Nh17,Western Apache,Southwestern U.S.A.,1870,NT21,6,1,3,0.167
-Nh18,Hopi,Southwestern U.S.A.,1920,NT09,10,1,5,0.1
-Nh19,Cocopa,Mexico,1850,,2,0,2,0.0
-Nh2,Hano,Southwestern U.S.A.,1950,,1,0,1,0.0
+Nh14,Laguna,South-Central U.S.A.,1920,,2,1,1,0.5
+Nh15,Mescalero,South-Central U.S.A.,1870,,4,1,2,0.25
+Nh16,Jicarilla,South-Central U.S.A.,1870,NT26,4,0,1,0.0
+Nh17,Western Apache,Southwestern U.S.A.,1870,NT21,6,1,1,0.167
+Nh18,Hopi,Southwestern U.S.A.,1920,NT09,10,2,5,0.2
+Nh19,Cocopa,Mexico,1850,,2,1,1,0.5
+Nh2,Hano,Southwestern U.S.A.,1950,,1,1,1,1.0
 Nh20,Kamia,Southwestern U.S.A.,1860,,1,0,1,0.0
-Nh21,Mojave,Southwestern U.S.A.,1850,NT28,4,0,2,0.0
-Nh22,Quechan,Southwestern U.S.A.,1860,,4,0,4,0.0
-Nh23,Kewyipaya,Southwestern U.S.A.,1870,,1,0,1,0.0
-Nh24,Lipan Apache,South-Central U.S.A.,1880,,2,0,2,0.0
-Nh25,Sia,South-Central U.S.A.,1920,NT38,3,0,3,0.0
-Nh26,Santa Clara,South-Central U.S.A.,1910,,3,0,3,0.0
+Nh21,Mojave,Southwestern U.S.A.,1850,NT28,4,0,0,0.0
+Nh22,Quechan,Southwestern U.S.A.,1860,,4,1,4,0.25
+Nh23,Kewyipaya,Southwestern U.S.A.,1870,,1,1,1,1.0
+Nh24,Lipan Apache,South-Central U.S.A.,1880,,2,0,1,0.0
+Nh25,Sia,South-Central U.S.A.,1920,NT38,3,1,3,0.333
+Nh26,Santa Clara,South-Central U.S.A.,1910,,3,2,3,0.667
 Nh27,Kewa,South-Central U.S.A.,1930,,1,0,1,0.0
-Nh3,Navajo,Southwestern U.S.A.,1930,NT13,7,2,4,0.286
-Nh4,Zuni,South-Central U.S.A.,1910,NT23,14,0,9,0.0
-Nh5,Maricopa,Southwestern U.S.A.,1850,NT15,2,1,1,0.5
+Nh3,Navajo,Southwestern U.S.A.,1930,NT13,7,3,4,0.429
+Nh4,Zuni,South-Central U.S.A.,1910,NT23,14,8,8,0.571
+Nh5,Maricopa,Southwestern U.S.A.,1850,NT15,2,1,0,0.5
 Nh6,Taos,Northwestern U.S.A.,1890,NT17,2,0,2,0.0
-Nh7,Cochiti,South-Central U.S.A.,1890,,3,0,3,0.0
+Nh7,Cochiti,South-Central U.S.A.,1890,,3,2,3,0.667
 Nh8,Jemez,South-Central U.S.A.,1920,,3,0,2,0.0
 Nh9,Picuris,South-Central U.S.A.,1920,,2,0,2,0.0
 Ni1,Tarahumara,Mexico,1930,NU33,2,0,1,0.0
 Ni2,Tohono O'odham,Mexico,1930,NU79,5,2,2,0.4
-Ni3,Huichol,Mexico,1920,,6,1,3,0.167
+Ni3,Huichol,Mexico,1920,,6,2,2,0.333
 Ni4,Seri,Mexico,1900,NU31,3,1,1,0.333
 Ni5,Chichimeca,Mexico,1570,,1,1,0,1.0
-Ni6,Pima,Mexico,1840,,4,1,3,0.25
-Ni7,Yaqui,Mexico,1870,,2,0,2,0.0
+Ni6,Pima,Mexico,1840,,4,3,2,0.75
+Ni7,Yaqui,Mexico,1870,,2,0,1,0.0
 Ni8,Opata,Mexico,1550,,1,0,1,0.0
-Ni9,Tepehuán,Mexico,1920,,2,0,2,0.0
+Ni9,Tepehuán,Mexico,1920,,2,1,2,0.5
 Nj1,Chinantec,Mexico,1940,,3,1,1,0.333
-Nj10,Zapotec,Mexico,1940,NU44,3,1,1,0.333
-Nj11,Huastec,Mexico,,,3,0,3,0.0
+Nj10,Zapotec,Mexico,1940,NU44,3,2,1,0.667
+Nj11,Huastec,Mexico,,,3,1,3,0.333
 Nj12,Mixtec,Mexico,1950,,1,0,0,0.0
 Nj13,Otomí,Mexico,1900,,1,0,1,0.0
 Nj14,Tequistlatec,Mexico,1960,,1,0,1,0.0
-Nj2,Aztec,Mexico,1520,NU07,8,2,1,0.25
-Nj3,Sierra Popoluca,Mexico,1940,,4,0,4,0.0
-Nj4,Totonac,Mexico,1940,,3,0,3,0.0
+Nj2,Aztec,Mexico,1520,NU07,8,3,1,0.375
+Nj3,Sierra Popoluca,Mexico,1940,,4,1,3,0.25
+Nj4,Totonac,Mexico,1940,,3,1,3,0.333
 Nj5,Mazateco,Mexico,1940,,2,0,2,0.0
 Nj6,Huave,Mexico,1950,,1,0,1,0.0
-Nj7,Mixe,Mexico,1930,,1,0,1,0.0
-Nj8,Tarasco,Mexico,1500,NU34,1,0,1,0.0
+Nj7,Mixe,Mexico,1930,,1,1,1,1.0
+Nj8,Tarasco,Mexico,1500,NU34,1,1,1,1.0
 Nj9,Tlaxcalans,Mexico,1960,,2,0,1,0.0
-Sa1,Guna,Central America,1940,SB05,7,2,5,0.286
+Sa1,Guna,Central America,1940,SB05,7,4,5,0.571
 Sa10,Lacandon,Central America,1900,,2,1,1,0.5
 Sa11,Kaqchikel,Central America,1880,,1,1,0,1.0
 Sa12,Lenca,Central America,1948,,1,0,1,0.0
-Sa13,K'iche',Central America,1930,,2,0,1,0.0
+Sa13,K'iche',Central America,1930,,2,1,1,0.5
 Sa14,Ngäbe,Central America,,,2,1,1,0.5
-Sa15,Jakaltek,Central America,1920,,1,0,1,0.0
-Sa16,Tolupan,Central America,,,2,1,1,0.5
-Sa17,Poqomam,Central America,1950,,2,0,1,0.0
-Sa2,Tzeltal,Mexico,1940,NV09,3,0,3,0.0
+Sa15,Jakaltek,Central America,1920,,1,0,0,0.0
+Sa16,Tolupan,Central America,,,2,1,0,0.5
+Sa17,Poqomam,Central America,1950,,2,1,1,0.5
+Sa2,Tzeltal,Mexico,1940,NV09,3,1,3,0.333
 Sa3,Ch'orti',Central America,1930,,1,1,0,1.0
 Sa4,Emberá,Central America,1960,,4,0,3,0.0
-Sa5,Bribri,Central America,1950,SA19,5,0,3,0.0
-Sa6,Yucatec Maya,Mexico,1520,NV10,10,1,3,0.1
+Sa5,Bribri,Central America,1950,SA19,5,2,3,0.4
+Sa6,Yucatec Maya,Mexico,1520,NV10,10,5,3,0.5
 Sa7,Garifuna,Central America,1940,SA12,3,0,3,0.0
-Sa8,Mam,Central America,1930,NW08,2,0,2,0.0
-Sa9,Miskito,Central America,1920,SA15,5,0,3,0.0
-Sb1,Callinago,Caribbean,1650,ST13,9,1,6,0.111
+Sa8,Mam,Central America,1930,NW08,2,1,2,0.5
+Sa9,Miskito,Central America,1920,SA15,5,0,2,0.0
+Sb1,Callinago,Caribbean,1650,ST13,9,2,6,0.222
 Sb2,Cágaba,Western South America,1940,SC07,2,0,1,0.0
 Sb3,Barí (Motilon),Northern South America,1940,,3,0,3,0.0
 Sb4,Cariña,Northern South America,1950,,4,0,3,0.0
-Sb5,Paraujano,Northern South America,1950,,2,0,2,0.0
-Sb6,Wayuu,Western South America,1940,SC13,9,0,8,0.0
+Sb5,Paraujano,Northern South America,1950,,2,1,2,0.5
+Sb6,Wayuu,Western South America,1940,SC13,9,3,7,0.333
 Sb7,Yupa,Northern South America,1950,,1,0,1,0.0
 Sb8,Taíno,Caribbean,1520,,1,0,1,0.0
 Sb9,Haitians,Caribbean,1930,SV03,13,0,4,0.0
 Sc1,Warao,Northern South America,1950,SS18,6,0,2,0.0
-Sc10,Lokono,Northern South America,1900,,4,0,4,0.0
-Sc11,Camaracoto,Northern South America,1930,SS16,2,0,1,0.0
-Sc12,Macushi,Northern South America,1910,,2,0,2,0.0
-Sc13,Panare,Northern South America,1950,,3,0,3,0.0
+Sc10,Lokono,Northern South America,1900,,4,2,4,0.5
+Sc11,Camaracoto,Northern South America,1930,SS16,2,0,0,0.0
+Sc12,Macushi,Northern South America,1910,,2,0,1,0.0
+Sc13,Panare,Northern South America,1950,,3,0,1,0.0
 Sc14,Rucuyen,Northern South America,1890,,1,1,0,1.0
-Sc15,Taulípang,Brazil,1910,,3,1,2,0.333
-Sc16,Ye'kuana,Northern South America,1920,,4,1,3,0.25
-Sc17,Piapoco,Western South America,1950,,1,0,1,0.0
+Sc15,Taulípang,Brazil,1910,,3,2,2,0.667
+Sc16,Ye'kuana,Northern South America,1920,,4,1,2,0.25
+Sc17,Piapoco,Western South America,1950,,1,0,0,0.0
 Sc18,Ndyuka,Northern South America,1960,,5,0,3,0.0
 Sc2,Pumé,Northern South America,1950,SS19,1,0,0,0.0
 Sc3,Barama River Carib,Northern South America,1930,SR09,4,2,1,0.5
-Sc4,Guahibo,Western South America,1950,,2,0,2,0.0
-Sc5,Wapishana,Brazil,1900,,1,0,1,0.0
-Sc6,Saramaccan ,Northern South America,1920,SR15,4,1,2,0.25
+Sc4,Guahibo,Western South America,1950,,2,0,1,0.0
+Sc5,Wapishana,Brazil,1900,,1,1,1,1.0
+Sc6,Saramaccan ,Northern South America,1920,SR15,4,2,2,0.5
 Sc7,Yabarana,Northern South America,1950,,1,0,0,0.0
-Sc8,Piaroa,Northern South America,1950,,2,0,2,0.0
-Sc9,Curripaco,Northern South America,1950,,2,0,1,0.0
-Sd1,Munduruku,Brazil,1950,SQ13,8,1,6,0.125
+Sc8,Piaroa,Northern South America,1950,,2,0,1,0.0
+Sc9,Curripaco,Northern South America,1950,,2,0,0,0.0
+Sd1,Munduruku,Brazil,1950,SQ13,8,5,6,0.625
 Sd2,Tapirapé,Brazil,1930,SP22,2,0,1,0.0
 Sd3,Palikur,Brazil,1920,,1,1,0,1.0
 Sd4,Guaica,Northern South America,1950,SQ18,2,0,2,0.0
 Sd5,Sateré Mawé,Brazil,1950,,2,0,2,0.0
 Sd6,Shiriana,Northern South America,1960,SQ18,1,0,1,0.0
 Sd7,Wai-wai,Brazil,1950,,1,0,0,0.0
-Sd8,Sanema,Northern South America,1950,SQ18,1,0,1,0.0
+Sd8,Sanema,Northern South America,1950,SQ18,1,0,0,0.0
 Sd9,Yanomami,Northern South America,1965,SQ18,3,0,0,0.0
 Se1,Sirionó,Western South America,1940,SF21,1,1,0,1.0
 Se10,Cocama,Western South America,1670,,3,1,1,0.333
 Se11,Chácobo,Western South America,1960,,1,0,0,0.0
 Se12,Tucano,Brazil,1950,SQ19,1,0,1,0.0
-Se2,Ticuna,Western South America,1940,SQ20,2,0,1,0.0
-Se3,Shuar,Western South America,1930,SD09,6,1,3,0.167
+Se2,Ticuna,Western South America,1940,SQ20,2,1,1,0.5
+Se3,Shuar,Western South America,1930,SD09,6,2,2,0.333
 Se4,Yagua,Western South America,1940,,1,0,1,0.0
 Se5,Cubeo,Western South America,1940,SQ19,2,0,2,0.0
-Se6,Witoto,Western South America,1910,,3,1,1,0.333
+Se6,Witoto,Western South America,1910,,3,2,1,0.667
 Se7,Camba,Western South America,1950,,1,0,0,0.0
-Se8,Amahuaca,Brazil,1950,,8,1,4,0.125
-Se9,Shipibo-Conibo,Western South America,1920,,2,0,2,0.0
-Sf1,Inca,Western South America,1530,SE13,11,3,1,0.273
-Sf2,Aymara,Western South America,1940,SF05,4,0,4,0.0
-Sf3,Chachi,Western South America,1910,SD06,6,0,4,0.0
-Sf4,U'wa,Western South America,1950,,3,0,3,0.0
-Sf5,Páez,Western South America,1900,SC15,2,0,2,0.0
+Se8,Amahuaca,Brazil,1950,,8,2,4,0.25
+Se9,Shipibo-Conibo,Western South America,1920,,2,1,2,0.5
+Sf1,Inca,Western South America,1530,SE13,11,4,1,0.364
+Sf2,Aymara,Western South America,1940,SF05,4,1,3,0.25
+Sf3,Chachi,Western South America,1910,SD06,6,1,4,0.167
+Sf4,U'wa,Western South America,1950,,3,1,3,0.333
+Sf5,Páez,Western South America,1900,SC15,2,1,2,0.5
 Sf6,Muisca,Western South America,1540,,3,1,1,0.333
-Sf7,Asháninka,Western South America,1900,,4,0,4,0.0
-Sf8,Piro,Western South America,1950,,1,0,1,0.0
+Sf7,Asháninka,Western South America,1900,,4,0,2,0.0
+Sf8,Piro,Western South America,1950,,1,0,0,0.0
 Sf9,Uru,Western South America,1930,SF24,1,0,1,0.0
-Sg1,Yahgan,Southern South America,1870,SH06,3,0,1,0.0
+Sg1,Yahgan,Southern South America,1870,SH06,3,1,1,0.333
 Sg2,Mapuche,Southern South America,1880,SG04,6,0,3,0.0
 Sg3,Ona,Southern South America,1880,SH04,7,3,3,0.429
-Sg4,Tehuelche,Southern South America,1870,SH05,5,1,1,0.2
-Sg5,Alacaluf,Southern South America,1900,,2,0,1,0.0
-Sh1,Wichí,Southern South America,1860,SI07,2,0,1,0.0
-Sh2,Terena,Southern South America,1850,SK07,2,0,2,0.0
+Sg4,Tehuelche,Southern South America,1870,SH05,5,2,1,0.4
+Sg5,Alacaluf,Southern South America,1900,,2,1,1,0.5
+Sh1,Wichí,Southern South America,1860,SI07,2,1,1,0.5
+Sh2,Terena,Southern South America,1850,SK07,2,0,1,0.0
 Sh3,Abipón,Southern South America,1800,SI04,2,1,1,0.5
-Sh4,Kadiwéu,Brazil,1940,,1,0,1,0.0
+Sh4,Kadiwéu,Brazil,1940,,1,0,0,0.0
 Sh5,Choroti,Southern South America,1910,SK06,3,2,0,0.667
 Sh6,Chamacoco,Southern South America,1890,,2,1,0,0.5
-Sh7,Guaraní,Western South America,1900,SF10,4,2,2,0.5
-Sh8,Toba,Southern South America,1964,SI12,6,0,3,0.0
-Sh9,Lengua,Southern South America,1890,,4,1,2,0.25
-Si1,Bororo,Brazil,1920,SP08,4,1,2,0.25
-Si10,Kuikuru,Brazil,1950,,3,0,3,0.0
-Si2,Trumai,Brazil,1930,SP23,2,0,2,0.0
+Sh7,Guaraní,Western South America,1900,SF10,4,4,2,1.0
+Sh8,Toba,Southern South America,1964,SI12,6,1,3,0.167
+Sh9,Lengua,Southern South America,1890,,4,2,2,0.5
+Si1,Bororo,Brazil,1920,SP08,4,2,2,0.5
+Si10,Kuikuru,Brazil,1950,,3,0,2,0.0
+Si2,Trumai,Brazil,1930,SP23,2,0,1,0.0
 Si3,Bacairi,Brazil,1940,SP07,3,1,1,0.333
 Si4,Nambikwara,Brazil,1940,SP17,6,0,3,0.0
 Si5,Kamayurá,Brazil,1940,,1,0,0,0.0
 Si6,Guató,Western South America,1900,,2,1,1,0.5
-Si7,Paresi,Brazil,1910,,2,0,2,0.0
+Si7,Paresi,Brazil,1910,,2,1,2,0.5
 Si8,Umotina,Brazil,1940,,1,0,0,0.0
 Si9,Aweti,Brazil,1940,,2,0,1,0.0
-Sj1,Carajá,Brazil,1950,SP09,5,1,1,0.2
-Sj10,Cayua,Southern South America,1950,SM04,6,0,5,0.0
-Sj11,Shavante,Brazil,1958,,2,0,1,0.0
+Sj1,Carajá,Brazil,1950,SP09,5,1,0,0.2
+Sj10,Cayua,Southern South America,1950,SM04,6,2,4,0.333
+Sj11,Shavante,Brazil,1958,,2,0,0,0.0
 Sj2,Sherente,Brazil,1850,,1,0,0,0.0
-Sj3,Aweikoma,Brazil,1910,SM03,3,1,2,0.333
-Sj4,Canela,Brazil,1930,SO08,6,0,5,0.0
-Sj5,Aimoré,Brazil,1880,,5,1,2,0.2
-Sj6,Tenetehara,Brazil,1930,,3,0,3,0.0
+Sj3,Aweikoma,Brazil,1910,SM03,3,2,2,0.667
+Sj4,Canela,Brazil,1930,SO08,6,3,5,0.5
+Sj5,Aimoré,Brazil,1880,,5,3,2,0.6
+Sj6,Tenetehara,Brazil,1930,,3,1,2,0.333
 Sj7,Apinaye,Brazil,1920,,2,0,2,0.0
-Sj8,Tupinambá,Brazil,1600,SO09,10,3,3,0.3
+Sj8,Tupinambá,Brazil,1600,SO09,10,6,3,0.6
 Sj9,Kayapo,Brazil,1950,,3,1,1,0.333
-ch12,Bashkir,Eastern Europe,1899,,21,1,3,0.048
-ch13,Besermyan,Eastern Europe,1894,,5,0,1,0.0
+ch12,Bashkir,Eastern Europe,1899,,21,2,2,0.095
+ch13,Besermyan,Eastern Europe,1894,,5,1,1,0.2
 ch14,Chuvash,Eastern Europe,1908,,19,0,0,0.0
-ch15,Erzya Mordvins,Eastern Europe,1895,,20,0,1,0.0
-ch16,Estonians,Eastern Europe,1908,,12,0,2,0.0
-ch17,Gagauz,Eastern Europe,1894,,4,0,1,0.0
-ch18,Ingrians,Eastern Europe,1927,,12,0,5,0.0
+ch15,Erzya Mordvins,Eastern Europe,1895,,20,2,1,0.1
+ch16,Estonians,Eastern Europe,1908,,12,0,1,0.0
+ch17,Gagauz,Eastern Europe,1894,,4,1,1,0.25
+ch18,Ingrians,Eastern Europe,1927,,12,2,4,0.167
 ch19,Karelians,Eastern Europe,1874,,18,0,0,0.0
 ch20,Kazan tatar,Eastern Europe,1910,,16,0,0,0.0
-ch21,Latvians,Eastern Europe,1881,,14,1,1,0.071
-ch22,Lithuanian Karaim,Eastern Europe,1895,,10,1,1,0.1
+ch21,Latvians,Eastern Europe,1881,,14,1,0,0.071
+ch22,Lithuanian Karaim,Eastern Europe,1895,,10,2,1,0.2
 ch23,Lithuanian Tatar,Eastern Europe,1905,,5,0,0,0.0
-ch24,Livs,Eastern Europe,1847,,8,0,4,0.0
+ch24,Livs,Eastern Europe,1847,,8,4,4,0.5
 ch25,Moldovans,Eastern Europe,1900,,10,0,1,0.0
 ch26,Udmurt,Eastern Europe,1890,,27,1,0,0.037
-ch27,Veps,Eastern Europe,1900,,13,0,1,0.0
-ch28,Votes,Eastern Europe,1900,,9,0,4,0.0
+ch27,Veps,Eastern Europe,1900,,13,0,0,0.0
+ch28,Votes,Eastern Europe,1900,,9,2,3,0.222
 ec12,Nganasan,Siberia,1930,RU04,11,0,2,0.0
 ec13,Itelmen,Russian Far East,1710,,4,0,0,0.0
-ec14,Ungazikmit,Russian Far East,1880,,4,0,1,0.0
+ec14,Ungazikmit,Russian Far East,1880,,4,0,0,0.0
 ec15,Mansi,Siberia,1880,,10,0,0,0.0
 ec16,Evenk,Siberia,1890,,10,0,3,0.0
 ec17,Negidal,Russian Far East,1890,,3,0,0,0.0
 ec18,Ulch,Russian Far East,1890,,4,0,0,0.0
 ec19,Orok,Russian Far East,1890,,4,0,0,0.0
 ec20,Oroch,Russian Far East,1890,,7,0,0,0.0
-ec21,Udihe,Russian Far East,1890,,7,0,1,0.0
+ec21,Udihe,Russian Far East,1890,,7,0,0,0.0
