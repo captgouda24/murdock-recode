@@ -22,6 +22,9 @@ The copyright column decides what can go into a public release later. Never leav
 | `data/sources/candidates_verified.csv` | LLM verdicts on candidates_to_verify.csv (697 rows; from model knowledge, not checked against outside sources) | 2026-12-12 | 0.3 MB | `84a65356737c0338…` | GitHub `murdock-recode` @ `main` | own work |
 | `data/sources/source_availability.csv` | scripts/combine_matches.py (now incl. verified candidates, journal volumes, renewals, US gov works) | 2026-12-12 | 0.5 MB | `6fd917abf0b8da82…` | GitHub `murdock-recode` @ `main` | derived metadata |
 | `data/sources/society_availability.csv` | scripts/combine_matches.py | 2026-12-12 | 0.1 MB | `d4567185dd566ee5…` | GitHub `murdock-recode` @ `main` | derived metadata |
+| `data/sources/fetch_ia_log.csv` | scripts/fetch_ia.py: log of every file fetched from Internet Archive and where it went | 2026-12-12 | 0.1 MB | `d733e9606ecffcbe…` | GitHub `murdock-recode` @ `main` | own work |
+| HF `captgouda24/murdock-recode` `texts/ia/<key>/<identifier>/` | Internet Archive scans of US-public-domain sources (≤1930): OCR text, page numbers, text PDF, metadata. 225 references, 522 files | 2026-12-12 | 4.56 GB | per file in log | HF public dataset (main) | public domain (US) |
+| HF `captgouda24/murdock-recode-private` `texts/ia/<key>/<identifier>/` | Internet Archive scans of 1931+ sources (possibly in copyright, incl. those found unrenewed). 115 references, 250 files | 2026-12-12 | 2.36 GB | per file in log | HF private dataset (main) | in copyright or uncertain; private only |
 
 HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
 
