@@ -41,7 +41,7 @@ decision, who, email, detail, done, doneAt, createdAt, addedBy, claudeMaySend, o
 - Opening: "Dear Prof. X," / "Dear Mr. X," / "Dear <Organisation>," (acronym fine, e.g. "Dear KSHS,").
 - First line of a cold email: "My name is Nicholas Decker, and I am an economist who is researching ..."
   (variant: "an independent researcher in Boston").
-- One short paragraph: who he is, what he is building, the concrete ask, phrased as a direct question.
+- One short paragraph: who they are, what they are building, the concrete ask, phrased as a direct question.
   No pleasantries, no bullet points, no "I hope this finds you well".
 - Sign-off: "Sincerely,\nNicholas Decker" (occasionally "Warmly yours,"). Replies are one or two
   plain lines, often with just "Nicholas Decker" as the signature.
