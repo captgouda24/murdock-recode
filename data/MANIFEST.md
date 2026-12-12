@@ -15,6 +15,7 @@ The copyright column decides what can go into a public release later. Never leav
 | `data/sources/ea_society_sources.csv` | built by scripts/build_source_list.py from data/dplace/ea | 2026-12-12 | 290 KB | `5c23d2511f6b9c57…` | GitHub `murdock-recode` @ `main` | derived (CC-BY-NC-4.0) |
 
 HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
+| `data/sources/matches_hathi.csv` | scripts/match_hathi.py against HathiTrust hathi_full_20261201.txt.gz (1.24 GB, SHA-256 0a5f60e9a9d332cb…; not stored, re-downloadable) | 2026-12-12 | 5.7 MB | `92dd45095c7bee07…` | GitHub `murdock-recode` @ `main` | derived from HathiTrust catalog metadata (CC0) |
 
 Notes:
 - `data/dplace/ea/` and `data/dplace/sccs/` are complete copies of each dataset's `cldf/` folder (codes, variables, societies, data, sources.bib, licence). Rebuild them with `python3 scripts/download_dplace.py`.
