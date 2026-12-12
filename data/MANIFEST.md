@@ -31,6 +31,8 @@ The copyright column decides what can go into a public release later. Never leav
 | `data/sources/raw/ia_hathi_responses.jsonl` | scripts/match_ia_hathi.py: archive.org advancedsearch responses for 652 volumes (pass 1) + 328 journal volumes (pass 2, by volume number); resume cache | 2026-12-12 | 2.6 MB | `a7b7463b4d872aa9…` | GitHub `murdock-recode` @ `main` | IA metadata |
 | `data/sources/matches_ia_hathi.csv` | scripts/match_ia_hathi.py: IA candidates for open HathiTrust volumes not yet covered by IA downloads; `good` = verified copy (157 volumes, 153 not yet held = 148 IA items) | 2026-12-12 | 0.3 MB | `9c141b393b0cd5b8…` | GitHub `murdock-recode` @ `main` | derived metadata |
 | `data/sources/hathi_remaining.csv` | scripts/match_ia_hathi.py: 515 open HathiTrust volumes with no IA copy, by EA datapoints, with reader links | 2026-12-12 | 0.1 MB | `7b9c0a4cf7942273…` | GitHub `murdock-recode` @ `main` | derived metadata |
+| `data/processed/ea_sccs_agreement.csv` | scripts/compare_ea_sccs.py from data/dplace (EA vs SCCS agreement, 126 variable pairs, 186 societies) | 2026-12-12 | 33 KB | `c77be38044dfdff8…` | GitHub `murdock-recode` @ `main` | derived from D-PLACE (CC BY-NC 4.0) |
+| `data/processed/ea_sccs_confusion/` | scripts/compare_ea_sccs.py: one EA × SCCS cross-tab per pair (35 CSVs) | 2026-12-12 | 0.1 MB | per file (regenerate with the script) | GitHub `murdock-recode` @ `main` | derived from D-PLACE (CC BY-NC 4.0) |
 
 HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
 

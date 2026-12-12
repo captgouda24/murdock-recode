@@ -1,0 +1,8 @@
+EA \ SCCS,bovine,camelids,deer,equine,none/small,pigs,sheep/goats
+bovine,42,0,0,1,4,6,15
+camelids,0,4,0,0,0,0,1
+deer,0,0,3,0,0,0,0
+equine,2,0,0,8,0,0,0
+none/small,1,0,0,5,40,1,0
+pigs,0,0,0,0,5,26,0
+sheep/goats,1,0,0,0,5,1,7
