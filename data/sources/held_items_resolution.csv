@@ -43,7 +43,7 @@ fricandradin1906,dli.ministry.15167,public,wrong_volume,replace_with,dli.ernet.1
 duchaillu1861,transactionseth01londgoog,public,wrong_volume,replace_with,jstor-3014202,
 granvilleandroth1898,dli.ministry.15169,public,wrong_volume,replace_with,sim_royal-anthropological-institute-of-great-britain-ireland_february-22-1898-january-24-1899_28_,
 gardner1897,dli.ministry.15156,public,wrong_volume,replace_with,sim_royal-anthropological-institute-of-great-britain-ireland_february-23-1897-january-25-1898_27,
-bartlett1929,in.ernet.dli.2015.26776,public,wrong_volume,replace_with,michiganacademyo0010unse,
+bartlett1929,in.ernet.dli.2015.26776,public,wrong_volume,none,,correct copy found (michiganacademyo0010unse) but it is lending-only; not fetched
 bertrand1920,universite-libre-de-bruxelles-sociologie-revue_1920-07_1_1,public,wrong_volume,replace_with,universite-libre-de-bruxelles-sociologie-revue_1920-11_1_3,
 buck1930,bernice-p-bishop-museum-bulletin_1930_73,public,wrong_volume,replace_with,hiroa-1930-samoan-material-culture,
 cushing1920,indiannotesandm00foungoog,public,wrong_volume,replace_with,zuibreadstuff00cus,
@@ -57,11 +57,11 @@ hendley1875,biostor-281237,public,wrong_work,replace_with,biostor-281233,
 henry1928,bernice-p-bishop-museum-bulletin_1928_47,public,wrong_volume,page_text,30081001140304,"Ancient Tahiti (Bishop Museum Bulletin 48), Vanderbilt scan; per-page OCR joined into 30081001140304_pages.txt (public tier)"
 junod1927,junod-henri-1927-the-life-of-a-south-african-tribe-vol.-2-the-psychic-life,public,partial,complete_with,lifeofsouthafric01junouoft,"vol. 1 from the 1912 first edition; Murdock cites the 1927 second edition, so page numbers may differ"
 keane1883,dli.ministry.15182,public,wrong_volume,replace_with,in.ernet.dli.2015.105990,
-kroeber1908c,bub_gb_O9Bb-f8oZPEC,public,wrong_volume,replace_with,ethnologyofgrosv0001kroe,
+kroeber1908c,bub_gb_O9Bb-f8oZPEC,public,wrong_volume,none,,correct copy found (ethnologyofgrosv0001kroe) but it is lending-only; not fetched
 lowie1909,anthropological00histgoog,public,wrong_volume,replace_with,northernshoshone00lowi,
 lowie1912b,naturalhistoryvo05britrich,public,wrong_work,replace_with,b33444833,
 lowie1919,naturalhistory21ameruoft,public,wrong_work,replace_with,tobaccosocietyof00lowirich,
-lowie1929,naturalhistory3016newy,public,wrong_work,replace_with,notesonhopiclans0030lowi; hopikinship0030lowi,
+lowie1929,naturalhistory3016newy,public,wrong_work,none,,correct copy found (hopikinship0030lowi; notesonhopiclans0030lowi) but it is lending-only; not fetched
 malinowski1916,transactionspro401916roya,public,wrong_volume,none,,Trans. Roy. Soc. S. Australia vol. 39 not found on IA; only a 1988 reprint (Malinowski among the Magi)
 murdoch1892,medicinemenofapa00bourrich,public,wrong_work,replace_with,pointbarrowexped00murdrich,
 nader1964,universityofcali15univ,public,wrong_volume,none,,not on IA
