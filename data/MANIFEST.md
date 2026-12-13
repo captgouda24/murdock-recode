@@ -33,6 +33,7 @@ The copyright column decides what can go into a public release later. Never leav
 | `data/sources/hathi_remaining.csv` | scripts/match_ia_hathi.py: 515 open HathiTrust volumes with no IA copy, by EA datapoints, with reader links | 2026-12-12 | 0.1 MB | `7b9c0a4cf7942273…` | GitHub `murdock-recode` @ `main` | derived metadata |
 | `data/processed/ea_sccs_agreement.csv` | scripts/compare_ea_sccs.py from data/dplace (EA vs SCCS agreement, 126 variable pairs, 186 societies) | 2026-12-12 | 33 KB | `c77be38044dfdff8…` | GitHub `murdock-recode` @ `main` | derived from D-PLACE (CC BY-NC 4.0) |
 | `data/processed/ea_sccs_confusion/` | scripts/compare_ea_sccs.py: one EA × SCCS cross-tab per pair (35 CSVs) | 2026-12-12 | 0.1 MB | per file (regenerate with the script) | GitHub `murdock-recode` @ `main` | derived from D-PLACE (CC BY-NC 4.0) |
+| `data/sources/hathi_rereview_candidates.csv` | HathiTrust volumes to ask HathiTrust to re-review: US books/chapters 1934–1963, never reviewed (rights reason bib), no renewal found or US government; 36 references in 29 volumes (from source_availability + matches_hathi + renewals) | 2026-12-13 | 0.01 MB | `e984a8121a1c7939…` | GitHub `murdock-recode` @ `main` | catalogue metadata (own work) |
 
 HF dataset (**public**): https://huggingface.co/datasets/captgouda24/murdock-recode. Upload only rows whose copyright status is `public-domain` or `open-*`.
 
