@@ -85,3 +85,15 @@ granvilleandroth1898,dli.ministry.15169,wrong_volume,no mention of the Jekri in 
 duchaillu1861,transactionseth01londgoog,wrong_volume,no mention of Du Chaillu in the held volume
 zeller1885,forschungsreise00zlgoog,poor_ocr,"Fraktur read as Antiqua: text is garbage (and only 41 KB of a 3-volume work); author is Zöller, not Zeller"
 hodgson1847,in.ernet.dli.2015.513816,poor_ocr,OCR run in Devanagari mode: the English text is unreadable
+elliott1886,ourarcticprovin01elligoog,ok,"text is Our Arctic Province (contents read); the automatic check skipped the title page with Google's notice"
+johnson1922,nyasagreatwater00johngoog,ok,"text is Nyasa, the Great Water; the automatic check skipped the title page with Google's notice"
+keate1788,anaccountpelewi01wilsgoog,ok,"text is Keate's Account of the Pelew Islands (introduction read); title page skipped with Google's notice"
+egede1818,adescriptiongre00egedgoog,ok,single-volume 1818 edition (introduction read)
+duveyrier1864,explorationdusa00cossgoog,ok,"title page: Exploration du Sahara: Les Touareg du Nord (1864), which is the work cited"
+hanoteauandletourneaux1893,lakabylieetlesc01letogoog,partial,tome 1 of 3 only
+baumann1891,usambaraundsein00baumgoog,unsure,no OCR text on IA (PDF only); needs OCR
+buck1950,30081000964597,unsure,no _djvu.txt; IA has per-page OCR text files (Vanderbilt scan) not yet fetched
+goodenough1949,30081001894892,unsure,no _djvu.txt; IA has per-page OCR text files (Vanderbilt scan) not yet fetched
+dasent1861,ThestoryofBurntN5ad92bf7-2b61-4ac8-a027-08542ff37f68v2NjalReyk,unsure,IA item has no text or PDF (5 files only)
+schultze1913,thesultanateofbornu00schu,unsure,no OCR text or PDF on IA (page images only); needs OCR
+thomson1908,thefijians00thomuoft,unsure,no OCR text on IA (PDF only); needs OCR
