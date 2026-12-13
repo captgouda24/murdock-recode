@@ -1,7 +1,7 @@
 """Download openly available Internet Archive scans of EA sources and file them on Hugging Face.
 
 For every reference with a good IA match (see combine_matches.good) whose item is not in a lending
-collection, downloads: OCR text (_djvu.txt), page-number map (_page_numbers.json), PDF, and item
+collection, downloads: OCR text (_djvu.txt), OCR with page breaks (_djvu.xml), page-number map (_page_numbers.json), PDF, and item
 metadata. Files go to texts/ia/<ref key>/<identifier>/.
 
 Tier:
@@ -115,7 +115,7 @@ def main():
                     log.writerow([key, ident, tier, "", "", "skipped_lending", time.strftime("%FT%T")])
                     continue
                 (d / "metadata.json").write_text(json.dumps(meta.get("metadata", {}), ensure_ascii=False, indent=1))
-                want = [f for f in meta.get("files", []) if f["name"].endswith(("_djvu.txt", "_page_numbers.json"))
+                want = [f for f in meta.get("files", []) if f["name"].endswith(("_djvu.txt", "_djvu.xml", "_page_numbers.json"))
                         or (not a.no_pdf and f.get("format") == "Text PDF")]
                 for f in want:
                     get(f"https://archive.org/download/{ident}/{urllib.request.quote(f['name'])}", d / f["name"])
