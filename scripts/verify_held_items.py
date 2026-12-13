@@ -17,7 +17,8 @@ Nothing is changed on Hugging Face. Raw responses are cached under the scratch d
 possibly in-copyright works are not written to the repo).
 
 Usage: nice -n 19 python3 scripts/verify_held_items.py [--cutoff ISO_TS] [--limit N] [--only KEY,...]
-Output: data/sources/held_items_check.csv
+Output: data/sources/held_items_check.csv (verdict = hand-checked verdict from
+data/sources/held_items_overrides.csv where there is one, else auto_verdict)
 """
 import argparse, csv, json, os, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
 from rapidfuzz import fuzz
@@ -27,7 +28,7 @@ S = ROOT / "data" / "sources"
 CACHE = pathlib.Path(os.environ.get("VERIFY_CACHE", "/tmp/claude-0/s/153140690881/scratchpad/verify_cache"))
 UA = "murdock-recode research (archive.org metadata check)"
 OUT = S / "held_items_check.csv"
-FIELDS = ["key", "identifier", "tier", "entry_type", "verdict", "title_score", "author_found", "ia_title",
+FIELDS = ["key", "identifier", "tier", "entry_type", "verdict", "auto_verdict", "reviewed", "title_score", "author_found", "ia_title",
           "ia_creator", "ia_date", "ia_volume", "ia_language", "text_kb", "wordlike_share", "evidence",
           "suggested_fix"]
 
@@ -117,11 +118,16 @@ def name_in(tokens, text):
     return True
 
 
+def has_google(txt):
+    return re.search(r"google", txt[:600], re.I) is not None and GOOGLE_END.search(txt[:20000]) is not None
+
+
 def strip_google(txt):
-    if "digital copy of a book" in txt[:3000].lower() or "google book search" in txt[:6000].lower():
-        ends = [m.end() for m in GOOGLE_END.finditer(txt[:9000])]
-        if ends:
-            return txt[ends[-1]:]
+    """Drop Google Books' usage notice (English, German, French, ... and Cyrillic-OCR'd variants)."""
+    if re.search(r"google|соо§1е", txt[:600], re.I):
+        # the notice runs ~5-8 KB in its various languages and its closing URL is often garbled
+        ends = [m.end() for m in GOOGLE_END.finditer(txt[:12000]) if m.end() > 4000]
+        return txt[ends[-1] if ends else min(len(txt), 8000):]
     return txt
 
 
@@ -171,6 +177,35 @@ def siblings(ident, meta):
     return out[:6]
 
 
+def alternatives(ref, exclude):
+    """Open (non-lending) IA items whose title and creator fit the reference: candidates to replace a bad item."""
+    t = TRAILVOL.sub("", ref["title"] or ref["booktitle"] or "")
+    words = [w for w in re.sub(r"[^\w\s]", " ", t).split() if len(w) > 3 and w.lower() not in STOP][:5]
+    sn = (surname_tokens(ref["author"] or ref["editor"]) or [""])[-1]
+    if not words:
+        return []
+    q = "title:(%s) AND mediatype:texts" % " AND ".join(words)
+    if sn:
+        q += " AND (creator:(%s) OR description:(%s))" % (sn, sn)
+    url = "https://archive.org/advancedsearch.php?" + urllib.parse.urlencode(
+        {"q": q, "fl[]": ["identifier", "title", "volume", "date", "collection"], "rows": 30, "output": "json"}, doseq=True)
+    b = cached("alt_" + ref["key"] + ".json", lambda: fetch(url))
+    try:
+        docs = json.loads(b)["response"]["docs"]
+    except Exception:
+        return []
+    lend = {"inlibrary", "printdisabled", "lendinglibrary", "internetarchivebooks"}
+    out = []
+    for d in docs:
+        col = d.get("collection") or []
+        col = col if isinstance(col, list) else [col]
+        if d["identifier"] in exclude or lend & set(col):
+            continue
+        out.append("%s [%s%s, %s]" % (d["identifier"], (d.get("title") or "")[:45],
+                                       (" vol " + str(d["volume"])) if d.get("volume") else "", str(d.get("date") or "")[:4]))
+    return out[:8]
+
+
 def check(row, ref, held_ids):
     ident = row["identifier"]
     mb = cached("meta_" + ident + ".json", lambda: fetch("https://archive.org/metadata/" + ident))
@@ -203,11 +238,13 @@ def check(row, ref, held_ids):
         samples = [txt[int(len(txt) * f):int(len(txt) * f) + 5000] for f in (.2, .35, .5, .65, .8)]
     else:
         head = (cached("head_" + ident + ".txt", lambda: fetch(base, (0, 15000))) or b"").decode("utf-8", "replace")
+        if re.search(r"google|соо§1е", head[:600], re.I) and size > 15000:  # notice can fill the first 15 KB
+            head += (cached("head2_" + ident + ".txt", lambda: fetch(base, (15001, 45000))) or b"").decode("utf-8", "replace")
         samples = [(cached("mid%d_" % int(f * 100) + ident + ".txt", lambda f=f: fetch(base, (int(size * f), int(size * f) + 5000)) if size > 40000 else b"") or b"").decode("utf-8", "replace")
                    for f in (.4, .65)]
         txt = None
     head = strip_google(head)
-    nhead = norm(head)[:12000]
+    nhead = norm(head)[:20000]
     ntp = norm(head[:6000])  # title-page region
     stoks = surname_tokens(ref["author"] or ref["editor"])
     rtitle = TRAILVOL.sub("", ref["title"] or "").strip()
@@ -299,7 +336,7 @@ def check(row, ref, held_ids):
             ev.append("title suggests abridgement/selection")
     if "dli" in ident:
         ev.append("Digital Library of India item")
-    if ws is not None and ws < 0.55 and verdict in ("ok", "partial", "unsure"):
+    if ws is not None and ws < 0.55 and verdict in ("ok", "partial", "unsure", "wrong_volume"):
         ev.append("wordlike share %.2f" % ws)
         verdict = "poor_ocr"
     res.update(verdict=verdict, author_found=int(bool(afound)), evidence="; ".join(ev), suggested_fix=fix)
@@ -337,6 +374,19 @@ def main():
         out.append(res)
         if n % 20 == 0:
             print(n, len(items), res["key"], res["verdict"], flush=True)
+    # hand-checked verdicts (title pages read by eye, plus knowledge of the work) override the automatic ones
+    ov = {(r["key"], r["identifier"]): r for r in csv.DictReader(open(S / "held_items_overrides.csv", encoding="utf-8"))}
+    for r in out:
+        r["auto_verdict"] = r.get("auto_verdict") or r["verdict"]
+        o = ov.get((r["key"], r["identifier"]))
+        if o:
+            r["verdict"], r["reviewed"] = o["verdict"], "by eye: " + o["reason"]
+        else:
+            r["verdict"], r["reviewed"] = r["auto_verdict"], r.get("reviewed", "")
+    for r in out:
+        if r["verdict"] in ("wrong_work", "wrong_volume", "partial", "poor_ocr") and not r.get("suggested_fix"):
+            alts = alternatives(refs[r["key"]], set(held.get(r["key"], [])))
+            r["suggested_fix"] = ("open IA candidates (check volume): " + "; ".join(alts)) if alts else "no open IA copy found by title+author search"
     if a.only:
         for r in out:
             print(json.dumps(r, ensure_ascii=False))
