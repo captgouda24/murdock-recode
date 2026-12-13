@@ -11,7 +11,10 @@ Tier:
 Batches are uploaded and then deleted locally, to stay within disk. Progress is logged to
 data/sources/fetch_ia_log.csv (one row per file), which is also the resume state.
 
-Usage: nice -n 19 python3 scripts/fetch_ia.py [--no-pdf] [--batch 10] [--limit N]
+Usage: nice -n 19 python3 scripts/fetch_ia.py [--no-pdf] [--batch 10] [--limit N] [--list CSV]
+
+--list CSV: fetch the items in CSV (columns key, identifier, tier) instead of the matches_ia.csv selection.
+Items whose IA metadata puts them in a lending collection are skipped (status skipped_lending).
 """
 import argparse, csv, json, os, pathlib, shutil, sys, time, urllib.request
 from huggingface_hub import HfApi
@@ -56,6 +59,7 @@ def main():
     ap.add_argument("--no-pdf", action="store_true")
     ap.add_argument("--batch", type=int, default=10)
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--list", help="CSV with key, identifier, tier")
     a = ap.parse_args()
 
     cls = {r["key"]: r["copyright_class"] for r in csv.DictReader(open(S / "ea_sources.csv", encoding="utf-8"))}
@@ -72,10 +76,20 @@ def main():
         if coll.get(r["ia_identifier"], set()) & LEND:
             continue
         todo[r["key"]] = r["ia_identifier"]
+    tiers = {}
+    if a.list:
+        todo, tiers = {}, {}
+        for r in csv.DictReader(open(a.list, encoding="utf-8")):
+            todo[(r["key"], r["identifier"])] = r["identifier"]
+            tiers[(r["key"], r["identifier"])] = r["tier"]
     done = set()
     if LOG.exists():
-        done = {(r["key"], r["identifier"]) for r in csv.DictReader(open(LOG, encoding="utf-8")) if r["status"] == "uploaded_item"}
-    items = [(k, i) for k, i in todo.items() if (k, i) not in done][: a.limit]
+        done = {(r["key"], r["identifier"]) for r in csv.DictReader(open(LOG, encoding="utf-8"))
+                if r["status"] in ("uploaded_item", "skipped_lending")}
+    if a.list:
+        items = [k for k in todo if k not in done][: a.limit]
+    else:
+        items = [(k, i) for k, i in todo.items() if (k, i) not in done][: a.limit]
     print(f"{len(todo)} refs with open IA items; {len(done)} done; {len(items)} to fetch", flush=True)
 
     api = HfApi(token="dummy")
@@ -90,11 +104,16 @@ def main():
             shutil.rmtree(WORK / tier, ignore_errors=True)
         staged = []
         for key, ident in batch:
-            tier = "public" if cls.get(key) == "pd_us" else "private"
+            tier = tiers.get((key, ident)) or ("public" if cls.get(key) == "pd_us" else "private")
             d = WORK / tier / "texts" / "ia" / key / ident
             d.mkdir(parents=True, exist_ok=True)
             try:
                 meta = json.loads(get(f"https://archive.org/metadata/{ident}"))
+                c = meta.get("metadata", {}).get("collection", [])
+                if set(c if isinstance(c, list) else [c]) & LEND:
+                    shutil.rmtree(d, ignore_errors=True)
+                    log.writerow([key, ident, tier, "", "", "skipped_lending", time.strftime("%FT%T")])
+                    continue
                 (d / "metadata.json").write_text(json.dumps(meta.get("metadata", {}), ensure_ascii=False, indent=1))
                 want = [f for f in meta.get("files", []) if f["name"].endswith(("_djvu.txt", "_page_numbers.json"))
                         or (not a.no_pdf and f.get("format") == "Text PDF")]
@@ -106,7 +125,7 @@ def main():
                 log.writerow([key, ident, tier, "", "", f"error: {e}"[:200], time.strftime("%FT%T")])
             logf.flush()
         for tier in ("public", "private"):
-            if (WORK / tier / "texts").exists():
+            if (WORK / tier).exists() and any(f.is_file() for f in (WORK / tier).rglob("*")):
                 for attempt in range(4):
                     try:
                         api.upload_folder(folder_path=str(WORK / tier), repo_id=REPOS[tier], repo_type="dataset",
