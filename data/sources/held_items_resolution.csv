@@ -1,0 +1,80 @@
+key,held_identifier,tier,verdict,resolution,use_identifiers,note
+baumann1891,usambaraundsein00baumgoog,public,unsure,replace_with,usambaraundsein00gesegoog,
+buck1950,30081000964597,private,unsure,page_text,30081000964597,same IA item; per-page OCR joined into 30081000964597_pages.txt (private tier)
+burton1876,india.history.resource.84932,public,partial,complete_with,twotripstogorill11876burt,
+careyandtuck1896,chinhillsahisto01tuckgoog,public,partial,complete_with,chinhillsahisto00tuckgoog,
+cecchi188587,bub_gb_y3ZJY_Sog1MC,public,partial,complete_with,dazeilaallefront01cecc; dazeilaallefront02cecc,
+colle1913,lesbalubacongobe01coll,public,partial,complete_with,lesbalubacongob02coll,
+cook1785,voyagepacificoc1cook,public,partial,complete_with,voyagepacificoc2cook; voyagepacificoc3cook,
+dasent1861,ThestoryofBurntN5ad92bf7-2b61-4ac8-a027-08542ff37f68v2NjalReyk,public,unsure,replace_with,storyofburntnjal01daseuoft; storyofburntnjal02daseuoft,
+denhamandclapperton1826,narrativetravel02salagoog,public,partial,complete_with,narrativetravel01salagoog,
+dobrizhoffer1822,anaccountabipon00colegoog,public,partial,complete_with,cu31924104090935; cu31924104095033,
+firth1940,in.ernet.dli.2015.90111,private,partial,complete_with,in.ernet.dli.2015.90100,
+friedlander1908,india.history.resource.91230,public,partial,complete_with,romanlifemanners01frie; romanlifemanners03frie; romanlifemanners04frie,
+gaden1909,rosettaproject_bmi_detail-1,public,partial,partial_fix,rosettaproject_bmi_phon-1; rosettaproject_bmi_morsyn-1; rosettaproject_bmi_vertxt-1,"only Rosetta Project excerpts of the grammar exist on IA; all four fetched, the book is still incomplete"
+goodenough1949,30081001894892,private,unsure,page_text,30081001894892,same IA item; per-page OCR joined into 30081001894892_pages.txt (private tier)
+grinnell1923,cheyenneindianst02grin,public,partial,complete_with,cheyenneindianst01grin,
+hambruch191415,die-sprache-von-nauru,public,partial,none,,only the language chapter offprint is open on IA; the Nauru monograph (Ergebnisse der Suedsee-Expedition) not found
+hodgson1847,in.ernet.dli.2015.513816,public,poor_ocr,replace_with,dli.ministry.01967,
+jochelson190508,jstor-659272,public,partial,none,,Jesup Expedition vol. 6 part 2 (material culture and social organization) not found on IA
+kramer190102,bub_gb_AzU8AAAAMAAJ,public,partial,complete_with,bub_gb_m0o1AQAAMAAJ,
+lumholtz1902,unknownmexicore02lumh,public,partial,complete_with,unknownmexicorec01lumh,
+malinowski1935,in.ernet.dli.2015.201238,private,partial,none,,vol. I is lending-only on IA (1965/66 reprints)
+morgan1901,leaguehodnosaun02morggoog,public,partial,complete_with,leaguehodnosaun00morggoog,
+muller1917,yap02ml,public,wrong_volume,none,,Yap 1. Halbband (1917) not found on IA; only the 2. Halbband is open
+paulitschke189396b,ethnographienor00paulgoog,public,partial,none,,only Bd. 1 (materielle Cultur) is open on IA (two copies); Bd. 2 (geistige Cultur) not found
+radcliffebrown1922,dli.ernet.233845,public,wrong_work,replace_with,andamanislanders00radc,
+rivers1914b,historyofmelanes01rive,public,wrong_volume,replace_with,historyofmelanes02riveuoft,
+schultze1913,thesultanateofbornu00schu,public,unsure,none,,"IA copy is page images only (no OCR, no PDF); the 1968 reprint is lending-only; needs OCR of the held images"
+schweinfurth1873,bub_gb_qfpoTU-u67YC,public,partial,complete_with,heartofafricathr02schw,
+smithanddale1920,ilaspeakingpeopl00edwi,public,partial,complete_with,ilaspeakingpeopl02smituoft,
+tessmann1913,diepangwevlkerku02tess,public,partial,complete_with,diepangwevlkerku01tess,
+thomson1908,thefijians00thomuoft,public,unsure,replace_with,fijiansstudyofde00thomuoft,
+vanoverbergh1908,sociologiedescr00overgoog,public,wrong_work,replace_with,sociologiedescr01overgoog,
+weitlanerandcastroguevara1954,papelesdelachina00weit,private,wrong_work,none,,part I (1954) not found; the 1945 Weitlaner item is lending-only
+wiedneuwied182021,10901612bsb,public,partial,complete_with,gri_resisenachbra02wied,
+zeller1885,forschungsreise00zlgoog,public,poor_ocr,replace_with,bub_gb_sZg_AAAAYAAJ,bub_gb_sZg_AAAAYAAJ: Zoeller's Forschungsreisen Theil II (Kamerun-Gebirge) with Fraktur-aware OCR; check pp. 42-60 against the reference
+odonovan1882,cu31924082469242,public,partial,complete_with,mervoasistravels02odonuoft,
+gurden1904,journalofasiatic6718asia,public,wrong_volume,replace_with,dli.calcutta.00078,
+wilson1917,studiesinsocial04minngoog,public,wrong_volume,replace_with,agricultureofhid00wils,
+hanoteauandletourneaux1893,lakabylieetlesc01letogoog,public,partial,complete_with,lakabylieetlesc00letogoog; lakabylieetlesc00unkngoog,
+prescott1922,gri_33125000323853,public,partial,complete_with,gri_33125000323200,
+fricandradin1906,dli.ministry.15167,public,wrong_volume,replace_with,dli.ernet.106122,
+duchaillu1861,transactionseth01londgoog,public,wrong_volume,replace_with,jstor-3014202,
+granvilleandroth1898,dli.ministry.15169,public,wrong_volume,replace_with,sim_royal-anthropological-institute-of-great-britain-ireland_february-22-1898-january-24-1899_28_,
+gardner1897,dli.ministry.15156,public,wrong_volume,replace_with,sim_royal-anthropological-institute-of-great-britain-ireland_february-23-1897-january-25-1898_27,
+bartlett1929,in.ernet.dli.2015.26776,public,wrong_volume,replace_with,michiganacademyo0010unse,
+bertrand1920,universite-libre-de-bruxelles-sociologie-revue_1920-07_1_1,public,wrong_volume,replace_with,universite-libre-de-bruxelles-sociologie-revue_1920-11_1_3,
+buck1930,bernice-p-bishop-museum-bulletin_1930_73,public,wrong_volume,replace_with,hiroa-1930-samoan-material-culture,
+cushing1920,indiannotesandm00foungoog,public,wrong_volume,replace_with,zuibreadstuff00cus,
+dorsey1897,annualreportofbu3521smit,public,wrong_volume,replace_with,siouansociology19518gut,Project Gutenberg text: no page images or page numbers
+ellis1905,in.ernet.dli.2015.219163,public,wrong_volume,none,,the volume Murdock cites is lending-only or unidentified on IA
+goddard1903,universityofcal09univuoft,public,wrong_volume,replace_with,lifeandcultureh00goddgoog,
+haeberlinandgunther1930,universityofwash03univuoft,public,wrong_volume,none,,lending-only on IA
+handy1923,bernice-p-bishop-museum-bulletin_1923_5,public,wrong_volume,replace_with,nativecultureinm00hand,
+hawtrey1901,in.ernet.dli.2015.104173,public,wrong_volume,replace_with,in.ernet.dli.2015.104174,
+hendley1875,biostor-281237,public,wrong_work,replace_with,biostor-281233,
+henry1928,bernice-p-bishop-museum-bulletin_1928_47,public,wrong_volume,page_text,30081001140304,"Ancient Tahiti (Bishop Museum Bulletin 48), Vanderbilt scan; per-page OCR joined into 30081001140304_pages.txt (public tier)"
+junod1927,junod-henri-1927-the-life-of-a-south-african-tribe-vol.-2-the-psychic-life,public,partial,complete_with,lifeofsouthafric01junouoft,"vol. 1 from the 1912 first edition; Murdock cites the 1927 second edition, so page numbers may differ"
+keane1883,dli.ministry.15182,public,wrong_volume,replace_with,in.ernet.dli.2015.105990,
+kroeber1908c,bub_gb_O9Bb-f8oZPEC,public,wrong_volume,replace_with,ethnologyofgrosv0001kroe,
+lowie1909,anthropological00histgoog,public,wrong_volume,replace_with,northernshoshone00lowi,
+lowie1912b,naturalhistoryvo05britrich,public,wrong_work,replace_with,b33444833,
+lowie1919,naturalhistory21ameruoft,public,wrong_work,replace_with,tobaccosocietyof00lowirich,
+lowie1929,naturalhistory3016newy,public,wrong_work,replace_with,notesonhopiclans0030lowi; hopikinship0030lowi,
+malinowski1916,transactionspro401916roya,public,wrong_volume,none,,Trans. Roy. Soc. S. Australia vol. 39 not found on IA; only a 1988 reprint (Malinowski among the Magi)
+murdoch1892,medicinemenofapa00bourrich,public,wrong_work,replace_with,pointbarrowexped00murdrich,
+nader1964,universityofcali15univ,public,wrong_volume,none,,not on IA
+opler1936b,american-journal-of-psychiatry_1936-01_92_4,public,wrong_volume,none,,not found on IA
+parson1923,naturalhistory23ameruoft,public,wrong_work,none,,AMNH Anth. Papers 19 not found on IA
+pelleschi1896,boletndelinsti461897inst,public,wrong_work,replace_with,pelleschi_losindiosmatacosysulengua_v_1_1897; pelleschi_losindiosmatacosysulengua_v_2_1897,
+radin1923,annualreportofbu42smithso,public,wrong_volume,replace_with,annualreportofbu37smithso,
+speck1930,indiannotes7119muse,public,wrong_volume,none,,Indian Notes 7 with Mistassini Notes not found
+spier1928,naturalhistory2916newy,public,wrong_work,none,,lending-only 1979 reprint
+swanton1928a,annualreportofbu4670smit,public,wrong_volume,already_held,annualreportofbu42smithso,the 42nd BAE report is already on HF under texts/ia/radin1923/annualreportofbu42smithso/
+teit1909,americanhistory00jamerich,public,wrong_work,none,,Jesup memoir vol. 2 pt 7 not found on IA
+thompson1927,naturalhistory2716newy,public,wrong_work,replace_with,civilizationofma25thom,
+tunisi1845,McGillLibrary-122399-2073,public,poor_ocr,replace_with,voyageaudarfour00mohagoog,
+viaeneandbernard190910,bulletindelasoci20anve,public,wrong_volume,none,,Brussels geography bulletin vols 23-24 not found on IA
+winter1914,southafricanjour12sout,public,wrong_volume,none,,article not found in the held volume; correct volume not identified
+konner1971,petroleummulchst0849taka,private,wrong_work,none,,in copyright; not on IA
