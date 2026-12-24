@@ -61,3 +61,6 @@ Notes:
 - The SHA-256 column is shortened to 16 hex characters. Run `sha256sum <file>` for the full value.
 | `data/sources/hf_moves.csv` | Items moved between HF tiers (6 public→private, 2026-12-13, owner-approved to-do m18) | 2026-12-13 | <1 KB | GitHub main |
 | `data/processed/coverage_now_societies.csv` | Share of each EA society's cited sources held / held+OA / reachable (scripts/coverage_now.py) | 2026-12-24 | ~90 KB | GitHub main |
+| `texts/oa/` (public tier) | Open-access copies of 9 EA sources: PDF, text where there is a text layer (journals, Zenodo, archive.org; addresses in `fetch_oa_log.csv`) | 2026-12-24 | 244 MB, 26 files | HF `captgouda24/murdock-recode` |
+| `texts/oa/` (private tier) | Free-to-read copies of 12 EA sources without a confirmed open licence | 2026-12-24 | 158 MB, 40 files | HF `captgouda24/murdock-recode-private` |
+| `data/sources/fetch_oa_log.csv` | One row per verified open-access source (77): address, tier, licence, SHA-256, status, reason if not fetched; hand verdicts in `fetch_oa_review.csv`, substituted addresses in `fetch_oa_urls.json` | 2026-12-24 | ~25 KB | GitHub main |
