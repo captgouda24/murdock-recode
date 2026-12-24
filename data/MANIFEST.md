@@ -60,3 +60,4 @@ Notes:
 - `data/dplace/ea/` and `data/dplace/sccs/` are complete copies of each dataset's `cldf/` folder (codes, variables, societies, data, sources.bib, licence). Rebuild them with `python3 scripts/download_dplace.py`.
 - The SHA-256 column is shortened to 16 hex characters. Run `sha256sum <file>` for the full value.
 | `data/sources/hf_moves.csv` | Items moved between HF tiers (6 public→private, 2026-12-13, owner-approved to-do m18) | 2026-12-13 | <1 KB | GitHub main |
+| `data/processed/coverage_now_societies.csv` | Share of each EA society's cited sources held / held+OA / reachable (scripts/coverage_now.py) | 2026-12-24 | ~90 KB | GitHub main |
