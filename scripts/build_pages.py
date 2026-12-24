@@ -57,6 +57,9 @@ for r in R('data/sources/held_items_check.csv'):
         if x['resolution'] in ('complete_with', 'partial_fix'): use = [r['identifier']]
         use += [u for u in re.split(r'[;\s]+', x['use_identifiers']) if u]
     for u in use: items[r['key']][u] = 'private' if u in moved else tier
+for r in R('data/sources/fetch_oa_log.csv'):  # open-access copies that are archive.org items
+    if r['status'] == 'uploaded' and r['verdict'] == 'ok' and 'archive.org/details/' in r['url']:
+        items[r['key']][r['url'].rsplit('/', 1)[1]] = r['tier']
 full = [s for s, v in refs.items() if v and all(items.get(k) for k in v)]
 rows, seen = [], {}
 for s in sorted(full):

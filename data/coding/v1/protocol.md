@@ -46,3 +46,9 @@ Then 24 lines:
 
 Run `python3 check_records.py codebook.md pages records/<soc_id>.jsonl` after each society and fix every problem honestly: correct the
 quote or leaf from the text, or drop the quote and reconsider the code. Never alter a quote merely to pass.
+
+## Run notes (procedure only; the rules above are unchanged)
+- 2026-12-24, batch 1 (Eh1, Ca37, Se1): r1 and r2 both Opus; Opus adjudicator.
+- 2026-12-24, batch 2 (all other societies): r1 Opus, r2 Sonnet, Opus adjudicator. Changed because two runs of one model gave the same
+  code every time both coded, and missed the same passages, so their agreement was not independent evidence.
+- Ghilzai, Sumbanese and Seminole added when open-access copies completed their sources. Tucano waits for OCR.
