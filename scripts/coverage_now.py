@@ -1,14 +1,14 @@
 """How many of each EA society's cited sources we can read.
 Every data point of a society cites the same source list, so coverage is measured by share of a society's sources.
 held  = item checked ok (held_items_check) or bad item with a replacement (held_items_resolution)
-oa    = verified open copies not yet downloaded (matches_open_access verdict yes)
+oa    = verified open copies not yet downloaded (matches_open_access verified starts with yes)
 reach = held + oa + everything marked usable (mostly HathiTrust volumes that must be downloaded by hand)
 Writes data/processed/coverage_now_societies.csv."""
 import csv, collections
 R = lambda f: list(csv.DictReader(open(f, encoding='utf-8')))
 held = {r['key'] for r in R('data/sources/held_items_check.csv') if r['verdict'] == 'ok'}
 held |= {r['key'] for r in R('data/sources/held_items_resolution.csv') if r['use_identifiers'].strip()}
-oa = {r['key'] for r in R('data/sources/matches_open_access.csv') if r.get('verdict') == 'yes'}
+oa = {r['key'] for r in R('data/sources/matches_open_access.csv') if r['verified'].startswith('yes')}
 reach = held | oa | {r['key'] for r in R('data/sources/source_availability.csv') if r['usable'] == '1'}
 socs = {r['ID']: r for r in R('data/dplace/ea/societies.csv')}
 sx = {r['xd_id'] for r in R('data/dplace/sccs/societies.csv')}
