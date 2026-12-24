@@ -17,7 +17,7 @@ Ab14,Lovedu,Southern Africa,0,1,76,1.0,1.0,1.0
 Ab15,Pedi,Southern Africa,0,7,75,0.0,0.0,0.429
 Ab16,Lenge,South Tropical Africa,0,1,57,0.0,0.0,0.0
 Ab17,Ndau,South Tropical Africa,0,3,45,0.0,0.0,0.667
-Ab18,Shona,South Tropical Africa,0,5,71,0.0,0.2,0.4
+Ab18,Shona,South Tropical Africa,0,5,71,0.2,0.2,0.4
 Ab19,Ambo,South Tropical Africa,0,4,79,0.0,0.0,0.5
 Ab2,Swazi,Southern Africa,0,3,81,0.0,0.0,0.0
 Ab20,Ngumbi,South Tropical Africa,0,1,38,0.0,0.0,1.0
@@ -26,7 +26,7 @@ Ab21b,Bomvana,Southern Africa,0,1,28,0.0,0.0,0.0
 Ab22,Chopi,South Tropical Africa,0,1,28,0.0,0.0,0.0
 Ab3,Lozi,South Tropical Africa,1,8,84,0.25,0.25,0.25
 Ab4,Tsonga,South Tropical Africa,1,1,82,1.0,1.0,1.0
-Ab5,Mbundu,South Tropical Africa,1,5,82,0.0,0.2,0.2
+Ab5,Mbundu,South Tropical Africa,1,5,82,0.2,0.2,0.2
 Ab6,Venda,Southern Africa,0,4,84,0.0,0.0,0.25
 Ab7,Nyaneka,South Tropical Africa,0,1,66,0.0,0.0,0.0
 Ab8,Sotho,Southern Africa,0,7,76,0.429,0.429,0.571
@@ -544,12 +544,12 @@ Cg2,Icelanders,Northern Europe,0,3,70,0.333,0.333,0.667
 Cg3,Irish,Northern Europe,1,6,71,0.0,0.0,0.0
 Cg4,Sami,Northern Europe,1,10,82,0.0,0.0,0.1
 Cg5,Walloons,Middle Europe,0,1,49,0.0,0.0,0.0
-Ch1,Serbs,Southeastern Europe,0,3,75,0.0,0.333,0.333
+Ch1,Serbs,Southeastern Europe,0,3,75,0.0,0.0,0.0
 Ch10,Romanians,Southeastern Europe,0,1,30,0.0,0.0,1.0
 Ch11,Russians,Eastern Europe,1,11,75,0.0,0.0,0.091
 Ch2,Hutsuls,Eastern Europe,0,3,71,0.333,0.333,0.333
 Ch3,Czechs,Middle Europe,0,2,77,0.5,0.5,0.5
-Ch4,Mari,Eastern Europe,0,2,64,0.0,0.5,1.0
+Ch4,Mari,Eastern Europe,0,2,64,0.5,0.5,1.0
 Ch5,Bulgarians,Southeastern Europe,0,2,76,0.5,0.5,1.0
 Ch6,Byelorussians,Eastern Europe,0,1,72,0.0,0.0,0.0
 Ch7,Ukrainians,Eastern Europe,0,1,74,0.0,0.0,0.0
@@ -579,7 +579,7 @@ Cj8,Druze,Western Asia,0,2,84,0.0,0.0,0.0
 Cj9,Yemeni,Arabian Peninsula,0,1,55,0.0,0.0,1.0
 Ea1,Sindhi,Indian Subcontinent,0,2,66,0.0,0.0,0.0
 Ea10,Marri,Indian Subcontinent,0,1,77,0.0,0.0,0.0
-Ea11,Ghilzai,Western Asia,0,2,67,0.5,1.0,1.0
+Ea11,Ghilzai,Western Asia,0,2,67,1.0,1.0,1.0
 Ea12,Qashqui,Western Asia,0,2,63,0.0,0.0,0.0
 Ea13,Punjabi,Indian Subcontinent,1,10,85,0.0,0.0,0.0
 Ea2,Yusufzai,Indian Subcontinent,0,3,74,0.0,0.0,0.333
@@ -660,7 +660,7 @@ Eg9,Baiga,Indian Subcontinent,0,1,68,1.0,1.0,1.0
 Eh1,Andamanese,Indo-China,1,2,81,1.0,1.0,1.0
 Eh10,Betsileo,Western Indian Ocean,0,1,29,0.0,0.0,0.0
 Eh2,Merina,Western Indian Ocean,0,2,83,0.5,0.5,1.0
-Eh3,Tanala,Western Indian Ocean,1,4,84,0.0,0.25,0.25
+Eh3,Tanala,Western Indian Ocean,1,4,84,0.25,0.25,0.25
 Eh4,Vedda,Indian Subcontinent,1,4,80,0.25,0.25,0.5
 Eh5,Nicobarese,Indo-China,1,4,84,0.5,0.5,0.75
 Eh6,Sinhalese,Indian Subcontinent,0,16,70,0.188,0.188,0.25
@@ -702,7 +702,7 @@ Ej5,Khmer,Indo-China,0,10,74,0.2,0.2,0.4
 Ej6,Moken,Indo-China,0,2,59,0.5,0.5,1.0
 Ej7,Akha,Indo-China,0,1,73,0.0,0.0,0.0
 Ej8,Malays,Malesia,0,8,75,0.25,0.25,0.25
-Ej9,Thai,Indo-China,1,11,83,0.0,0.091,0.364
+Ej9,Thai,Indo-China,1,11,83,0.091,0.091,0.364
 Ia1,Atayal,Eastern Asia,1,5,81,0.0,0.0,0.2
 Ia10,Bunun,Eastern Asia,0,3,67,0.0,0.0,0.0
 Ia11,Puyuma,Eastern Asia,0,1,67,0.0,0.0,0.0
@@ -722,7 +722,7 @@ Ia7,Tagbanua,Malesia,0,1,61,0.0,0.0,0.0
 Ia8,Bontok,Malesia,0,2,59,0.5,0.5,0.5
 Ia9,Ami,Eastern Asia,0,2,68,0.0,0.0,0.0
 Ib1,Iban,Malesia,1,10,82,0.2,0.2,0.2
-Ib2,Javanese,Malesia,1,12,84,0.167,0.25,0.25
+Ib2,Javanese,Malesia,1,12,84,0.25,0.25,0.25
 Ib3,Balinese,Malesia,1,12,83,0.083,0.083,0.083
 Ib4,Toba Batak,Malesia,0,4,73,0.0,0.0,0.5
 Ib5,Kadazan-Dusun,Malesia,0,4,76,0.25,0.25,0.5
@@ -742,7 +742,7 @@ Ic5,Toradja,Malesia,1,3,74,0.0,0.0,0.333
 Ic6,Tanimbarese,Malesia,0,1,75,0.0,0.0,0.0
 Ic7,Ili-Mandiri,Malesia,0,1,68,0.0,0.0,0.0
 Ic8,Kei,Malesia,0,1,60,0.0,0.0,0.0
-Ic9,Sumbanese,Malesia,0,1,65,0.0,1.0,1.0
+Ic9,Sumbanese,Malesia,0,1,65,1.0,1.0,1.0
 Id1,Northern Aranda,Australia,1,3,84,0.333,0.333,0.333
 Id10,Walbiri,Australia,0,1,89,0.0,0.0,0.0
 Id11,Gidjingali,Australia,0,1,78,0.0,0.0,1.0
@@ -764,7 +764,7 @@ Ie13,Kiwai,Papuasia,0,1,65,0.0,0.0,1.0
 Ie14,Miriam,Papuasia,0,1,59,0.0,0.0,0.0
 Ie15,Abelam,Papuasia,0,1,72,0.0,0.0,0.0
 Ie16,Kutubu,Papuasia,0,1,71,0.0,0.0,0.0
-Ie17,Siane,Papuasia,0,2,78,0.0,0.5,0.5
+Ie17,Siane,Papuasia,0,2,78,0.5,0.5,0.5
 Ie18,Kimam,Papuasia,1,1,82,0.0,0.0,0.0
 Ie19,Marind-Amin,Papuasia,0,1,79,0.0,0.0,0.0
 Ie2,Wantoat,Papuasia,0,1,79,0.0,0.0,0.0
@@ -795,7 +795,7 @@ Ie6,Waropen,Papuasia,0,1,62,0.0,0.0,0.0
 Ie7,Enga,Papuasia,0,8,84,0.0,0.0,0.125
 Ie8,Purari,Papuasia,0,4,78,0.0,0.0,0.75
 Ie9,Orokaiva,Papuasia,1,4,76,0.0,0.0,0.25
-If1,Palauans,Northwestern Pacific,1,9,83,0.222,0.333,0.889
+If1,Palauans,Northwestern Pacific,1,9,83,0.333,0.333,0.889
 If10,Nomoians,Northwestern Pacific,0,1,30,0.0,0.0,0.0
 If11,Kosraeans,Northwestern Pacific,0,1,72,0.0,0.0,1.0
 If12,Bikinians,Northwestern Pacific,0,1,68,0.0,0.0,0.0
@@ -837,7 +837,7 @@ Ih1,Mota,Southwestern Pacific,0,2,75,1.0,1.0,1.0
 Ih10,Tannese,Southwestern Pacific,0,1,62,0.0,0.0,1.0
 Ih11,Epi,Southwestern Pacific,0,1,22,1.0,1.0,1.0
 Ih12,Eromangans,Southwestern Pacific,0,1,30,0.0,0.0,1.0
-Ih13,Ranon,Southwestern Pacific,0,4,30,0.25,0.5,0.5
+Ih13,Ranon,Southwestern Pacific,0,4,30,0.25,0.25,0.25
 Ih14,Mbau Fijians,Southwestern Pacific,1,9,75,0.444,0.444,0.667
 Ih2,Seniang,Southwestern Pacific,0,1,74,0.0,0.0,0.0
 Ih3,Bunlap,Southwestern Pacific,1,3,77,0.0,0.0,0.0
@@ -886,7 +886,7 @@ Na21,Caribou Inuit,Subarctic America,0,2,89,0.0,0.0,0.0
 Na22,Iglulik Inuit,Subarctic America,0,4,89,0.25,0.25,0.75
 Na23,Labrador Inuit,Eastern Canada,0,2,82,0.0,0.0,0.5
 Na24,Tasiilaq,Subarctic America,0,5,89,0.0,0.0,0.6
-Na25,Kalaallit (West Greenland),Subarctic America,0,8,78,0.625,0.75,0.875
+Na25,Kalaallit (West Greenland),Subarctic America,0,8,78,0.75,0.75,0.875
 Na26,Dena'ina,Subarctic America,0,2,82,0.0,0.0,0.0
 Na27,Tahltan,Western Canada,0,4,74,0.25,0.5,0.75
 Na28,Sekani,Western Canada,0,1,72,0.0,0.0,0.0
@@ -926,19 +926,19 @@ Nb17,Puyallup,Northwestern U.S.A.,0,3,85,0.0,0.0,0.333
 Nb18,Quileute,Northwestern U.S.A.,0,1,73,0.0,0.0,0.0
 Nb19,Lower Chinook,Northwestern U.S.A.,0,2,72,0.0,0.0,0.0
 Nb2,Twana,Northwestern U.S.A.,1,2,89,0.5,0.5,0.5
-Nb20,Tillamook,Northwestern U.S.A.,0,2,73,0.0,0.5,1.0
-Nb21,Coos,Northwestern U.S.A.,0,2,77,0.0,1.0,1.0
+Nb20,Tillamook,Northwestern U.S.A.,0,2,73,0.5,0.5,1.0
+Nb21,Coos,Northwestern U.S.A.,0,2,77,0.5,1.0,1.0
 Nb22,Tlingit,Subarctic America,0,5,89,0.0,0.0,0.4
 Nb23,Heiltsuk,Western Canada,0,3,81,0.0,0.0,0.0
 Nb24,Makah,Northwestern U.S.A.,0,2,82,0.5,0.5,0.5
 Nb25,Quinault,Northwestern U.S.A.,0,2,89,0.5,0.5,1.0
 Nb26,Cowichan,Western Canada,0,4,80,0.0,0.0,0.25
 Nb27,Stó:lō,Western Canada,0,3,88,0.0,0.0,0.667
-Nb28,Alsea,Northwestern U.S.A.,0,2,79,0.0,0.5,1.0
-Nb29,Siuslaw,Northwestern U.S.A.,0,2,68,0.0,0.5,1.0
+Nb28,Alsea,Northwestern U.S.A.,0,2,79,0.5,0.5,1.0
+Nb29,Siuslaw,Northwestern U.S.A.,0,2,68,0.5,0.5,1.0
 Nb3,Kwakwaka'wakw,Western Canada,0,8,78,0.0,0.0,0.375
 Nb30,Takelma,Northwestern U.S.A.,0,1,72,0.0,0.0,1.0
-Nb31,Tututni,Northwestern U.S.A.,0,3,72,0.0,0.333,0.667
+Nb31,Tututni,Northwestern U.S.A.,0,3,72,0.333,0.333,0.667
 Nb32,Shasta,Southwestern U.S.A.,0,4,81,0.5,0.5,0.5
 Nb33,Chimariko,Southwestern U.S.A.,0,2,80,0.5,0.5,0.5
 Nb34,Karuk,Northwestern U.S.A.,0,3,76,0.0,0.0,0.0
@@ -1096,7 +1096,7 @@ Ng12,Choctaw,Southeastern U.S.A.,0,3,73,0.0,0.333,0.333
 Ng13,Abenaki,Northeastern U.S.A.,0,3,22,0.333,0.333,0.667
 Ng14,Chickasaw,Southeastern U.S.A.,0,2,30,0.0,0.0,0.5
 Ng15,Chitimacha,Southeastern U.S.A.,0,2,16,0.5,0.5,0.5
-Ng2,Seminole,Southeastern U.S.A.,0,3,41,0.0,1.0,1.0
+Ng2,Seminole,Southeastern U.S.A.,0,3,41,1.0,1.0,1.0
 Ng3,Muscogee,Southeastern U.S.A.,1,6,86,0.167,0.167,0.5
 Ng4,Penobscot,Northeastern U.S.A.,0,2,46,0.0,0.0,0.5
 Ng5,Cherokee,Southeastern U.S.A.,0,4,74,0.0,0.0,0.0
@@ -1165,7 +1165,7 @@ Sa16,Tolupan,Central America,0,2,23,0.5,0.5,0.5
 Sa17,Poqomam,Central America,0,2,30,0.0,0.0,0.5
 Sa2,Tzeltal,Mexico,0,3,30,0.0,0.0,0.333
 Sa3,Ch'orti',Central America,0,1,79,1.0,1.0,1.0
-Sa4,Emberá,Central America,0,4,71,0.0,0.25,0.25
+Sa4,Emberá,Central America,0,4,71,0.25,0.25,0.25
 Sa5,Bribri,Central America,1,5,82,0.0,0.0,0.4
 Sa6,Yucatec Maya,Mexico,0,10,74,0.2,0.2,0.5
 Sa7,Garifuna,Central America,0,3,76,0.0,0.0,0.0
@@ -1210,7 +1210,7 @@ Sd9,Yanomami,Northern South America,1,3,80,0.0,0.333,0.333
 Se1,Sirionó,Western South America,1,1,89,1.0,1.0,1.0
 Se10,Cocama,Western South America,0,3,60,0.0,0.0,0.333
 Se11,Chácobo,Western South America,0,1,75,0.0,0.0,0.0
-Se12,Tucano,Brazil,0,1,31,0.0,1.0,1.0
+Se12,Tucano,Brazil,0,1,31,1.0,1.0,1.0
 Se2,Ticuna,Western South America,0,2,85,0.0,0.0,0.5
 Se3,Shuar,Western South America,1,6,84,0.167,0.167,0.333
 Se4,Yagua,Western South America,0,1,81,0.0,0.0,0.0
@@ -1222,8 +1222,8 @@ Se9,Shipibo-Conibo,Western South America,0,2,71,0.5,0.5,0.5
 Sf1,Inca,Western South America,1,11,86,0.273,0.273,0.455
 Sf2,Aymara,Western South America,1,4,82,0.0,0.0,0.25
 Sf3,Chachi,Western South America,1,6,72,0.0,0.0,0.167
-Sf4,U'wa,Western South America,0,3,76,0.0,0.333,0.667
-Sf5,Páez,Western South America,0,2,72,0.0,0.5,1.0
+Sf4,U'wa,Western South America,0,3,76,0.333,0.333,0.667
+Sf5,Páez,Western South America,0,2,72,0.5,0.5,1.0
 Sf6,Muisca,Western South America,0,3,71,0.333,0.333,0.333
 Sf7,Asháninka,Western South America,0,4,75,0.0,0.0,0.0
 Sf8,Piro,Western South America,0,1,27,0.0,0.0,0.0
@@ -1261,7 +1261,7 @@ Sj4,Canela,Brazil,1,6,82,0.0,0.0,0.5
 Sj5,Aimoré,Brazil,1,5,73,0.4,0.4,0.6
 Sj6,Tenetehara,Brazil,0,3,70,0.0,0.0,0.333
 Sj7,Apinaye,Brazil,0,2,76,0.0,0.0,0.0
-Sj8,Tupinambá,Brazil,1,10,78,0.4,0.5,0.7
+Sj8,Tupinambá,Brazil,1,10,78,0.5,0.5,0.7
 Sj9,Kayapo,Brazil,0,3,81,0.333,0.333,0.333
 ch12,Bashkir,Eastern Europe,0,21,87,0.0,0.0,0.095
 ch13,Besermyan,Eastern Europe,0,5,82,0.0,0.0,0.2

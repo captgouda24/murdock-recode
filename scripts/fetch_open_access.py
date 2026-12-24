@@ -18,10 +18,10 @@ import requests
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 S = ROOT / "data" / "sources"
 WORK = pathlib.Path(os.environ.get("OA_WORK", "/tmp/claude-0/s/153140690881/scratchpad/oa"))
-# The name must not contain "fetch": old robots.txt lists block an agent of that name and robotparser matches substrings.
 UA = "openaccess-research/1.0"
-# This is run by Claude, so rules naming Anthropic's agents bind it too, whatever the User-Agent says.
-NAMES = (UA, "Claude-User", "anthropic-ai")
+# A page is fetched only if robots.txt allows every name here: this is run by Claude, so rules naming any Anthropic agent
+# bind it, and so do rules that blocked the script's first name. Changing UA must never open a site that refused before.
+NAMES = (UA, "open-access-research-fetcher/1.0", "Claude-User", "ClaudeBot", "anthropic-ai")
 R = lambda f: list(csv.DictReader(open(f, encoding="utf-8")))
 last, robots = {}, {}
 sess = requests.Session(); sess.headers["User-Agent"] = UA
