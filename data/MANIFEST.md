@@ -64,6 +64,6 @@ Notes:
 | `texts/oa/` (public tier) | Open-access copies of 9 EA sources: PDF, text where there is a text layer (journals, Zenodo, archive.org; addresses in `fetch_oa_log.csv`) | 2026-12-24 | 244 MB, 26 files | HF `captgouda24/murdock-recode` |
 | `texts/oa/` (private tier) | Free-to-read copies of 12 EA sources without a confirmed open licence | 2026-12-24 | 158 MB, 40 files | HF `captgouda24/murdock-recode-private` |
 | `data/sources/fetch_oa_log.csv` | One row per verified open-access source (77): address, tier, licence, SHA-256, status, reason if not fetched; hand verdicts in `fetch_oa_review.csv`, substituted addresses in `fetch_oa_urls.json` | 2026-12-24 | ~25 KB | GitHub main |
-| `data/processed/coding_texts.csv` | Page-numbered texts for the 57 fully covered societies: leaves, page-number source (scripts/build_pages.py) | 2026-12-24 | ~15 KB | GitHub main |
-| `texts/pages/` (HF) | Page-numbered OCR text, 73 files: 43 in captgouda24/murdock-recode (public), 30 in captgouda24/murdock-recode-private | 2026-12-24 | ~65 MB | Hugging Face |
-| `data/coding/v1/` | Coding pass v1: frozen blind codebook, protocol, society list; coded records added as they finish | 2026-12-24 | growing | GitHub main |
+| `data/processed/coding_texts.csv` | Page-numbered texts for the 60 societies in coding pass v1: leaves, page-number source (scripts/build_pages.py) | 2026-12-24 | ~15 KB | GitHub main |
+| `texts/pages/` (HF) | Page-numbered OCR text, 79 files: 44 in captgouda24/murdock-recode (public), 35 in captgouda24/murdock-recode-private | 2026-12-24 | ~65 MB | Hugging Face |
+| `data/coding/v1/` | Coding pass v1 (60 societies): protocol, codebook, both coders, final records, scores; `audit/` has the blind rulings and defence round. Results in docs/coding_v1.md | 2026-12-24 | 7.4M | GitHub main |
